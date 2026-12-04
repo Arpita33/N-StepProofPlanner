@@ -38,6 +38,10 @@ Results go to `results/target_parser/trace_viewer/results_<models>__<time>.json`
 
 ## 3. Generate the viewer
 
+Shared viewer with our traces (4 models, depths 5-40):
+https://claude.ai/artifact/W3Aur8BqfRf3Jo4Xap899i. Drop your own results files onto it to
+compare. The same traces are in `results/target_parser/trace_viewer/viewer_4models_d5-40.html`.
+
 Step 2 also writes `viewer_<models>__<time>.html` next to the results. Open it in a browser.
 
 To combine result files (e.g. yours and a teammate's) into one viewer:
