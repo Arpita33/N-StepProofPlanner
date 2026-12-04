@@ -1,0 +1,220 @@
+Entire reasoning trace:
+We need answer whether David is not qudim provable. Need reason over facts. Need be careful. We can do forward chaining. Let's list facts and rules. Need prove D not qudim. Facts:
+1 If Jack not rinmi -> Jack zdeao.
+2 Jack not rinmi.
+3 If David not fiwsm -> (David not qbeke OR Jack not fiwsm). (disjunction)
+4 Jack rjugv.
+5 David not mwuxg.
+6 Jack fiwsm.
+7 If David not jtvmx -> David not xbxjp.
+8 If David not rinmi and David iehuk -> Jack not bjjid.
+9 If Jack not rrvdx and Jack not tlpaw -> (Jack not qudim OR Jack not rjugv).
+10 David not qcxnc.
+11 For any X, if X not srfqx and X not qbeke -> X rjugv.
+12 David not rinmi.
+13 If Jack unwru and David not cvaxm -> David unwru.
+14 If David not zqzgp and David zdeao -> David awvei.
+15 If David cdwgi -> David not ktbnj.
+16 David not bjjid.
+17 If David not mwuxg and David unwru -> David not qudim.
+18 If David not sstph -> David zhdrf.
+19 David not jtvmx.
+20 David not sstph.
+21 Jack not cvaxm.
+22 David not srfqx.
+23 If David not bjjid and Jack not bjjid -> David not zqzgp.
+24 If Jack not cvaxm -> David pfwwg.
+25 If David pfwwg -> Jack khlbn.
+26 David not nzlgw.
+27 If David rjugv and Jack rjugv -> David azhvd.
+28 For any X, if X nzlgw and X not xbxjp -> X cdwgi.
+29 For any X, if X not qcxnc and X not ktbnj -> X not xqxew.
+30 If David not xqxew -> David not uhtpm.
+31 David not kxqwj.
+32 David not cvaxm.
+33 If Jack zdeao -> David iehuk.
+34 For any X, if X khlbn -> X unwru.
+We need David not qudim. Direct rule 17: if David not mwuxg and David unwru -> David not qudim. We have D not mwuxg fact 5. Need D unwru.
+Rule 13: If Jack unwru and David not cvaxm -> David unwru. We have D not cvaxm (32). Need Jack unwru.
+Rule 34: If X khlbn -> X unwru. For X=Jack, if Jack khlbn -> Jack unwru. Need Jack khlbn.
+Rule 25: If David pfwwg -> Jack khlbn. Need D pfwwg.
+Rule 24: If Jack not cvaxm -> David pfwwg. We have Jack not cvaxm (21). So D pfwwg. Then Jack khlbn. Then Jack unwru. Then D unwru via rule 13 (Jack unwru and D not cvaxm). Then D not qudim via rule 17 with D not mwuxg and D unwru. So yes.
+Need ensure any issue "not" logic. Seems straightforward. Candidate provable. Need final . Since requested exact.
+
+
+“We need David not qudim.” - but this is the goal statement (need to check)
+(back step)
+
+<premises>
+<premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
+<premise>David is not mwuxg.</premise>
+<premise>David is unwru.</premise>
+</premises>
+<conclusion>
+David is not qudim.
+</conclusion>
+
+“Direct rule 17: if David not mwuxg and David unwru -> David not qudim.”
+(restatement)
+<premises>
+<premise>
+If David is not mwuxg and David is unwru, then David is not qudim.
+</premise>
+</premises>
+<conclusion>If David is not mwuxg and David is unwru, then David is not qudim.
+</conclusion>
+
+“We have D not mwuxg fact 5.” 
+(restatement)
+<premises>
+<premise>
+David is not mwuxg.
+</premise>
+</premises>
+<conclusion>David is not mwuxg.
+</conclusion>
+
+
+“Need D unwru.” 
+(backward step)
+<premises>
+<premise>
+If David is not mwuxg and David is unwru, then David is not qudim.
+</premise>
+<premise>David is not mwuxg.</premise>
+<premise>David is unwru.</premise>
+</premises>
+<conclusion>David is not qudim.
+</conclusion>
+
+<premises>
+<premise>
+ If Jack is unwru and David is not cvaxm, then David is unwru.
+</premise>
+<premise>Jack is unwru.</premise>
+<premise>David is not cvaxm.</premise>
+</premises>
+<conclusion>David is unwru.
+</conclusion>
+
+
+“Rule 13: If Jack unwru and David not cvaxm -> David unwru.”
+(restatement)
+<premises>
+<premise>
+ If Jack is unwru and David is not cvaxm, then David is unwru.
+</premise>
+</premises>
+<conclusion>
+If Jack is unwru and David is not cvaxm, then David is unwru.
+</conclusion>
+
+“We have D not cvaxm (32).”
+(restatement)
+<premises>
+<premise>David is not cvaxm.</premise>
+</premises>
+<conclusion>David is not cvaxm.</conclusion>
+
+“Need Jack unwru.”
+(back step)
+<premises>
+<premise>
+ If Jack is unwru and David is not cvaxm, then David is unwru.
+</premise>
+<premise>David is not cvaxm.</premise>
+<premise>Jack is unwru.</premise>
+</premises>
+<conclusion>David is unwru.</conclusion>
+
+
+“Rule 34: If X khlbn -> X unwru. For X=Jack, if Jack khlbn -> Jack unwru.”
+(restatement)
+<Premises><Premise>For any person X, if X is khlbn, then X is unwru.</Premise><Premise>Jack is khlbn.</Premise></Premises><Conclusion>Jack is unwru.</Conclusion>
+
+
+“Need Jack khlbn.”
+(back step)
+<premises>
+<premise>For any person X, if X is khlbn, then X is unwru.</premise>
+<premise>Jack is khlbn.</premise>
+</premises>
+<conclusion>Jack is unwru.</conclusion>
+
+
+“Rule 25: If David pfwwg -> Jack khlbn.” 
+<premises>
+<premise>If David is pfwwg, then Jack is khlbn.</premise>
+</premises>
+<conclusion>If David is pfwwg, then Jack is khlbn.</conclusion>
+
+
+“Need D pfwwg.”
+(back step)
+<premises>
+<premise>If David is pfwwg, then Jack is khlbn.</premise>
+<premise>David is pfwwg.</premise>
+</premises>
+<conclusion>Jack is khlbn.</conclusion>
+
+
+“Rule 24: If Jack not cvaxm -> David pfwwg.”
+(restatement)
+<premises>
+<premise>If Jack is not cvaxm, then David is pfwwg.</premise>
+</premises>
+<conclusion>If Jack is not cvaxm, then David is pfwwg.</conclusion>
+
+“We have Jack not cvaxm (21).”
+(restatement)
+<premises>
+<premise>Jack is not cvaxm.</premise>
+</premises>
+<conclusion>Jack is not cvaxm.</conclusion>
+
+“So D pfwwg.”
+(rule application step)
+<premises>
+<premise>If Jack is not cvaxm, then David is pfwwg.</premise>
+<premise>Jack is not cvaxm.</premise>
+</premises>
+<conclusion>David is pfwwg.</conclusion>
+
+
+“Then Jack khlbn.”
+(forward - rule application)
+<premises>
+<premise>If David is pfwwg, then Jack is khlbn.</premise>
+<premise>David is pfwwg.</premise>
+</premises>
+<conclusion>Jack is khlbn.</conclusion>
+
+“Then Jack unwru.”
+<premises>
+<premise>For any person X, if X is khlbn, then X is unwru.</premise>
+<premise>Jack is khlbn.</premise>
+</premises>
+<conclusion>Jack is unwru.</conclusion>
+
+“Then D unwru via rule 13 (Jack unwru and D not cvaxm).”
+<premises>
+<premise>If Jack is unwru and David is not cvaxm, then David is unwru.</premise>
+<premise>Jack is unwru.</premise>
+<premise>David is not cvaxm.</premise>
+</premises>
+<conclusion>
+David is unwru.
+</conclusion>
+
+
+“Then D not qudim via rule 17 with D not mwuxg and D unwru.”
+(forward rule application)
+<premises>
+<premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
+<premise>David is not mwuxg.</premise>
+</premises>
+<conclusion>David is not qudim.</conclusion>
+
+
+
+
