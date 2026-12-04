@@ -1,0 +1,287 @@
+<title>Target Trace Viewer</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a research tool shown to colleagues
+   IDEA a lab bench sheet: one row per model, one column per depth, then the traces read side by side
+   PICTURE the depth x model grid, each cell showing the answer and a bar for trace length
+   COLOUR white ground, ink #101418, warm yellow #ffd84a marks the selected cell, red for wrong answers
+   TYPE Manrope for everything, JetBrains Mono for the trace text
+   LAYOUT laptop: title and loader across the top, grid full width, then problem + traces in columns; phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#e9edf1);--muted:light-dark(#5b6670,#9aa5af);--line:light-dark(#e3e6ea,#262d34);--panel:light-dark(#f6f7f8,#171c22);--sel:#ffd84a;--sel-ink:#101418;--bad:light-dark(#c2301a,#ff7a63);--good:light-dark(#1d7a46,#5fd08f);--bar:light-dark(#101418,#e9edf1)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1400px;margin:0 auto}
+header .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between}
+h1{font-size:clamp(30px,4vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0;font-weight:800}
+.sub{color:var(--muted);margin:6px 0 0;max-width:62ch}
+.load{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button,.btn{font:inherit;font-size:14px;font-weight:700;border:1px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:8px;padding:9px 14px;cursor:pointer;min-height:40px}
+button:hover,.btn:hover{background:var(--panel)}
+button:focus-visible,.btn:focus-within{outline:3px solid var(--sel);outline-offset:2px}
+.btn input{display:none}
+.drop{outline:3px dashed var(--sel);outline-offset:-6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;border:1px solid var(--line);border-radius:999px;padding:3px 6px 3px 10px;background:var(--panel)}
+.chip button{min-height:0;padding:0 6px;border:0;background:none;font-size:15px;line-height:1}
+.grid-scroll{overflow-x:auto}
+table.grid{border-collapse:separate;border-spacing:6px;width:100%;min-width:560px}
+.grid th{font-size:13px;color:var(--muted);font-weight:700;text-align:left;padding:0 4px}
+.grid th.m{max-width:260px;overflow-wrap:anywhere;color:var(--ink);font-size:14px}
+.cell{display:block;width:100%;text-align:left;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);min-height:72px;font-weight:500}
+.cell.on{background:var(--sel);color:var(--sel-ink);border-color:var(--sel)}
+.cell.on .meta{color:var(--sel-ink)}
+.cell .top{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.ans{font-weight:800;font-size:15px;white-space:nowrap}
+.ans.bad{color:var(--bad)}.ans.good{color:var(--good)}.cell.on .ans{color:var(--sel-ink)}
+.meta{font-size:13px;color:var(--muted);white-space:nowrap}
+.track{height:6px;border-radius:3px;background:var(--line);margin-top:8px;overflow:hidden}
+.track i{display:block;height:100%;background:var(--bar)}
+.cell.on .track{background:rgba(16,20,24,.18)}.cell.on .track i{background:var(--sel-ink)}
+.empty-cell{color:var(--muted);font-size:13px;padding:10px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.tabs button{border-color:var(--line)}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.prob{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 24px;border-top:2px solid var(--ink);padding-top:14px}
+.goal{font-size:clamp(20px,2.4vw,26px);font-weight:800;letter-spacing:-.01em;line-height:1.2;margin:2px 0 0}
+.kv{font-size:14px;color:var(--muted)}
+.kv b{color:var(--ink)}
+details{margin-top:10px;font-size:14px}
+summary{cursor:pointer;font-weight:700}
+.facts{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:13px;line-height:1.6;columns:2 340px;column-gap:28px;margin:10px 0 0;padding:12px 14px;background:var(--panel);border-radius:8px}
+.facts div{break-inside:avoid;padding-left:2.6em;text-indent:-2.6em}
+.facts span{color:var(--muted);display:inline-block;width:2.6em;text-indent:0}
+.tools{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:18px 0 12px;font-size:14px}
+.tools input[type=search]{font:inherit;font-size:16px;border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--bg);color:var(--ink);width:min(320px,100%)}
+.tools label{display:inline-flex;gap:6px;align-items:center}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding-bottom:6px}
+.col{border:1px solid var(--line);border-radius:12px;display:flex;flex-direction:column;max-height:80vh}
+.col.focus{border-color:var(--ink);box-shadow:0 0 0 2px var(--sel)}
+.col-h{padding:12px 14px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);border-radius:12px 12px 0 0}
+.col-h h3{margin:0;font-size:15px;overflow-wrap:anywhere}
+.col-h .meta{white-space:normal}
+.warn{color:var(--bad);font-size:13px;font-weight:700;margin-top:4px}
+.paras{overflow-y:auto;padding:10px;display:flex;flex-direction:column;gap:8px;background:var(--panel)}
+.p{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:6px;padding:10px 12px 10px 6px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.p:hover{border-color:var(--muted)}
+.p.hit{border-color:var(--sel);box-shadow:inset 3px 0 0 var(--sel);background:color-mix(in srgb,var(--sel) 12%,var(--bg))}
+.p.dim{opacity:.35}
+.pn{font-size:12px;color:var(--muted);font-weight:700;text-align:right;padding-top:2px;font-variant-numeric:tabular-nums}
+.pt{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:13px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}
+mark{background:var(--sel);color:var(--sel-ink);border-radius:2px}
+.raw{padding:10px 14px;border-top:1px solid var(--line)}
+.raw pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;font-family:"JetBrains Mono",ui-monospace,monospace;max-height:300px;overflow:auto;background:var(--panel);padding:10px;border-radius:8px}
+.howto{border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:var(--panel);max-width:900px}
+.howto h2{margin:0 0 6px;font-size:22px;letter-spacing:-.01em}
+.howto pre{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px;overflow-x:auto;font-size:13px;font-family:"JetBrains Mono",ui-monospace,monospace}
+.howto ol{padding-left:1.2em;margin:8px 0 0}
+.note{font-size:13px;color:var(--muted);margin-top:8px}
+@media(max-width:700px){.prob{grid-template-columns:1fr}.cols{grid-template-columns:1fr}.col{max-height:none}}
+</style>
+
+<header class="band">
+  <div class="wrap">
+    <div>
+      <h1>Target traces by depth</h1>
+      <p class="sub" id="summary">Each model's reasoning on the same problems, split into paragraphs the way the parser sees them.</p>
+    </div>
+    <div>
+      <div class="load">
+        <label class="btn" id="addLabel">Add result files<input type="file" id="file" accept=".json,.jsonl" multiple></label>
+        <button type="button" id="clear">Clear all</button>
+      </div>
+      <div class="chips" id="chips"></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="band" style="padding-top:0">
+    <div class="wrap">
+      <div class="grid-scroll" id="gridWrap"></div>
+    </div>
+  </section>
+  <section class="band" style="padding-top:0">
+    <div class="wrap" id="detail"></div>
+  </section>
+</main>
+
+<script type="application/json" id="embedded">__EMBEDDED_DATA__</script>
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const COMMAND = "python scripts/target_trace_viewer.py --models together:Qwen/Qwen3.5-9B openai:gpt-6.1-terra";
+
+let records = [];
+try { records = JSON.parse($("#embedded").textContent || "[]"); } catch (e) { records = []; }
+const state = {depth: null, model: null, q: "", showRaw: false};
+
+function key(r) { return (r.problem_id || "") + "||" + (r.model || ""); }
+function merge(list) {
+  const m = new Map(records.map(r => [key(r), r]));
+  for (const r of list) if (r && r.model && r.depth != null) m.set(key(r), r);
+  records = [...m.values()];
+}
+function models() { return [...new Set(records.map(r => r.model))].sort(); }
+function depths() { return [...new Set(records.map(r => +r.depth))].sort((a, b) => a - b); }
+function rec(depth, model) { return records.find(r => +r.depth === depth && r.model === model); }
+function ansHtml(r) {
+  if (!r) return '<span class="meta">not run</span>';
+  if (r.error) return '<span class="ans bad">error</span>';
+  const a = r.answer ?? "none";
+  const cls = r.correct === true ? "good" : r.correct === false || r.answer == null ? "bad" : "";
+  return `<span class="ans ${cls}">${esc(a)}${r.correct === true ? " ✓" : r.correct === false ? " ✗" : ""}</span>`;
+}
+function truncated(r) { return r && (r.finish === "length" || r.finish === "incomplete"); }
+
+function renderChips() {
+  $("#chips").innerHTML = models().map(m => {
+    const n = records.filter(r => r.model === m).length;
+    return `<span class="chip">${esc(m)} · ${n}<button type="button" data-rm="${esc(m)}" aria-label="Remove ${esc(m)}">×</button></span>`;
+  }).join("");
+  const ok = records.filter(r => !r.error && r.correct === true).length;
+  const scored = records.filter(r => !r.error && r.correct != null).length;
+  $("#summary").textContent = records.length
+    ? `${models().length} model${models().length === 1 ? "" : "s"} on ${depths().length} depth${depths().length === 1 ? "" : "s"}` +
+      (scored ? ` · ${ok} of ${scored} answers correct` : "") + ". Traces are split into paragraphs the way the parser sees them."
+    : "Each model's reasoning on the same problems, split into paragraphs the way the parser sees them.";
+}
+
+function renderGrid() {
+  const ms = models(), ds = depths();
+  if (!ms.length) { $("#gridWrap").innerHTML = ""; return; }
+  const maxP = Math.max(1, ...records.map(r => (r.paragraphs || []).length));
+  let h = '<table class="grid"><thead><tr><th>Model</th>' + ds.map(d => `<th>Depth ${d}</th>`).join("") + "</tr></thead><tbody>";
+  for (const m of ms) {
+    h += `<tr><th class="m" scope="row">${esc(m)}</th>`;
+    for (const d of ds) {
+      const r = rec(d, m);
+      if (!r) { h += '<td><div class="empty-cell">not run</div></td>'; continue; }
+      const n = (r.paragraphs || []).length;
+      const on = state.depth === d && state.model === m ? " on" : "";
+      const tok = r.usage && r.usage.output_tokens ? ` · ${(+r.usage.output_tokens).toLocaleString()} tok` : "";
+      h += `<td><button type="button" class="cell${on}" data-d="${d}" data-m="${esc(m)}">
+        <span class="top">${ansHtml(r)}<span class="meta">${n} para${tok}</span></span>
+        <span class="track"><i style="width:${(100 * n / maxP).toFixed(1)}%"></i></span>
+        ${truncated(r) ? '<span class="meta" style="color:var(--bad)">cut off at max tokens</span>' : ""}</button></td>`;
+    }
+    h += "</tr>";
+  }
+  $("#gridWrap").innerHTML = h + "</tbody></table>";
+}
+
+function highlight(text, q) {
+  const safe = esc(text);
+  if (!q) return safe;
+  const re = new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi");
+  return safe.replace(re, m => `<mark>${m}</mark>`);
+}
+
+function renderDetail() {
+  const det = $("#detail");
+  if (!records.length) {
+    det.innerHTML = `<div class="howto"><h2>No results loaded</h2>
+      <p>Generate traces with the script, then add the results file here (button above, or drop it on the page). Files from several people or runs are merged, so each model gets its own row.</p>
+      <pre>${esc(COMMAND)}</pre>
+      <ol><li>Models are written <code>backend:model</code>; the backend is <code>together</code>, <code>openai</code> or <code>vllm</code>.</li>
+      <li>Keys come from <code>TOGETHER_API_KEY</code> / <code>OPENAI_API_KEY</code>.</li>
+      <li>The run writes <code>results_*.json</code> (share this) and a <code>viewer_*.html</code> with the data built in.</li></ol>
+      <p class="note">Files stay in your browser; nothing is uploaded.</p></div>`;
+    return;
+  }
+  const ds = depths();
+  if (state.depth == null || !ds.includes(state.depth)) state.depth = ds[0];
+  const rows = records.filter(r => +r.depth === state.depth).sort((a, b) => a.model.localeCompare(b.model));
+  const p = rows[0];
+  const q = state.q.trim();
+  let h = '<div class="tabs" role="group" aria-label="Depth">' +
+    ds.map(d => `<button type="button" data-tab="${d}" aria-pressed="${d === state.depth}">Depth ${d}</button>`).join("") + "</div>";
+  h += `<div class="prob"><div><div class="kv">Candidate statement</div><p class="goal">${esc(p.goal)}</p></div>
+    <div class="kv">Depth <b>${esc(p.depth)}</b> · problem <b>${esc(p.problem_id)}</b><br>Expected answer <b>${esc(p.expected ?? "not given")}</b> · <b>${(p.facts || []).length}</b> facts and rules</div></div>
+    <details><summary>Facts and rules (${(p.facts || []).length})</summary><div class="facts">${(p.facts || []).map((f, i) => `<div><span>${i + 1}.</span>${esc(f)}</div>`).join("")}</div></details>`;
+  h += `<div class="tools"><input type="search" id="q" placeholder="Find in traces, e.g. a predicate" value="${esc(state.q)}" aria-label="Find in traces">
+    <label><input type="checkbox" id="raw" ${state.showRaw ? "checked" : ""}> show full model output</label>
+    <span class="meta" id="hits"></span></div>`;
+  h += `<div class="cols" style="--n:${rows.length}">`;
+  let hits = 0;
+  for (const r of rows) {
+    const paras = r.paragraphs || [];
+    const u = r.usage || {};
+    h += `<article class="col${r.model === state.model ? " focus" : ""}" id="col-${esc(r.model).replace(/[^A-Za-z0-9]/g, "_")}">
+      <div class="col-h"><h3>${esc(r.model)}</h3>
+      <div class="meta">${ansHtml(r)} · ${paras.length} paragraphs · ${u.output_tokens != null ? (+u.output_tokens).toLocaleString() + " output tokens · " : ""}${r.seconds != null ? r.seconds + " s" : ""}${r.backend ? " · " + esc(r.backend) : ""}${r.trace_source ? " · from " + esc(r.trace_source) : ""}</div>
+      ${truncated(r) ? '<div class="warn">Cut off at the max-token limit: the trace is incomplete.</div>' : ""}
+      ${r.error ? `<div class="warn">${esc(r.error)}</div>` : ""}</div><div class="paras">`;
+    paras.forEach((t, i) => {
+      const hit = q && t.toLowerCase().includes(q.toLowerCase());
+      if (hit) hits++;
+      h += `<div class="p${hit ? " hit" : q ? " dim" : ""}"><div class="pn">P${i + 1}</div><div class="pt">${highlight(t, q)}</div></div>`;
+    });
+    if (!paras.length && !r.error) h += '<div class="p"><div></div><div class="meta">Empty trace.</div></div>';
+    h += "</div>";
+    if (state.showRaw) h += `<div class="raw"><details open><summary>Model reasoning</summary><pre>${esc(r.reasoning || "(none)")}</pre></details>
+      <details open><summary>Model answer text</summary><pre>${esc(r.content || "(none)")}</pre></details></div>`;
+    h += "</article>";
+  }
+  det.innerHTML = h + "</div>";
+  $("#hits").textContent = q ? `${hits} paragraph${hits === 1 ? "" : "s"} match` : "";
+}
+
+function render() { renderChips(); renderGrid(); renderDetail(); }
+
+async function readFiles(files) {
+  const added = [];
+  for (const f of files) {
+    try {
+      const text = (await f.text()).trim();
+      const list = text.startsWith("[") ? JSON.parse(text) : text.split(/\n+/).filter(Boolean).map(l => JSON.parse(l));
+      added.push(...list);
+    } catch (e) { $("#summary").textContent = `Could not read ${f.name}: it is not a results .json or .jsonl file.`; }
+  }
+  if (added.length) { merge(added); state.depth = null; render(); }
+}
+
+document.addEventListener("click", e => {
+  const c = e.target.closest(".cell");
+  if (c) {
+    state.depth = +c.dataset.d; state.model = c.dataset.m; render();
+    const col = document.getElementById("col-" + state.model.replace(/[^A-Za-z0-9]/g, "_"));
+    if (col) col.scrollIntoView({behavior: "smooth", block: "nearest", inline: "center"});
+    return;
+  }
+  const t = e.target.closest("[data-tab]");
+  if (t) { state.depth = +t.dataset.tab; state.model = null; render(); return; }
+  const rm = e.target.closest("[data-rm]");
+  if (rm) { records = records.filter(r => r.model !== rm.dataset.rm); render(); return; }
+  if (e.target.id === "clear") { records = []; state.depth = null; state.model = null; render(); }
+});
+document.addEventListener("input", e => {
+  if (e.target.id === "q") {
+    state.q = e.target.value; const pos = e.target.selectionStart; renderDetail();
+    const el = $("#q"); el.focus(); el.setSelectionRange(pos, pos);
+  }
+});
+document.addEventListener("change", e => {
+  if (e.target.id === "file") { readFiles(e.target.files); e.target.value = ""; }
+  if (e.target.id === "raw") { state.showRaw = e.target.checked; renderDetail(); }
+});
+document.addEventListener("dragover", e => { e.preventDefault(); document.body.classList.add("drop"); });
+document.addEventListener("dragleave", e => { if (!e.relatedTarget) document.body.classList.remove("drop"); });
+document.addEventListener("drop", e => { e.preventDefault(); document.body.classList.remove("drop"); readFiles(e.dataTransfer.files); });
+
+render();
+
+// With no embedded data, load results.json published next to the page (a shared copy of the viewer).
+// Opened as a local file this fetch fails quietly and the page stays on its empty state.
+if (!records.length) {
+  fetch("results.json").then(r => r.ok ? r.json() : []).then(list => {
+    if (Array.isArray(list) && list.length) { merge(list); render(); }
+  }).catch(() => {});
+}
+}
+</script>

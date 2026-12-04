@@ -1,0 +1,6 @@
+pandas
+pyarrow
+openai>=1.40
+python-dotenv
+tqdm
+datasets

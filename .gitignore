@@ -1,0 +1,13 @@
+# Only target_trace_kit/ is tracked in this repo; everything else stays local.
+/*
+!/.gitignore
+!/target_trace_kit/
+
+# secrets (the empty template is fine)
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.pyc

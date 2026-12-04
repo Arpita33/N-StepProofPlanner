@@ -1,0 +1,143 @@
+Target Step: If Mona is not yrwbi and Mona is not nkfwo, then Mona is not ryjwd.
+"If Mona is not yrwbi and Mona is not nkfwo, then Mona is not ryjwd."
+(restatement)
+<premises>
+  <premise>If Mona is not yrwbi and Mona is not nkfwo, then Mona is not ryjwd.</premise>
+</premises>
+<conclusion>If Mona is not yrwbi and Mona is not nkfwo, then Mona is not ryjwd.</conclusion>
+
+"We have Mona is not yrwbi (fact)."
+(restatement)
+<premises>
+  <premise>Mona is not yrwbi.</premise>
+</premises>
+<conclusion>Mona is not yrwbi.</conclusion>
+
+"Need Mona not nkfwo. Can derive?"
+(backwards step: we need to prove Mona not ryjwd in order to prove Mona not ryjwd)
+<premises>
+  <premise>If Mona is not yrwbi and Mona is not nkfwo, then Mona is not ryjwd.</premise>
+  <premise>Mona is not yrwbi.</premise>
+  <premise>Mona is not nkfwo.</premise>
+</premises>
+<conclusion>Mona is not ryjwd.</conclusion>
+
+"Rule: For any X, if X is zjkid and Emma is gtire, then X is not nkfwo."
+(restatement)
+<premises>
+  <premise>For any X, if X is zjkid and Emma is gtire, then X is not nkfwo.</premise>
+</premises>
+<conclusion>For any X, if X is zjkid and Emma is gtire, then X is not nkfwo.</conclusion>
+
+"Emma is zjkid."
+(restatement)
+<premises>
+  <premise>Emma is zjkid.</premise>
+</premises>
+<conclusion>Emma is zjkid.</conclusion>
+
+"Need Emma gtire?"
+(backwards step: in order to prove Emma is not nkfwo, we need Emma is gtire; but this not helpful since above we said we needed Mona is not nkfwo)
+<premises>
+  <premise>For any X, if X is zjkid and Emma is gtire, then X is not nkfwo.</premise>
+  <premise>Emma is zjkid.</premise>
+  <premise>Emma is gtire.</premise>
+</premises>
+<conclusion>Emma is not nkfwo.</conclusion>
+
+"Or for Mona?"
+(not sure how to parse this, but we could repeat the above backwards step for Mona, which I'll write below)
+<premises>
+  <premise>For any X, if X is zjkid and Emma is gtire, then X is not nkfwo.</premise>
+  <premise>Mona is zjkid.</premise>
+  <premise>Emma is gtire.</premise>
+</premises>
+<conclusion>Mona is not nkfwo.</conclusion>
+
+"Wait "For any person X, if X is zjkid and Emma is gtire, then X is not nkfwo.""
+(restatement)
+<premises>
+  <premise>For any X, if X is zjkid and Emma is gtire, then X is not nkfwo.</premise>
+</premises>
+<conclusion>For any X, if X is zjkid and Emma is gtire, then X is not nkfwo.</conclusion>
+
+"If Emma is gtire, then any X zjkid -> not nkfwo."
+<premises>
+  <premise>For any X, if X is zjkid and Emma is gtire, then X is not nkfwo.</premise>
+  <premise>Emma is gtire.</premise>
+</premises>
+<conclusion>For any X, if X is zjkid, then X is not nkfwo.</conclusion>
+
+"But Mona not necessarily zjkid. Hmm."
+(this isnt really parseable in our language)
+
+"Other rule: For any X, if X is zjkid and X is bxvuo, then X is not nkfwo."
+(restatement)
+<premises>
+  <premise>For any X, if X is zjkid and X is bxvuo, then X is not nkfwo.</premise>
+</premises>
+<conclusion>For any X, if X is zjkid and X is bxvuo, then X is not nkfwo.</conclusion>
+
+"Emma is zjkid and?"
+(not sure how to parse this, but it at least contains a restatement)
+<premises>
+  <premise>Emma is zjkid.</premise>
+</premises>
+<conclusion>Emma is zjkid.</conclusion>
+
+"Emma fzubk, not bxvuo?"
+(first part is a restatement; second part i dont know how to parse)
+<premises>
+  <premise>Emma is fzubk.</premise>
+</premises>
+<conclusion>Emma is fzubk.</conclusion>
+
+"Mona bxvuo."
+(restatement)
+<premises>
+  <premise>Mona is bxvuo.</premise>
+</premises>
+<conclusion>Mona is bxvuo.</conclusion>
+
+"Need Mona zjkid? Not given."
+(backwards step: in order to prove Mona not nkfwo, we need to prove Mona zjkid)
+<premises>
+  <premise>For any X, if X is zjkid and X is bxvuo, then X is not nkfwo.</premise>
+  <premise>Mona is bxvuo.</premise>
+  <premise>Mona is zjkid.</premise>
+</premises>
+<conclusion>Mona is not nkfwo.</conclusion>
+
+"Rule with X=Mona: if Mona zjkid and Mona bxvuo -> Mona not nkfwo."
+(forwards step: universal elimination)
+<premises>
+  <premise>For any X, if X is zjkid and X is bxvuo, then X is not nkfwo.</premise>
+</premises>
+<conclusion>If Mona is zjkid and Mona is bxvuo, then Mona is not nkfwo.</conclusion>
+
+"Do we have Mona zjkid? There is rule:
+If Mona is not mwvhk and Emma is not mwvhk, then Mona is zjkid."
+(restatement)
+<premises>
+  <premise>If Mona is not mwvhk and Emma is not mwvhk, then Mona is zjkid.</premise>
+</premises>
+<conclusion>If Mona is not mwvhk and Emma is not mwvhk, then Mona is zjkid.</conclusion>
+
+"We have Mona not mwvhk."
+(restatement)
+<premises>
+  <premise>Mona is not mwvjk.</premise>
+</premises>
+<conclusion>Mona is not mwvjk.</conclusion>
+
+"Need Emma not mwvhk."
+(backwards step: in order to prove Mona is zjkid, we need to prove Emma not mwvhk)
+<premises>
+  <premise>If Mona is not mwvhk and Emma is not mwvhk, then Mona is zjkid.</premise>
+  <premise>Mona is not mwvhk.</premise>
+  <premise>Emma is not mwvhk.</premise>
+</premises>
+<conclusion>Emma is not mwvhk.</conclusion>
+
+"Is Emma not mwvhk? Not explicitly. Maybe derive via tkyfj? Let's inspect."
+(not sure how to parse these; maybe we can just let them be unlabeled)
