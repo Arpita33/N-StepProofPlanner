@@ -43,7 +43,9 @@ table.grid{border-collapse:separate;border-spacing:6px;width:100%;min-width:560p
 .track i{display:block;height:100%;background:var(--bar)}
 .cell.on .track{background:rgba(16,20,24,.18)}.cell.on .track i{background:var(--sel-ink)}
 .empty-cell{color:var(--muted);font-size:13px;padding:10px}
-.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.filters{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:10px 14px;align-items:center;margin-bottom:16px}
+.filters .lab{font-size:14px;font-weight:700}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
 .tabs button{border-color:var(--line)}
 .tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .prob{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 24px;border-top:2px solid var(--ink);padding-top:14px}
@@ -64,6 +66,9 @@ summary{cursor:pointer;font-weight:700}
 .col-h{padding:12px 14px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);border-radius:12px 12px 0 0}
 .col-h h3{margin:0;font-size:15px;overflow-wrap:anywhere}
 .col-h .meta{white-space:normal}
+.cgoal{font-weight:700;font-size:14px;margin:4px 0 2px}
+.col-h details{margin-top:6px;font-size:13px}
+.col-h .facts{columns:1;max-height:240px;overflow-y:auto;font-size:12px}
 .warn{color:var(--bad);font-size:13px;font-weight:700;margin-top:4px}
 .paras{overflow-y:auto;padding:10px;display:flex;flex-direction:column;gap:8px;background:var(--panel)}
 .p{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:6px;padding:10px 12px 10px 6px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
@@ -119,7 +124,8 @@ const COMMAND = "python scripts/target_trace_viewer.py --models together:Qwen/Qw
 
 let records = [];
 try { records = JSON.parse($("#embedded").textContent || "[]"); } catch (e) { records = []; }
-const state = {depth: null, model: null, q: "", showRaw: false};
+// Empty set = all. Depth and model filters combine: a trace is shown if it matches both.
+const state = {depths: new Set(), models: new Set(), focus: null, q: "", showRaw: false};
 
 function key(r) { return (r.problem_id || "") + "||" + (r.model || ""); }
 function merge(list) {
@@ -163,7 +169,7 @@ function renderGrid() {
       const r = rec(d, m);
       if (!r) { h += '<td><div class="empty-cell">not run</div></td>'; continue; }
       const n = (r.paragraphs || []).length;
-      const on = state.depth === d && state.model === m ? " on" : "";
+      const on = state.focus === key(r) ? " on" : "";
       const tok = r.usage && r.usage.output_tokens ? ` · ${(+r.usage.output_tokens).toLocaleString()} tok` : "";
       h += `<td><button type="button" class="cell${on}" data-d="${d}" data-m="${esc(m)}">
         <span class="top">${ansHtml(r)}<span class="meta">${n} para${tok}</span></span>
@@ -194,29 +200,56 @@ function renderDetail() {
       <p class="note">Files stay in your browser; nothing is uploaded.</p></div>`;
     return;
   }
-  const ds = depths();
-  if (state.depth == null || !ds.includes(state.depth)) state.depth = ds[0];
-  const rows = records.filter(r => +r.depth === state.depth).sort((a, b) => a.model.localeCompare(b.model));
-  const p = rows[0];
+  const ds = depths(), ms = models();
+  if (!state.started) { state.started = true; state.depths = new Set([ds[0]]); }   // open on one depth, not every trace
+  for (const d of [...state.depths]) if (!ds.includes(d)) state.depths.delete(d);
+  for (const m of [...state.models]) if (!ms.includes(m)) state.models.delete(m);
   const q = state.q.trim();
-  let h = '<div class="tabs" role="group" aria-label="Depth">' +
-    ds.map(d => `<button type="button" data-tab="${d}" aria-pressed="${d === state.depth}">Depth ${d}</button>`).join("") + "</div>";
-  h += `<div class="prob"><div><div class="kv">Candidate statement</div><p class="goal">${esc(p.goal)}</p></div>
-    <div class="kv">Depth <b>${esc(p.depth)}</b> · problem <b>${esc(p.problem_id)}</b><br>Expected answer <b>${esc(p.expected ?? "not given")}</b> · <b>${(p.facts || []).length}</b> facts and rules</div></div>
-    <details><summary>Facts and rules (${(p.facts || []).length})</summary><div class="facts">${(p.facts || []).map((f, i) => `<div><span>${i + 1}.</span>${esc(f)}</div>`).join("")}</div></details>`;
+  const chip = (attr, val, label, on) => `<button type="button" ${attr}="${esc(val)}" aria-pressed="${on}">${esc(label)}</button>`;
+
+  let h = `<div class="filters">
+    <span class="lab">Depth</span><div class="tabs" role="group" aria-label="Depth">` +
+      chip("data-alld", "", "All", !state.depths.size) +
+      ds.map(d => chip("data-tab", d, `Depth ${d}`, state.depths.has(d))).join("") + `</div>
+    <span class="lab">Model</span><div class="tabs" role="group" aria-label="Model">` +
+      chip("data-allm", "", "All", !state.models.size) +
+      ms.map(m => chip("data-mtab", m, m.split("/").pop(), state.models.has(m))).join("") + `</div></div>`;
+
+  const factsHtml = p => `<details><summary>Facts and rules (${(p.facts || []).length})</summary><div class="facts">${(p.facts || []).map((f, i) => `<div><span>${i + 1}.</span>${esc(f)}</div>`).join("")}</div></details>`;
+  const rows = records
+    .filter(r => (!state.depths.size || state.depths.has(+r.depth)) && (!state.models.size || state.models.has(r.model)))
+    .sort((a, b) => a.depth - b.depth || a.model.localeCompare(b.model));
+  const shownDepths = [...new Set(rows.map(r => +r.depth))];
+  const oneProblem = shownDepths.length === 1;   // all shown traces are on the same problem
+
+  if (!rows.length) {
+    h += '<p class="meta">No traces match these filters.</p>';
+  } else if (oneProblem) {
+    const p = rows[0];
+    h += `<div class="prob"><div><div class="kv">Candidate statement</div><p class="goal">${esc(p.goal)}</p></div>
+      <div class="kv">Depth <b>${esc(p.depth)}</b> · problem <b>${esc(p.problem_id)}</b><br>Expected answer <b>${esc(p.expected ?? "not given")}</b> · <b>${(p.facts || []).length}</b> facts and rules</div></div>` + factsHtml(p);
+  } else {
+    const ok = rows.filter(r => r.correct === true).length, scored = rows.filter(r => r.correct != null).length;
+    h += `<div class="prob"><div><div class="kv">Showing</div><p class="goal">${rows.length} traces · ${shownDepths.length} depths · ${new Set(rows.map(r => r.model)).size} models</p></div>
+      <div class="kv">${scored ? `<b>${ok}</b> of ${scored} correct<br>` : ""}Each card shows its own problem.</div></div>`;
+  }
+
   h += `<div class="tools"><input type="search" id="q" placeholder="Find in traces, e.g. a predicate" value="${esc(state.q)}" aria-label="Find in traces">
     <label><input type="checkbox" id="raw" ${state.showRaw ? "checked" : ""}> show full model output</label>
-    <span class="meta" id="hits"></span></div>`;
-  h += `<div class="cols" style="--n:${rows.length}">`;
+    <span class="meta" id="hits"></span></div><div class="cols">`;
   let hits = 0;
+  const oneModel = new Set(rows.map(r => r.model)).size === 1;
   for (const r of rows) {
     const paras = r.paragraphs || [];
     const u = r.usage || {};
-    h += `<article class="col${r.model === state.model ? " focus" : ""}" id="col-${esc(r.model).replace(/[^A-Za-z0-9]/g, "_")}">
-      <div class="col-h"><h3>${esc(r.model)}</h3>
-      <div class="meta">${ansHtml(r)} · ${paras.length} paragraphs · ${u.output_tokens != null ? (+u.output_tokens).toLocaleString() + " output tokens · " : ""}${r.seconds != null ? r.seconds + " s" : ""}${r.backend ? " · " + esc(r.backend) : ""}${r.trace_source ? " · from " + esc(r.trace_source) : ""}</div>
+    const title = oneProblem ? esc(r.model) : oneModel ? `Depth ${esc(r.depth)}` : `Depth ${esc(r.depth)} · ${esc(r.model)}`;
+    const problem = oneProblem ? "" : `<div class="cgoal">${esc(r.goal)}</div><div class="meta">problem ${esc(r.problem_id)} · expected ${esc(r.expected ?? "not given")}</div>`;
+    h += `<article class="col${state.focus === key(r) ? " focus" : ""}" id="${colId(r)}">
+      <div class="col-h"><h3>${title}</h3>${problem}
+      <div class="meta">${ansHtml(r)} · ${paras.length} paragraphs · ${u.output_tokens != null ? (+u.output_tokens).toLocaleString() + " output tokens · " : ""}${r.seconds != null ? r.seconds + " s" : ""}${r.trace_source ? " · from " + esc(r.trace_source) : ""}</div>
       ${truncated(r) ? '<div class="warn">Cut off at the max-token limit: the trace is incomplete.</div>' : ""}
-      ${r.error ? `<div class="warn">${esc(r.error)}</div>` : ""}</div><div class="paras">`;
+      ${r.error ? `<div class="warn">${esc(r.error)}</div>` : ""}
+      ${oneProblem ? "" : factsHtml(r)}</div><div class="paras">`;
     paras.forEach((t, i) => {
       const hit = q && t.toLowerCase().includes(q.toLowerCase());
       if (hit) hits++;
@@ -232,6 +265,8 @@ function renderDetail() {
   $("#hits").textContent = q ? `${hits} paragraph${hits === 1 ? "" : "s"} match` : "";
 }
 
+function colId(r) { return "col-" + key(r).replace(/[^A-Za-z0-9]/g, "_"); }
+
 function render() { renderChips(); renderGrid(); renderDetail(); }
 
 async function readFiles(files) {
@@ -243,22 +278,31 @@ async function readFiles(files) {
       added.push(...list);
     } catch (e) { $("#summary").textContent = `Could not read ${f.name}: it is not a results .json or .jsonl file.`; }
   }
-  if (added.length) { merge(added); state.depth = null; render(); }
+  if (added.length) { merge(added); state.focus = null; render(); }
 }
 
 document.addEventListener("click", e => {
   const c = e.target.closest(".cell");
   if (c) {
-    state.depth = +c.dataset.d; state.model = c.dataset.m; render();
-    const col = document.getElementById("col-" + state.model.replace(/[^A-Za-z0-9]/g, "_"));
-    if (col) col.scrollIntoView({behavior: "smooth", block: "nearest", inline: "center"});
+    // a grid cell shows its depth, keeping the model filter; the clicked trace is highlighted
+    state.depths = new Set([+c.dataset.d]);
+    if (state.models.size && !state.models.has(c.dataset.m)) state.models.add(c.dataset.m);
+    const r = rec(+c.dataset.d, c.dataset.m);
+    state.focus = r ? key(r) : null; render();
+    const col = r && document.getElementById(colId(r));
+    if (col) col.scrollIntoView({behavior: "smooth", block: "nearest"});
     return;
   }
+  const toggle = (set, v) => { set.has(v) ? set.delete(v) : set.add(v); state.focus = null; render(); };
   const t = e.target.closest("[data-tab]");
-  if (t) { state.depth = +t.dataset.tab; state.model = null; render(); return; }
+  if (t) { toggle(state.depths, +t.dataset.tab); return; }
+  const mt = e.target.closest("[data-mtab]");
+  if (mt) { toggle(state.models, mt.dataset.mtab); return; }
+  if (e.target.closest("[data-alld]")) { state.depths.clear(); state.focus = null; render(); return; }
+  if (e.target.closest("[data-allm]")) { state.models.clear(); state.focus = null; render(); return; }
   const rm = e.target.closest("[data-rm]");
   if (rm) { records = records.filter(r => r.model !== rm.dataset.rm); render(); return; }
-  if (e.target.id === "clear") { records = []; state.depth = null; state.model = null; render(); }
+  if (e.target.id === "clear") { records = []; state.depths.clear(); state.models.clear(); state.focus = null; render(); }
 });
 document.addEventListener("input", e => {
   if (e.target.id === "q") {

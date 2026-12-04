@@ -1,4 +1,3 @@
-Target Step: If Mona is not yrwbi and Mona is not nkfwo, then Mona is not ryjwd.
 "If Mona is not yrwbi and Mona is not nkfwo, then Mona is not ryjwd."
 (restatement)
 <premises>

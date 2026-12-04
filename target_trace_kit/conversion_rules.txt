@@ -1,0 +1,97 @@
+1. FACT or RULE RESTATEMENT
+
+When the reasoning explicitly recalls a given logical form A:
+
+Example input sentence: 
+"We have Anna not frim."
+
+Expected example output:
+<Premises><Premise>Anna is not frim.</Premise></Premises><Conclusion>Anna is not frim.</Conclusion>
+
+2. MODUS PONENS (IMPLICATION ELIMINATION)
+
+"So Anna zent."
+
+<Premises><Premise>If Anna is blorp and Anna is not frim, then Anna is zent.</Premise><Premise>Anna is blorp.</Premise><Premise>Anna is not frim.</Premise></Premises><Conclusion>Anna is zent.</Conclusion>
+
+
+3. UNIVERSALLY QUANTIFIED RULE APPLICATION
+
+
+Preserve the original universally quantified rule and instantiate
+its antecedents and conclusion for the relevant individual.
+
+
+Example:
+"Using the rule for X=Anna, Anna is mulp."
+
+
+<Premises><Premise>For any person X, if X is zent, then X is mulp.</Premise><Premise>Anna is zent.</Premise></Premises><Conclusion>Anna is mulp.</Conclusion>
+
+4. RULE APPLICATION WITH A DISJUNCTIVE CONSEQUENT
+
+
+If a rule R states "If A, then B or C":
+
+
+Expected example output:
+<Premises><Premise>If Anna is mulp, then Anna is tolv or Anna is wint.</Premise><Premise>Anna is mulp.</Premise></Premises><Conclusion>Anna is tolv or Anna is wint.</Conclusion>
+
+
+Preserve the entire disjunction. Do not independently conclude
+either disjunct from the rule application.
+
+
+5. DISJUNCTIVE SYLLOGISM
+
+
+When the reasoning eliminates one option of a disjunction using
+a statement that contradicts that option:
+
+
+Example:
+"Anna is mulp or Anna is dorv. Anna is not dorv,
+so Anna is mulp."
+
+
+<Premises><Premise>Anna is mulp or Anna is dorv.</Premise><Premise>Anna is not dorv.</Premise></Premises><Conclusion>Anna is mulp.</Conclusion>
+
+
+This is a separate step from the rule application that produced
+the disjunction.
+
+
+6. REASONING BY CASES
+
+
+When the reasoning derives C under each alternative of "A or B",
+output each explicitly performed case-specific derivation separately.
+
+
+When the reasoning combines the cases:
+
+
+Expected example output:
+<Premises><Premise>Anna is tolv.</Premise><Premise>If Anna is tolv, then Anna is pesk.</Premise></Premises><Conclusion>Anna is pesk.</Conclusion>
+
+
+<Premises><Premise>Anna is wint.</Premise><Premise>For any person X, if X is wint, then X is pesk.</Premise></Premises><Conclusion>Anna is pesk.</Conclusion>
+<Premises><Premise>Anna is tolv or Anna is wint.</Premise><Premise>If Anna is tolv, then Anna is pesk.</Premise><Premise>If Anna is wint, then Anna is pesk.</Premise></Premises><Conclusion>Anna is pesk.</Conclusion>
+
+
+7. BACKWARD REASONING
+
+
+When the reasoning pursues a target C that needs to be established,
+using a rule R of the form "If A and B, then C":
+
+
+Example:
+Suppose the goal is to prove that Anna is zent (e.g., if we previously concluded that we need Anna is zent), and the next sentence is “Need Anna not frim.”
+
+
+<Premises><Premise>If Anna is blorp and Anna is not frim, then Anna is zent.</Premise><Premise>Anna is blorp.</Premise><Premise>Anna is not frim.</Premise></Premises><Conclusion>Anna is zent.</Conclusion>
+
+
+
+
