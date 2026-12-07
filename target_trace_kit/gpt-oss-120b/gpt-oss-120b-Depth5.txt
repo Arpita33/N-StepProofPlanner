@@ -1,9 +1,19 @@
 "We need to see if from given facts and rules we can derive "David is not qudim". Let's list facts:"
 (goal restatement, no conversion necessary)
 
-"1. If Jack not rinmi -> Jack zdeao. (Rule)
-2. Jack not rinmi. (Fact)"
-(not part of reasoning, no conversion necessary)
+"1. If Jack not rinmi -> Jack zdeao. (Rule)"
+(restatement)
+<premises>
+  <premise>If Jack is not rinmi, then Jack is zdeao.</premise>
+</premises>
+<conclusion>If Jack is not rinmi, then Jack is zdeao.</conclusion>
+
+"2. Jack not rinmi. (Fact)"
+<premises>
+  <premise>Jack is not rinmi.</premise>
+</premises>
+<conclusion>Jack is not rinmi.</conclusion>
+
 
 "Thus Jack zdeao (by 1)."
 (forward step: modus ponens)
@@ -180,9 +190,9 @@
 (forward step: modus ponens)
 <premises>
   <premise>If David is pfwwg, then Jack is khlbn.</premise>
-  <premise>Jack is khlbn.</premise>
+  <premise>David is pfwwg.</premise>
 </premises>
-<conclusion>David is pfwwg.</conclusion>
+<conclusion>Jack is khlbn.</conclusion>
 
 "Jack khlbn -> Jack unwru (34)."
 (universal quantifier instantiation)
@@ -216,6 +226,11 @@
 <conclusion>David is unwru.</conclusion>
 
 "Thus we have David not mwuxg (fact) and David unwru (derived) => by rule 17, David not qudim."
+(restatement)
+<premises>
+  <premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
+</premises>
+<conclusion>If David is not mwuxg and David is unwru, then David is not qudim.</conclusion>
 (forward step: modus ponens)
 <premises>
   <premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
