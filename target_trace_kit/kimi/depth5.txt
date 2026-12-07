@@ -1,0 +1,172 @@
+Should examine facts derive David not qudim via rule: If David not mwuxg and David unwru, then David not qudim.
+(restatement)
+<premises>
+<premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
+<premise>David is not mwuxg.</premise>
+<premise>David is unwru.</premise>
+</premises>
+<conclusion>
+David is not qudim.
+</conclusion>
+
+Given David not mwuxg.
+(restatement)
+<premises>
+<premise>
+David is not mwuxg.
+</premise>
+</premises>
+<conclusion>David is not mwuxg.
+</conclusion>
+
+Should have David unwru.
+(Need step?)
+<premises>
+<premise>
+If David is not mwuxg and David is unwru, then David is not qudim.
+</premise>
+<premise>David is not mwuxg.</premise>
+<premise>David is unwru.</premise>
+</premises>
+<conclusion>David is not qudim.
+</conclusion>
+
+Rule if Jack unwru and David not cvaxm then David unwru.
+(restatement)
+<premises>
+<premise>
+ If Jack is unwru and David is not cvaxm, then David is unwru.
+</premise>
+</premises>
+<conclusion>
+If Jack is unwru and David is not cvaxm, then David is unwru.
+</conclusion>
+
+
+David not cvaxm given.
+(restatement)
+<premises>
+<premise>David is not cvaxm.</premise>
+</premises>
+<conclusion>David is not cvaxm.</conclusion>
+
+Should have Jack unwru.
+(Need step)
+<premises>
+<premise>
+ If Jack is unwru and David is not cvaxm, then David is unwru.
+</premise>
+<premise>David is not cvaxm.</premise>
+<premise>Jack is unwru.</premise>
+</premises>
+<conclusion>David is unwru.</conclusion>
+
+For any X if X khlbn then X unwru.
+(restatement)
+<premises><premise>For any person X, if X is khlbn, then X is unwru.</premise><premises><conclusion>For any person X, if X is khlbn, then X is unwru.</conclusion>
+
+Should have Jack khlbn.
+(Need step)
+(back step)
+<premises>
+<premise>For any person X, if X is khlbn, then X is unwru.</premise>
+<premise>Jack is khlbn.</premise>
+</premises>
+<conclusion>Jack is unwru.</conclusion>
+
+If David pfwwg then Jack khlbn.
+<premises>
+<premise>If David is pfwwg, then Jack is khlbn.</premise>
+</premises>
+<conclusion>If David is pfwwg, then Jack is khlbn.</conclusion>
+
+If Jack not cvaxm then David pfwwg.
+(restatement)
+<premises>
+<premise>If Jack is not cvaxm, then David is pfwwg.</premise>
+</premises>
+<conclusion>If Jack is not cvaxm, then David is pfwwg.</conclusion>
+
+Jack not cvaxm given.
+(restatement)
+<premises>
+<premise>Jack is not cvaxm.</premise>
+</premises>
+<conclusion>Jack is not cvaxm.</conclusion>
+
+So chain: Jack not cvaxm -> David pfwwg -> Jack khlbn -> Jack unwru.
+<premises>
+<premise>If Jack is not cvaxm, then David is pfwwg.</premise>
+<premise>Jack is not cvaxm.</premise>
+</premises>
+<conclusion>David is pfwwg.</conclusion>
+
+
+<premises>
+<premise>If David is pfwwg, then Jack is khlbn.</premise>
+<premise>David is pfwwg.</premise>
+</premises>
+<conclusion>Jack is khlbn.</conclusion>
+
+“Then Jack unwru.”
+<premises>
+<premise>For any person X, if X is khlbn, then X is unwru.</premise>
+<premise>Jack is khlbn.</premise>
+</premises>
+<conclusion>Jack is unwru.</conclusion>
+
+“David not cvaxm given -> David unwru.”
+(restatement)
+<premise>David is not cvaxm.</premise>
+</premises>
+<conclusion>David is unwru.
+</conclusion>
+
+(forward - rule application)
+<premises>
+<premise>
+ If Jack is unwru and David is not cvaxm, then David is unwru.
+</premise>
+<premise>David is not cvaxm.</premise>
+<premise>Jack is unwru.</premise>
+</premises>
+<conclusion>David is unwru.</conclusion>
+
+David not mwuxg given
+(restatement)
+<premises>
+<premise>
+David is not mwuxg.
+</premise>
+</premises>
+<conclusion>David is not mwuxg.
+</conclusion>
+
+If David is not mwuxg and David is unwru, then David is not qudim.
+</premise>
+<premise>David is not mwuxg.</premise>
+<premise>David is unwru.</premise>
+</premises>
+<conclusion>David is not qudim.
+</conclusion>
+
+I'll verify all: Jack is not cvaxm fact.
+(restatement)
+<premises>
+<premise>Jack is not cvaxm.</premise>
+</premises>
+<conclusion>Jack is not cvaxm.</conclusion>
+
+If Jack not cvaxm then David pfwwg.
+(restatement or modus ponens?)
+
+
+If David pfwwg then Jack khlbn.
+(restatement or modus)
+
+
+For any X khlbn -> unwru, so Jack unwru.
+If Jack unwru and David not cvaxm then David unwru. 
+David not cvaxm fact. David not mwuxg fact. 
+If David not mwuxg and David unwru then David not qudim. 
+Yes. 
