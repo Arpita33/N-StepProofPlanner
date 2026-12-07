@@ -1,0 +1,232 @@
+"We need to see if from given facts and rules we can derive "David is not qudim". Let's list facts:"
+(goal restatement, no conversion necessary)
+
+"1. If Jack not rinmi -> Jack zdeao. (Rule)
+2. Jack not rinmi. (Fact)"
+(not part of reasoning, no conversion necessary)
+
+"Thus Jack zdeao (by 1)."
+(forward step: modus ponens)
+<premises>
+  <premise>If Jack is not rinmi, then Jack is zdeao.</premise>
+  <premise>Jack is not rinmi.</premise>
+</premises>
+<conclusion>Jack is zdeao.</conclusion>
+
+"3. If David not fiwsm -> (David not qbeke) or (Jack not fiwsm). (Rule)
+4. Jack rjugv. (Fact)
+5. David not mwuxg. (Fact)
+6. Jack fiwsm. (Fact)
+7. If David not jtvmx -> David not xbxjp. (Rule)
+8. If David not rinmi and David iehuk -> Jack not bjjid. (Rule)
+9. If Jack not rrvdx and Jack not tlpaw -> (Jack not qudim) or (Jack not rjugv). (Rule)
+10. David not qcxnc. (Fact)
+11. For any X, if X not srfqx and X not qbeke -> X rjugv. (Rule)
+12. David not rinmi. (Fact)
+13. If Jack unwru and David not cvaxm -> David unwru. (Rule)
+14. If David not zqzgp and David zdeao -> David awvei. (Rule)
+15. If David cdwgi -> David not ktbnj. (Rule)
+16. David not bjjid. (Fact)
+17. If David not mwuxg and David unwru -> David not qudim. (Rule)
+18. If David not sstph -> David zhdrf. (Rule)
+19. David not jtvmx. (Fact)
+20. David not sstph. (Fact)
+21. Jack not cvaxm. (Fact)
+22. David not srfqx. (Fact)
+23. If David not bjjid and Jack not bjjid -> David not zqzgp. (Rule)
+24. If Jack not cvaxm -> David pfwwg. (Rule)
+25. If David pfwwg -> Jack khlbn. (Rule)
+26. David not nzlgw. (Fact)
+27. If David rjugv and Jack rjugv -> David azhvd. (Rule)
+28. For any X, if X nzlgw and X not xbxjp -> X cdwgi. (Rule)
+29. For any X, if X not qcxnc and X not ktbnj -> X not xqxew. (Rule)
+30. If David not xqxew -> David not uhtpm. (Rule)
+31. David not kxqwj. (Fact)
+32. David not cvaxm. (Fact)
+33. If Jack zdeao -> David iehuk. (Rule)
+34. For any X, if X khlbn -> X unwru. (Rule)"
+(not part of reasoning, no conversion necessary)
+
+"Goal: David not qudim."
+(goal restatement, no conversion necessary)
+
+"We have rule 17: If David not mwuxg and David unwru -> David not qudim."
+(restatement)
+<premises>
+  <premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
+</premises>
+<conclusion>If David is not mwuxg and David is unwru, then David is not qudim.</conclusion>
+
+"We have David not mwuxg (fact)."
+(restatement)
+<premises>
+  <premise>David is not mwuxg.</premise>
+</premises>
+<conclusion>David is not mwuxg.</conclusion>
+
+"Need David unwru."
+(back step)
+<premises>
+  <premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
+  <premise>David is not mwuxg.</premise>
+  <premise>David is unwru.</premise>
+</premises>
+<conclusion>David is not qudim.</conclusion>
+
+"How to get David unwru? Several ways:"
+(not part of reasoning, no conversion necessary)
+
+"- Rule 13: If Jack unwru and David not cvaxm -> David unwru."
+(restatement)
+<premises>
+  <premise>If Jack is unwru and David is not cvaxm, then David is unwru.</premise>
+</premises>
+<conclusion>If Jack is unwru and David is not cvaxm, then David is unwru.</conclusion>
+
+"We have David not cvaxm (fact)."
+(restatement)
+<premises>
+  <premise>David is not cvaxm.</premise>
+</premises>
+<conclusion>David is not cvaxm.</conclusion>
+
+"Need Jack unwru."
+(back step)
+<premises>
+  <premise>If Jack is unwru and David is not cvaxm, then David is unwru.</premise>
+  <premise>Jack is unwru.</premise>
+  <premise>David is not cvaxm.</premise>
+</premises>
+<conclusion>David is unwru.</conclusion>
+
+"- Rule 34: If X khlbn -> X unwru."
+(restatement)
+<premises>
+  <premise>For any person X, if X is khlbn, then X is unwru.</premise>
+</premises>
+<conclusion>For any person X, if X is khlbn, then X is unwru.</conclusion>
+
+"So need Jack khlbn."
+(back step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is khlbn, then X is unwru.</premise>
+  <premise>Jack is khlbn.</premise>
+</premises>
+<conclusion>Jack is unwru.</conclusion>
+
+"- Rule 25: If David pfwwg -> Jack khlbn."
+(restatement)
+<premises>
+  <premise>If David is pfwwg, then Jack is khlbn.</premise>
+</premises>
+<conclusion>If David is pfwwg, then Jack is khlbn.</conclusion>
+
+"So need David pfwwg."
+(back step)
+<premises>
+  <premise>If David is pfwwg, then Jack is khlbn.</premise>
+  <premise>Jack is khlbn.</premise>
+</premises>
+<conclusion>David is pfwwg.</conclusion>
+
+"- Rule 24: If Jack not cvaxm -> David pfwwg."
+(restatement)
+<premises>
+  <premise>If Jack is not cvaxm, then David is pfwwg.</premise>
+</premises>
+<conclusion>If Jack is not cvaxm, then David is pfwwg.</conclusion>
+
+"Jack not cvaxm is fact."
+(restatement)
+<premises>
+  <premise>Jack is not cvaxm.</premise>
+</premises>
+<conclusion>Jack is not cvaxm.</conclusion>
+
+"So David pfwwg holds."
+(forward step: modus ponens)
+<premises>
+  <premise>If Jack is not cvaxm, then David is pfwwg.</premise>
+  <premise>Jack is not cvaxm.</premise>
+</premises>
+<conclusion>David is pfwwg.</conclusion>
+
+"Thus:"
+(not part of reasoning, no conversion needed)
+
+"Jack not cvaxm -> David pfwwg (24)."
+(restatement)
+<premises>
+  <premise>If Jack is not cvaxm, then David is pfwwg.</premise>
+</premises>
+<conclusion>If Jack is not cvaxm, then David is pfwwg.</conclusion>
+
+"So David pfwwg."
+(forward step: modus ponens)
+<premises>
+  <premise>If Jack is not cvaxm, then David is pfwwg.</premise>
+  <premise>Jack is not cvaxm.</premise>
+</premises>
+<conclusion>David is pfwwg.</conclusion>
+
+"David pfwwg -> Jack khlbn (25)."
+(restatement)
+<premises>
+  <premise>If David is pfwwg, then Jack is khlbn.</premise>
+</premises>
+<conclusion>If David is pfwwg, then Jack is khlbn.</conclusion>
+
+"So Jack khlbn."
+(forward step: modus ponens)
+<premises>
+  <premise>If David is pfwwg, then Jack is khlbn.</premise>
+  <premise>Jack is khlbn.</premise>
+</premises>
+<conclusion>David is pfwwg.</conclusion>
+
+"Jack khlbn -> Jack unwru (34)."
+(universal quantifier instantiation)
+<premises>
+  <premise>For any person X, if X is khlbn, then X is unwru.</premise>
+</premises>
+<conclusion>If Jack is khlbn, then Jack is unwru.</conclusion>
+
+"So Jack unwru."
+(forward step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is khlbn, then X is unwru.</premise>
+  <premise>Jack is khlbn.</premise>
+</premises>
+<conclusion>Jack is unwru.</conclusion>
+
+"Now with Jack unwru and David not cvaxm (true) => David unwru (13)."
+(restatement)
+<premises>
+  <premise>If Jack is unwru and David is not cvaxm, then David is unwru.</premise>
+</premises>
+<conclusion>If Jack is unwru and David is not cvaxm, then David is unwru.</conclusion>
+
+"So David unwru."
+(forward step: modus ponens)
+<premises>
+  <premise>If Jack is unwru and David is not cvaxm, then David is unwru.</premise>
+  <premise>Jack is unwru.</premise>
+  <premise>David is not cvaxm.</premise>
+</premises>
+<conclusion>David is unwru.</conclusion>
+
+"Thus we have David not mwuxg (fact) and David unwru (derived) => by rule 17, David not qudim."
+(forward step: modus ponens)
+<premises>
+  <premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
+  <premise>David is not mwuxg.</premise>
+  <premise>David is unwru.</premise>
+</premises>
+<conclusion>David is not qudim.</conclusion>
+
+"Thus provable. So answer yes.
+
+Check any potential contradictions? Not needed.
+
+Thus output <answer>yes</answer>."
+(not part of reasoning, no conversion needed)
