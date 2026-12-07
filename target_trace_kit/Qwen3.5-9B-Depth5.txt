@@ -569,7 +569,19 @@ The user wants to determine if the statement "David is not qudim" is true based 
 <conclusion>Jack is not cvaxm.</conclusion>
 
 “This chain establishes Jack is khlbn and thus Jack is unwru.”
-(back step)
+(forward - rule application)
+<premises>
+<premise>If Jack is not cvaxm, then David is pfwwg.</premise>
+<premise>Jack is not cvaxm.</premise>
+</premises>
+<conclusion>David is pfwwg.</conclusion>
+
+<premises>
+<premise>If David is pfwwg, then Jack is khlbn.</premise>
+<premise>David is pfwwg.</premise>
+</premises>
+<conclusion>Jack is khlbn.</conclusion>
+
 <premises>
 <premise>For any person X, if X is khlbn, then X is unwru.</premise>
 <premise>Jack is khlbn.</premise>
