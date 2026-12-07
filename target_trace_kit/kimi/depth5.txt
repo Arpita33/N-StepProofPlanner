@@ -2,11 +2,9 @@ Should examine facts derive David not qudim via rule: If David not mwuxg and Dav
 (restatement)
 <premises>
 <premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
-<premise>David is not mwuxg.</premise>
-<premise>David is unwru.</premise>
 </premises>
 <conclusion>
-David is not qudim.
+If David is not mwuxg and David is unwru, then David is not qudim.
 </conclusion>
 
 Given David not mwuxg.
