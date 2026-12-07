@@ -158,15 +158,42 @@ I'll verify all: Jack is not cvaxm fact.
 <conclusion>Jack is not cvaxm.</conclusion>
 
 If Jack not cvaxm then David pfwwg.
-(restatement or modus ponens?)
-
+<premises>
+<premise>If Jack is not cvaxm, then David is pfwwg.</premise>
+</premises>
+<conclusion>If Jack is not cvaxm, then David is pfwwg.</conclusion>
 
 If David pfwwg then Jack khlbn.
-(restatement or modus)
-
+<premises>
+<premise>If David is pfwwg, then Jack is khlbn.</premise>
+</premises>
+<conclusion>If David is pfwwg, then Jack is khlbn.</conclusion>
 
 For any X khlbn -> unwru, so Jack unwru.
-If Jack unwru and David not cvaxm then David unwru. 
-David not cvaxm fact. David not mwuxg fact. 
-If David not mwuxg and David unwru then David not qudim. 
-Yes. 
+<premises>
+<premise>For any person X, if X is khlbn, then X is unwru.</premise>
+</premises>
+<conclusion>For any person X, if X is khlbn, then X is unwru.</conclusion>
+
+If Jack unwru and David not cvaxm then David unwru.
+<premises>
+<premise>
+ If Jack is unwru and David is not cvaxm, then David is unwru.
+</premise>
+</premises>
+<conclusion>If Jack is unwru and David is not cvaxm, then David is unwru.</conclusion>
+
+David not cvaxm fact.
+<premises>
+<premise>David is not cvaxm.</premise>
+</premises>
+<conclusion>David is not cvaxm.
+</conclusion>
+
+David not mwuxg fact.
+<premises>
+<premise>
+David is not mwuxg.
+</premise>
+</premises>
+Yes.
