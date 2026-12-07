@@ -1,0 +1,1052 @@
+Entire reasoning trace:
+The user wants to determine if the statement "David is not qudim" is true based on a set of provided facts.
+
+1.  **Analyze the Goal:** Prove "David is not qudim".
+
+2.  **List the Facts:**
+    *   F1: If Jack is not rinmi, then Jack is zdeao.
+    *   F2: Jack is not rinmi.
+    *   F3: If David is not fiwsm, then David is not qbeke or Jack is not fiwsm.
+    *   F4: Jack is rjugv.
+    *   F5: David is not mwuxg.
+    *   F6: Jack is fiwsm.
+    *   F7: If David is not jtvmx, then David is not xbxjp.
+    *   F8: If David is not rinmi and David is iehuk, then Jack is not bjjid.
+    *   F9: If Jack is not rrvdx and Jack is not tlpaw, then Jack is not qudim or Jack is not rjugv.
+    *   F10: David is not qcxnc.
+    *   F11: For any X, if X is not srfqx and X is not qbeke, then X is rjugv.
+    *   F12: David is not rinmi.
+    *   F13: If Jack is unwru and David is not cvaxm, then David is unwru.
+    *   F14: If David is not zqzgp and David is zdeao, then David is awvei.
+    *   F15: If David is cdwgi, then David is not ktbnj.
+    *   F16: David is not bjjid.
+    *   F17: If David is not mwuxg and David is unwru, then David is not qudim.
+    *   F18: If David is not sstph, then David is zhdrf.
+    *   F19: David is not jtvmx.
+    *   F20: David is not sstph.
+    *   F21: Jack is not cvaxm.
+    *   F22: David is not srfqx.
+    *   F23: If David is not bjjid and Jack is not bjjid, then David is not zqzgp.
+    *   F24: If Jack is not cvaxm, then David is pfwwg.
+    *   F25: If David is pfwwg, then Jack is khlbn.
+    *   F26: David is not nzlgw.
+    *   F27: If David is rjugv and Jack is rjugv, then David is azhvd.
+    *   F28: For any person X, if X is nzlgw and X is not xbxjp, then X is cdwgi.
+    *   F29: For any person X, if X is not qcxnc and X is not ktbnj, then X is not xqxew.
+    *   F30: If David is not xqxew, then David is not uhtpm.
+    *   F31: David is not kxqwj.
+    *   F32: David is not cvaxm.
+    *   F33: If Jack is zdeao, then David is iehuk.
+    *   F34: For any person X, if X is khlbn, then X is unwru.
+
+3.  **Trace the Logic for "David is not qudim":**
+    *   Look for rules that conclude "David is not qudim".
+    *   Found F17: If David is not mwuxg and David is unwru, then David is not qudim.
+    *   We know from F5: David is not mwuxg.
+    *   So, we need to prove: David is unwru.
+
+4.  **Trace the Logic for "David is unwru":**
+    *   Look for rules that conclude "David is unwru".
+    *   Found F13: If Jack is unwru and David is not cvaxm, then David is unwru.
+    *   We need to prove: Jack is unwru.
+    *   We know from F32: David is not cvaxm.
+    *   So, we need to prove: Jack is unwru.
+    *   Look for rules that conclude "Jack is unwru".
+    *   Found F34: For any person X, if X is khlbn, then X is unwru.
+    *   So, we need to prove: Jack is khlbn.
+    *   Look for rules that conclude "Jack is khlbn".
+    *   Found F25: If David is pfwwg, then Jack is khlbn.
+    *   So, we need to prove: David is pfwwg.
+    *   Look for rules that conclude "David is pfwwg".
+    *   Found F24: If Jack is not cvaxm, then David is pfwwg.
+    *   So, we need to prove: Jack is not cvaxm.
+    *   Look for facts regarding Jack is not cvaxm.
+    *   Found F21: Jack is not cvaxm.
+
+5.  **Verify the Chain:**
+    1.  F21: Jack is not cvaxm. (Fact)
+    2.  F24: If Jack is not cvaxm, then David is pfwwg. -> David is pfwwg.
+    3.  F25: If David is pfwwg, then Jack is khlbn. -> Jack is khlbn.
+    4.  F34: For any person X, if X is khlbn, then X is unwru. -> Jack is unwru.
+    5.  F32: David is not cvaxm. (Fact)
+    6.  F13: If Jack is unwru and David is not cvaxm, then David is unwru. -> David is unwru.
+    7.  F5: David is not mwuxg. (Fact)
+    8.  F17: If David is not mwuxg and David is unwru, then David is not qudim. -> David is not qudim.
+
+6.  **Conclusion:** The statement "David is not qudim" is logically derivable from the facts.
+
+7.  **Double Check:**
+    *   F21: Jack is not cvaxm.
+    *   F24: Jack is not cvaxm -> David is pfwwg.
+    *   F25: David is pfwwg -> Jack is khlbn.
+    *   F34: X is khlbn -> X is unwru. (Apply to Jack). Jack is unwru.
+    *   F32: David is not cvaxm.
+    *   F13: Jack is unwru AND David is not cvaxm -> David is unwru.
+    *   F5: David is not mwuxg.
+    *   F17: David is not mwuxg AND David is unwru -> David is not qudim.
+
+    All premises used are explicitly stated facts or derived from facts. No contradictions found in this specific chain.
+
+    Let's check if there are any conflicting facts.
+    *   David is not qudim is the target.
+    *   Is there a fact "David is qudim"? No.
+    *   Is there a rule "If ..., then David is qudim"?
+        *   F14 concludes awvei.
+        *   F23 concludes not zqzgp.
+        *   F30 concludes not uhtpm.
+        *   F15 concludes not ktbnj.
+    *   No direct conflict found.
+
+    The derivation holds.
+
+    Steps:
+    1. Start with F21: Jack is not cvaxm.
+    2. Use F24: Since Jack is not cvaxm, David is pfwwg.
+    3. Use F25: Since David is pfwwg, Jack is khlbn.
+    4. Use F34: Since Jack is khlbn, Jack is unwru.
+    5. Use F32: David is not cvaxm.
+    6. Use F13: Since Jack is unwru and David is not cvaxm, David is unwru.
+    7. Use F5: David is not mwuxg.
+    8. Use F17: Since David is not mwuxg and David is unwru, David is not qudim.
+
+    The logic is sound.
+
+    Answer is yes.
+
+    Wait, let me re-read F34 carefully. "For any person X, if X is khlbn, then X is unwru."
+    F25: "If David is pfwwg, then Jack is khlbn."
+    F24: "If Jack is not cvaxm, then David is pfwwg."
+    F21: "Jack is not cvaxm."
+    This chain establishes Jack is khlbn and thus Jack is unwru.
+    F32: "David is not cvaxm."
+    F13: "If Jack is unwru and David is not cvaxm, then David is unwru."
+    This establishes David is unwru.
+    F5: "David is not mwuxg."
+    F17: "If David is not mwuxg and David is unwru, then David is not qudim."
+    This establishes David is not qudim.
+
+    Everything aligns perfectly.
+
+    Is there any negation involved that might flip things?
+    F17: If (not mwuxg) and (unwru) -> (not qudim).
+    We have (not mwuxg).
+    We have (unwru).
+    Result: (not qudim).
+    Matches candidate statement.
+
+    Final check of the text provided.
+    "If David is not mwuxg and David is unwru, then David is not qudim." -> F17.
+    "David is not mwuxg." -> F5.
+    "If Jack is unwru and David is not cvaxm, then David is unwru." -> F13.
+    "David is not cvaxm." -> F32.
+    "For any person X, if X is khlbn, then X is unwru." -> F34.
+    "If David is pfwwg, then Jack is khlbn." -> F25.
+    "If Jack is not cvaxm, then David is pfwwg." -> F24.
+    "Jack is not cvaxm." -> F21.
+
+    Chain is complete and valid.
+
+    One check: Are there any other constraints?
+    "For any person X, if X is nzlgw and X is not xbxjp, then X is cdwgi."
+    "David is not nzlgw."
+    "David is not bjjid."
+    "If David is not bjjid and Jack is not bjjid, then David is not zqzgp."
+    "Jack is not cvaxm."
+    "If Jack is not cvaxm, then David is pfwwg."
+    "If David is pfwwg, then Jack is khlbn."
+    "David is not nzlgw."
+    "If David is rjugv and Jack is rjugv, then David is azhvd."
+    "Jack is rjugv."
+    "David is not srfqx."
+    "For any X, if X is not srfqx and X is not qbeke, then X is rjugv."
+    "David is not qcxnc."
+    "For any person X, if X is not qcxnc and X is not ktbnj, then X is not xqxew."
+    "If David is not xqxew, then David is not uhtpm."
+    "David is not kxqwj."
+    "David is not cvaxm." (Repeated)
+    "If Jack is zdeao, then David is iehuk."
+    "If David is not zqzgp and David is zdeao, then David is awvei."
+    "David is not sstph."
+    "If David is not sstph, then David is zhdrf."
+    "If David is not mwuxg and David is unwru, then David is not qudim."
+    "If David is not jtvmx, then David is not xbxjp."
+    "David is not jtvmx."
+    "If David is not rinmi and David is iehuk, then Jack is not bjjid."
+    "David is not rinmi."
+    "Jack is fiwsm."
+    "If David is not fiwsm, then David is not qbeke or Jack is not fiwsm."
+    "If Jack is not rrvdx and Jack is not tlpaw, then Jack is not qudim or Jack is not rjugv."
+    "Jack is rjugv."
+    "If David is not rinmi, then Jack is zdeao."
+    "Jack is not rinmi."
+    "If David is not cwaxm..." (Wait, F13 says cvaxm).
+    "If David is cdwgi, then David is not ktbnj."
+    "David is not bjjid."
+    "If David is not mwuxg and David is unwru, then David is not qudim."
+
+    Okay, looking at the text provided in the prompt:
+    "Jack is not cvaxm." is F21.
+    "If Jack is not cvaxm, then David is pfwwg." is F24.
+    "If David is pfwwg, then Jack is khlbn." is F25.
+    "For any person X, if X is khlbn, then X is unwru." is F34.
+    "David is not cvaxm." is F32.
+    "If Jack is unwru and David is not cvaxm, then David is unwru." is F13.
+    "David is not mwuxg." is F5.
+    "If David is not mwuxg and David is unwru, then David is not qudim." is F17.
+
+    All these sentences exist in the prompt text.
+    F21: "Jack is not cvaxm."
+    F24: "If Jack is not cvaxm, then David is pfwwg."
+    F25: "If David is pfwwg, then Jack is khlbn."
+    F34: "For any person X, if X is khlbn, then X is unwru."
+    F32: "David is not cvaxm."
+    F13: "If Jack is unwru and David is not cvaxm, then David is unwru."
+    F5: "David is not mwuxg."
+    F17: "If David is not mwuxg and David is unwru, then David is not qudim."
+
+    The logic holds up.
+    The answer is yes.
+
+
+“Found F17: If David is not mwuxg and David is unwru, then David is not qudim.”
+(restatement)
+<premises>
+<premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
+</premises>
+<conclusion>If David is not mwuxg and David is unwru, then David is not qudim.</conclusion>
+
+“We know from F5: David is not mwuxg.”
+(restatement)
+<premises>
+<premise>David is not mwuxg.</premise>
+</premises>
+<conclusion>David is not mwuxg.</conclusion>
+
+“So, we need to prove: David is unwru.”
+(back step)
+<premises>
+<premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
+<premise>David is unwru.</premise>
+<premise>David is not mwuxg.</premise>
+</premises>
+<conclusion>David is not qudim.</conclusion>
+
+“Found F13: If Jack is unwru and David is not cvaxm, then David is unwru.”
+(restatement)
+<premises>
+<premise>If Jack is unwru and David is not cvaxm, then David is unwru.</premise>
+</premises>
+<conclusion>If Jack is unwru and David is not cvaxm, then David is unwru.</conclusion>
+
+“We need to prove: Jack is unwru.”
+(back step)
+<premises>
+<premise>If Jack is unwru and David is not cvaxm, then David is unwru.</premise>
+<premise>Jack is unwru.</premise>
+<premise>David is not cvaxm.</premise>
+</premises>
+<conclusion>David is unwru.</conclusion>
+
+“We know from F32: David is not cvaxm.”
+(restatement)
+<premises>
+<premise>David is not cvaxm.</premise>
+</premises>
+<conclusion>David is not cvaxm.</conclusion>
+
+“So, we need to prove: Jack is unwru.”
+(back step)
+<premises>
+<premise>If Jack is unwru and David is not cvaxm, then David is unwru.</premise>
+<premise>Jack is unwru.</premise>
+<premise>David is not cvaxm.</premise>
+</premises>
+<conclusion>David is unwru.</conclusion>
+
+“Found F34: For any person X, if X is khlbn, then X is unwru.”
+(restatement)
+<premises>
+<premise>For any person X, if X is khlbn, then X is unwru.</premise>
+</premises>
+<conclusion>For any person X, if X is khlbn, then X is unwru.</conclusion>
+
+“So, we need to prove: Jack is khlbn.”
+(back step)
+<premises>
+<premise>For any person X, if X is khlbn, then X is unwru.</premise>
+<premise>Jack is khlbn.</premise>
+</premises>
+<conclusion>Jack is unwru.</conclusion>
+
+“Found F25: If David is pfwwg, then Jack is khlbn.”
+(restatement)
+<premises>
+<premise>If David is pfwwg, then Jack is khlbn.</premise>
+</premises>
+<conclusion>If David is pfwwg, then Jack is khlbn.</conclusion>
+
+“So, we need to prove: David is pfwwg.”
+(back step)
+<premises>
+<premise>If David is pfwwg, then Jack is khlbn.</premise>
+<premise>David is pfwwg.</premise>
+</premises>
+<conclusion>Jack is khlbn.</conclusion>
+
+“Found F24: If Jack is not cvaxm, then David is pfwwg.”
+(restatement)
+<premises>
+<premise>If Jack is not cvaxm, then David is pfwwg.</premise>
+</premises>
+<conclusion>If Jack is not cvaxm, then David is pfwwg.</conclusion>
+
+“So, we need to prove: Jack is not cvaxm.”
+(back step)
+<premises>
+<premise>If Jack is not cvaxm, then David is pfwwg.</premise>
+<premise>Jack is not cvaxm.</premise>
+</premises>
+<conclusion>David is pfwwg.</conclusion>
+
+“Found F21: Jack is not cvaxm.”
+(restatement)
+<premises>
+<premise>Jack is not cvaxm.</premise>
+</premises>
+<conclusion>Jack is not cvaxm.</conclusion>
+
+“F21: Jack is not cvaxm. (Fact)”
+(restatement)
+<premises>
+<premise>Jack is not cvaxm.</premise>
+</premises>
+<conclusion>Jack is not cvaxm.</conclusion>
+
+“F24: If Jack is not cvaxm, then David is pfwwg.”
+(restatement)
+<premises>
+<premise>If Jack is not cvaxm, then David is pfwwg.</premise>
+</premises>
+<conclusion>If Jack is not cvaxm, then David is pfwwg.</conclusion>
+
+“-> David is pfwwg.”
+(forward - rule application)
+<premises>
+<premise>If Jack is not cvaxm, then David is pfwwg.</premise>
+<premise>Jack is not cvaxm.</premise>
+</premises>
+<conclusion>David is pfwwg.</conclusion>
+
+“F25: If David is pfwwg, then Jack is khlbn.”
+(restatement)
+<premises>
+<premise>If David is pfwwg, then Jack is khlbn.</premise>
+</premises>
+<conclusion>If David is pfwwg, then Jack is khlbn.</conclusion>
+
+“-> Jack is khlbn.”
+(forward - rule application)
+<premises>
+<premise>If David is pfwwg, then Jack is khlbn.</premise>
+<premise>David is pfwwg.</premise>
+</premises>
+<conclusion>Jack is khlbn.</conclusion>
+
+“F34: For any person X, if X is khlbn, then X is unwru.”
+(restatement)
+<premises>
+<premise>For any person X, if X is khlbn, then X is unwru.</premise>
+</premises>
+<conclusion>For any person X, if X is khlbn, then X is unwru.</conclusion>
+
+“-> Jack is unwru.”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is khlbn, then X is unwru.</premise>
+<premise>Jack is khlbn.</premise>
+</premises>
+<conclusion>Jack is unwru.</conclusion>
+
+“F32: David is not cvaxm. (Fact)”
+(restatement)
+<premises>
+<premise>David is not cvaxm.</premise>
+</premises>
+<conclusion>David is not cvaxm.</conclusion>
+
+“F13: If Jack is unwru and David is not cvaxm, then David is unwru.”
+(restatement)
+<premises>
+<premise>If Jack is unwru and David is not cvaxm, then David is unwru.</premise>
+</premises>
+<conclusion>If Jack is unwru and David is not cvaxm, then David is unwru.</conclusion>
+
+“-> David is unwru.”
+(forward - rule application)
+<premises>
+<premise>If Jack is unwru and David is not cvaxm, then David is unwru.</premise>
+<premise>Jack is unwru.</premise>
+<premise>David is not cvaxm.</premise>
+</premises>
+<conclusion>David is unwru.</conclusion>
+
+“F5: David is not mwuxg. (Fact)”
+(restatement)
+<premises>
+<premise>David is not mwuxg.</premise>
+</premises>
+<conclusion>David is not mwuxg.</conclusion>
+
+“F17: If David is not mwuxg and David is unwru, then David is not qudim.”
+(restatement)
+<premises>
+<premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
+</premises>
+<conclusion>If David is not mwuxg and David is unwru, then David is not qudim.</conclusion>
+
+“-> David is not qudim.”
+(forward - rule application)
+<premises>
+<premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
+<premise>David is not mwuxg.</premise>
+<premise>David is unwru.</premise>
+</premises>
+<conclusion>David is not qudim.</conclusion>
+
+“F21: Jack is not cvaxm.”
+(restatement)
+<premises>
+<premise>Jack is not cvaxm.</premise>
+</premises>
+<conclusion>Jack is not cvaxm.</conclusion>
+
+“F24: Jack is not cvaxm -> David is pfwwg.”
+(restatement)
+<premises>
+<premise>If Jack is not cvaxm, then David is pfwwg.</premise>
+</premises>
+<conclusion>If Jack is not cvaxm, then David is pfwwg.</conclusion>
+
+“F25: David is pfwwg -> Jack is khlbn.”
+(restatement)
+<premises>
+<premise>If David is pfwwg, then Jack is khlbn.</premise>
+</premises>
+<conclusion>If David is pfwwg, then Jack is khlbn.</conclusion>
+
+“F34: X is khlbn -> X is unwru.”
+(restatement)
+<premises>
+<premise>For any person X, if X is khlbn, then X is unwru.</premise>
+</premises>
+<conclusion>For any person X, if X is khlbn, then X is unwru.</conclusion>
+
+“(Apply to Jack). Jack is unwru.”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is khlbn, then X is unwru.</premise>
+<premise>Jack is khlbn.</premise>
+</premises>
+<conclusion>Jack is unwru.</conclusion>
+
+“F32: David is not cvaxm.”
+(restatement)
+<premises>
+<premise>David is not cvaxm.</premise>
+</premises>
+<conclusion>David is not cvaxm.</conclusion>
+
+“F13: Jack is unwru AND David is not cvaxm -> David is unwru.”
+(restatement)
+<premises>
+<premise>If Jack is unwru and David is not cvaxm, then David is unwru.</premise>
+</premises>
+<conclusion>If Jack is unwru and David is not cvaxm, then David is unwru.</conclusion>
+
+“F5: David is not mwuxg.”
+(restatement)
+<premises>
+<premise>David is not mwuxg.</premise>
+</premises>
+<conclusion>David is not mwuxg.</conclusion>
+
+“F17: David is not mwuxg AND David is unwru -> David is not qudim.”
+(restatement)
+<premises>
+<premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
+</premises>
+<conclusion>If David is not mwuxg and David is unwru, then David is not qudim.</conclusion>
+
+“Start with F21: Jack is not cvaxm.”
+(restatement)
+<premises>
+<premise>Jack is not cvaxm.</premise>
+</premises>
+<conclusion>Jack is not cvaxm.</conclusion>
+
+“Use F24: Since Jack is not cvaxm, David is pfwwg.”
+(forward - rule application)
+<premises>
+<premise>If Jack is not cvaxm, then David is pfwwg.</premise>
+<premise>Jack is not cvaxm.</premise>
+</premises>
+<conclusion>David is pfwwg.</conclusion>
+
+“Use F25: Since David is pfwwg, Jack is khlbn.”
+(forward - rule application)
+<premises>
+<premise>If David is pfwwg, then Jack is khlbn.</premise>
+<premise>David is pfwwg.</premise>
+</premises>
+<conclusion>Jack is khlbn.</conclusion>
+
+“Use F34: Since Jack is khlbn, Jack is unwru.”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is khlbn, then X is unwru.</premise>
+<premise>Jack is khlbn.</premise>
+</premises>
+<conclusion>Jack is unwru.</conclusion>
+
+“Use F32: David is not cvaxm.”
+(restatement)
+<premises>
+<premise>David is not cvaxm.</premise>
+</premises>
+<conclusion>David is not cvaxm.</conclusion>
+
+“Use F13: Since Jack is unwru and David is not cvaxm, David is unwru.”
+(forward - rule application)
+<premises>
+<premise>If Jack is unwru and David is not cvaxm, then David is unwru.</premise>
+<premise>Jack is unwru.</premise>
+<premise>David is not cvaxm.</premise>
+</premises>
+<conclusion>David is unwru.</conclusion>
+
+“Use F5: David is not mwuxg.”
+(restatement)
+<premises>
+<premise>David is not mwuxg.</premise>
+</premises>
+<conclusion>David is not mwuxg.</conclusion>
+
+“Use F17: Since David is not mwuxg and David is unwru, David is not qudim.”
+(forward - rule application)
+<premises>
+<premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
+<premise>David is not mwuxg.</premise>
+<premise>David is unwru.</premise>
+</premises>
+<conclusion>David is not qudim.</conclusion>
+
+“Wait, let me re-read F34 carefully. "For any person X, if X is khlbn, then X is unwru."”
+(restatement)
+<premises>
+<premise>For any person X, if X is khlbn, then X is unwru.</premise>
+</premises>
+<conclusion>For any person X, if X is khlbn, then X is unwru.</conclusion>
+
+“F25: "If David is pfwwg, then Jack is khlbn."”
+(restatement)
+<premises>
+<premise>If David is pfwwg, then Jack is khlbn.</premise>
+</premises>
+<conclusion>If David is pfwwg, then Jack is khlbn.</conclusion>
+
+“F24: "If Jack is not cvaxm, then David is pfwwg."”
+(restatement)
+<premises>
+<premise>If Jack is not cvaxm, then David is pfwwg.</premise>
+</premises>
+<conclusion>If Jack is not cvaxm, then David is pfwwg.</conclusion>
+
+“F21: "Jack is not cvaxm."”
+(restatement)
+<premises>
+<premise>Jack is not cvaxm.</premise>
+</premises>
+<conclusion>Jack is not cvaxm.</conclusion>
+
+“This chain establishes Jack is khlbn and thus Jack is unwru.”
+(back step)
+<premises>
+<premise>For any person X, if X is khlbn, then X is unwru.</premise>
+<premise>Jack is khlbn.</premise>
+</premises>
+<conclusion>Jack is unwru.</conclusion>
+
+“F32: "David is not cvaxm."”
+(restatement)
+<premises>
+<premise>David is not cvaxm.</premise>
+</premises>
+<conclusion>David is not cvaxm.</conclusion>
+
+“F13: "If Jack is unwru and David is not cvaxm, then David is unwru."”
+(restatement)
+<premises>
+<premise>If Jack is unwru and David is not cvaxm, then David is unwru.</premise>
+</premises>
+<conclusion>If Jack is unwru and David is not cvaxm, then David is unwru.</conclusion>
+
+“This establishes David is unwru.”
+(forward - rule application)
+<premises>
+<premise>If Jack is unwru and David is not cvaxm, then David is unwru.</premise>
+<premise>Jack is unwru.</premise>
+<premise>David is not cvaxm.</premise>
+</premises>
+<conclusion>David is unwru.</conclusion>
+
+“F5: "David is not mwuxg."”
+(restatement)
+<premises>
+<premise>David is not mwuxg.</premise>
+</premises>
+<conclusion>David is not mwuxg.</conclusion>
+
+“F17: "If David is not mwuxg and David is unwru, then David is not qudim."”
+(restatement)
+<premises>
+<premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
+</premises>
+<conclusion>If David is not mwuxg and David is unwru, then David is not qudim.</conclusion>
+
+“This establishes David is not qudim.”
+(forward - rule application)
+<premises>
+<premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
+<premise>David is not mwuxg.</premise>
+<premise>David is unwru.</premise>
+</premises>
+<conclusion>David is not qudim.</conclusion>
+
+“F17: If (not mwuxg) and (unwru) -> (not qudim).”
+(restatement)
+<premises>
+<premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
+</premises>
+<conclusion>If David is not mwuxg and David is unwru, then David is not qudim.</conclusion>
+
+“We have (not mwuxg).”
+(restatement)
+<premises>
+<premise>David is not mwuxg.</premise>
+</premises>
+<conclusion>David is not mwuxg.</conclusion>
+
+“Result: (not qudim).”
+(forward - rule application)
+<premises>
+<premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
+<premise>David is not mwuxg.</premise>
+<premise>David is unwru.</premise>
+</premises>
+<conclusion>David is not qudim.</conclusion>
+
+“"If David is not mwuxg and David is unwru, then David is not qudim." -> F17.”
+(restatement)
+<premises>
+<premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
+</premises>
+<conclusion>If David is not mwuxg and David is unwru, then David is not qudim.</conclusion>
+
+“"David is not mwuxg." -> F5.”
+(restatement)
+<premises>
+<premise>David is not mwuxg.</premise>
+</premises>
+<conclusion>David is not mwuxg.</conclusion>
+
+“"If Jack is unwru and David is not cvaxm, then David is unwru." -> F13.”
+(restatement)
+<premises>
+<premise>If Jack is unwru and David is not cvaxm, then David is unwru.</premise>
+</premises>
+<conclusion>If Jack is unwru and David is not cvaxm, then David is unwru.</conclusion>
+
+“"David is not cvaxm." -> F32.”
+(restatement)
+<premises>
+<premise>David is not cvaxm.</premise>
+</premises>
+<conclusion>David is not cvaxm.</conclusion>
+
+“"For any person X, if X is khlbn, then X is unwru." -> F34.”
+(restatement)
+<premises>
+<premise>For any person X, if X is khlbn, then X is unwru.</premise>
+</premises>
+<conclusion>For any person X, if X is khlbn, then X is unwru.</conclusion>
+
+“"If David is pfwwg, then Jack is khlbn." -> F25.”
+(restatement)
+<premises>
+<premise>If David is pfwwg, then Jack is khlbn.</premise>
+</premises>
+<conclusion>If David is pfwwg, then Jack is khlbn.</conclusion>
+
+“"If Jack is not cvaxm, then David is pfwwg." -> F24.”
+(restatement)
+<premises>
+<premise>If Jack is not cvaxm, then David is pfwwg.</premise>
+</premises>
+<conclusion>If Jack is not cvaxm, then David is pfwwg.</conclusion>
+
+“"Jack is not cvaxm." -> F21.”
+(restatement)
+<premises>
+<premise>Jack is not cvaxm.</premise>
+</premises>
+<conclusion>Jack is not cvaxm.</conclusion>
+
+“"For any person X, if X is nzlgw and X is not xbxjp, then X is cdwgi."”
+(restatement)
+<premises>
+<premise>For any person X, if X is nzlgw and X is not xbxjp, then X is cdwgi.</premise>
+</premises>
+<conclusion>For any person X, if X is nzlgw and X is not xbxjp, then X is cdwgi.</conclusion>
+
+“"David is not nzlgw."”
+(restatement)
+<premises>
+<premise>David is not nzlgw.</premise>
+</premises>
+<conclusion>David is not nzlgw.</conclusion>
+
+“"David is not bjjid."”
+(restatement)
+<premises>
+<premise>David is not bjjid.</premise>
+</premises>
+<conclusion>David is not bjjid.</conclusion>
+
+“"If David is not bjjid and Jack is not bjjid, then David is not zqzgp."”
+(restatement)
+<premises>
+<premise>If David is not bjjid and Jack is not bjjid, then David is not zqzgp.</premise>
+</premises>
+<conclusion>If David is not bjjid and Jack is not bjjid, then David is not zqzgp.</conclusion>
+
+“"Jack is not cvaxm."”
+(restatement)
+<premises>
+<premise>Jack is not cvaxm.</premise>
+</premises>
+<conclusion>Jack is not cvaxm.</conclusion>
+
+“"If Jack is not cvaxm, then David is pfwwg."”
+(restatement)
+<premises>
+<premise>If Jack is not cvaxm, then David is pfwwg.</premise>
+</premises>
+<conclusion>If Jack is not cvaxm, then David is pfwwg.</conclusion>
+
+“"If David is pfwwg, then Jack is khlbn."”
+(restatement)
+<premises>
+<premise>If David is pfwwg, then Jack is khlbn.</premise>
+</premises>
+<conclusion>If David is pfwwg, then Jack is khlbn.</conclusion>
+
+“"David is not nzlgw."”
+(restatement)
+<premises>
+<premise>David is not nzlgw.</premise>
+</premises>
+<conclusion>David is not nzlgw.</conclusion>
+
+“"If David is rjugv and Jack is rjugv, then David is azhvd."”
+(restatement)
+<premises>
+<premise>If David is rjugv and Jack is rjugv, then David is azhvd.</premise>
+</premises>
+<conclusion>If David is rjugv and Jack is rjugv, then David is azhvd.</conclusion>
+
+“"Jack is rjugv."”
+(restatement)
+<premises>
+<premise>Jack is rjugv.</premise>
+</premises>
+<conclusion>Jack is rjugv.</conclusion>
+
+“"David is not srfqx."”
+(restatement)
+<premises>
+<premise>David is not srfqx.</premise>
+</premises>
+<conclusion>David is not srfqx.</conclusion>
+
+“"For any X, if X is not srfqx and X is not qbeke, then X is rjugv."”
+(restatement)
+<premises>
+<premise>For any X, if X is not srfqx and X is not qbeke, then X is rjugv.</premise>
+</premises>
+<conclusion>For any X, if X is not srfqx and X is not qbeke, then X is rjugv.</conclusion>
+
+“"David is not qcxnc."”
+(restatement)
+<premises>
+<premise>David is not qcxnc.</premise>
+</premises>
+<conclusion>David is not qcxnc.</conclusion>
+
+“"For any person X, if X is not qcxnc and X is not ktbnj, then X is not xqxew."”
+(restatement)
+<premises>
+<premise>For any person X, if X is not qcxnc and X is not ktbnj, then X is not xqxew.</premise>
+</premises>
+<conclusion>For any person X, if X is not qcxnc and X is not ktbnj, then X is not xqxew.</conclusion>
+
+“"If David is not xqxew, then David is not uhtpm."”
+(restatement)
+<premises>
+<premise>If David is not xqxew, then David is not uhtpm.</premise>
+</premises>
+<conclusion>If David is not xqxew, then David is not uhtpm.</conclusion>
+
+“"David is not kxqwj."”
+(restatement)
+<premises>
+<premise>David is not kxqwj.</premise>
+</premises>
+<conclusion>David is not kxqwj.</conclusion>
+
+“"David is not cvaxm." (Repeated)”
+(restatement)
+<premises>
+<premise>David is not cvaxm.</premise>
+</premises>
+<conclusion>David is not cvaxm.</conclusion>
+
+“"If Jack is zdeao, then David is iehuk."”
+(restatement)
+<premises>
+<premise>If Jack is zdeao, then David is iehuk.</premise>
+</premises>
+<conclusion>If Jack is zdeao, then David is iehuk.</conclusion>
+
+“"If David is not zqzgp and David is zdeao, then David is awvei."”
+(restatement)
+<premises>
+<premise>If David is not zqzgp and David is zdeao, then David is awvei.</premise>
+</premises>
+<conclusion>If David is not zqzgp and David is zdeao, then David is awvei.</conclusion>
+
+“"David is not sstph."”
+(restatement)
+<premises>
+<premise>David is not sstph.</premise>
+</premises>
+<conclusion>David is not sstph.</conclusion>
+
+“"If David is not sstph, then David is zhdrf."”
+(restatement)
+<premises>
+<premise>If David is not sstph, then David is zhdrf.</premise>
+</premises>
+<conclusion>If David is not sstph, then David is zhdrf.</conclusion>
+
+“"If David is not mwuxg and David is unwru, then David is not qudim."”
+(restatement)
+<premises>
+<premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
+</premises>
+<conclusion>If David is not mwuxg and David is unwru, then David is not qudim.</conclusion>
+
+“"If David is not jtvmx, then David is not xbxjp."”
+(restatement)
+<premises>
+<premise>If David is not jtvmx, then David is not xbxjp.</premise>
+</premises>
+<conclusion>If David is not jtvmx, then David is not xbxjp.</conclusion>
+
+“"David is not jtvmx."”
+(restatement)
+<premises>
+<premise>David is not jtvmx.</premise>
+</premises>
+<conclusion>David is not jtvmx.</conclusion>
+
+“"If David is not rinmi and David is iehuk, then Jack is not bjjid."”
+(restatement)
+<premises>
+<premise>If David is not rinmi and David is iehuk, then Jack is not bjjid.</premise>
+</premises>
+<conclusion>If David is not rinmi and David is iehuk, then Jack is not bjjid.</conclusion>
+
+“"David is not rinmi."”
+(restatement)
+<premises>
+<premise>David is not rinmi.</premise>
+</premises>
+<conclusion>David is not rinmi.</conclusion>
+
+“"Jack is fiwsm."”
+(restatement)
+<premises>
+<premise>Jack is fiwsm.</premise>
+</premises>
+<conclusion>Jack is fiwsm.</conclusion>
+
+“"If David is not fiwsm, then David is not qbeke or Jack is not fiwsm."”
+(restatement)
+<premises>
+<premise>If David is not fiwsm, then David is not qbeke or Jack is not fiwsm.</premise>
+</premises>
+<conclusion>If David is not fiwsm, then David is not qbeke or Jack is not fiwsm.</conclusion>
+
+“"If Jack is not rrvdx and Jack is not tlpaw, then Jack is not qudim or Jack is not rjugv."”
+(restatement)
+<premises>
+<premise>If Jack is not rrvdx and Jack is not tlpaw, then Jack is not qudim or Jack is not rjugv.</premise>
+</premises>
+<conclusion>If Jack is not rrvdx and Jack is not tlpaw, then Jack is not qudim or Jack is not rjugv.</conclusion>
+
+“"Jack is rjugv."”
+(restatement)
+<premises>
+<premise>Jack is rjugv.</premise>
+</premises>
+<conclusion>Jack is rjugv.</conclusion>
+
+“"Jack is not rinmi."”
+(restatement)
+<premises>
+<premise>Jack is not rinmi.</premise>
+</premises>
+<conclusion>Jack is not rinmi.</conclusion>
+
+“"If David is cdwgi, then David is not ktbnj."”
+(restatement)
+<premises>
+<premise>If David is cdwgi, then David is not ktbnj.</premise>
+</premises>
+<conclusion>If David is cdwgi, then David is not ktbnj.</conclusion>
+
+“"David is not bjjid."”
+(restatement)
+<premises>
+<premise>David is not bjjid.</premise>
+</premises>
+<conclusion>David is not bjjid.</conclusion>
+
+“"If David is not mwuxg and David is unwru, then David is not qudim."”
+(restatement)
+<premises>
+<premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
+</premises>
+<conclusion>If David is not mwuxg and David is unwru, then David is not qudim.</conclusion>
+
+“"Jack is not cvaxm." is F21.”
+(restatement)
+<premises>
+<premise>Jack is not cvaxm.</premise>
+</premises>
+<conclusion>Jack is not cvaxm.</conclusion>
+
+“"If Jack is not cvaxm, then David is pfwwg." is F24.”
+(restatement)
+<premises>
+<premise>If Jack is not cvaxm, then David is pfwwg.</premise>
+</premises>
+<conclusion>If Jack is not cvaxm, then David is pfwwg.</conclusion>
+
+“"If David is pfwwg, then Jack is khlbn." is F25.”
+(restatement)
+<premises>
+<premise>If David is pfwwg, then Jack is khlbn.</premise>
+</premises>
+<conclusion>If David is pfwwg, then Jack is khlbn.</conclusion>
+
+“"For any person X, if X is khlbn, then X is unwru." is F34.”
+(restatement)
+<premises>
+<premise>For any person X, if X is khlbn, then X is unwru.</premise>
+</premises>
+<conclusion>For any person X, if X is khlbn, then X is unwru.</conclusion>
+
+“"David is not cvaxm." is F32.”
+(restatement)
+<premises>
+<premise>David is not cvaxm.</premise>
+</premises>
+<conclusion>David is not cvaxm.</conclusion>
+
+“"If Jack is unwru and David is not cvaxm, then David is unwru." is F13.”
+(restatement)
+<premises>
+<premise>If Jack is unwru and David is not cvaxm, then David is unwru.</premise>
+</premises>
+<conclusion>If Jack is unwru and David is not cvaxm, then David is unwru.</conclusion>
+
+“"David is not mwuxg." is F5.”
+(restatement)
+<premises>
+<premise>David is not mwuxg.</premise>
+</premises>
+<conclusion>David is not mwuxg.</conclusion>
+
+“"If David is not mwuxg and David is unwru, then David is not qudim." is F17.”
+(restatement)
+<premises>
+<premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
+</premises>
+<conclusion>If David is not mwuxg and David is unwru, then David is not qudim.</conclusion>
+
+“F21: "Jack is not cvaxm."”
+(restatement)
+<premises>
+<premise>Jack is not cvaxm.</premise>
+</premises>
+<conclusion>Jack is not cvaxm.</conclusion>
+
+“F24: "If Jack is not cvaxm, then David is pfwwg."”
+(restatement)
+<premises>
+<premise>If Jack is not cvaxm, then David is pfwwg.</premise>
+</premises>
+<conclusion>If Jack is not cvaxm, then David is pfwwg.</conclusion>
+
+“F25: "If David is pfwwg, then Jack is khlbn."”
+(restatement)
+<premises>
+<premise>If David is pfwwg, then Jack is khlbn.</premise>
+</premises>
+<conclusion>If David is pfwwg, then Jack is khlbn.</conclusion>
+
+“F34: "For any person X, if X is khlbn, then X is unwru."”
+(restatement)
+<premises>
+<premise>For any person X, if X is khlbn, then X is unwru.</premise>
+</premises>
+<conclusion>For any person X, if X is khlbn, then X is unwru.</conclusion>
+
+“F32: "David is not cvaxm."”
+(restatement)
+<premises>
+<premise>David is not cvaxm.</premise>
+</premises>
+<conclusion>David is not cvaxm.</conclusion>
+
+“F13: "If Jack is unwru and David is not cvaxm, then David is unwru."”
+(restatement)
+<premises>
+<premise>If Jack is unwru and David is not cvaxm, then David is unwru.</premise>
+</premises>
+<conclusion>If Jack is unwru and David is not cvaxm, then David is unwru.</conclusion>
+
+“F5: "David is not mwuxg."”
+(restatement)
+<premises>
+<premise>David is not mwuxg.</premise>
+</premises>
+<conclusion>David is not mwuxg.</conclusion>
+
+“F17: "If David is not mwuxg and David is unwru, then David is not qudim."”
+(restatement)
+<premises>
+<premise>If David is not mwuxg and David is unwru, then David is not qudim.</premise>
+</premises>
+<conclusion>If David is not mwuxg and David is unwru, then David is not qudim.</conclusion>
