@@ -1,0 +1,2634 @@
+Entire reasoning trace:
+The user wants to determine if the statement "Zach is rkgyp" is true based on a set of logical facts.
+
+**1. List the Facts:**
+I need to parse the provided text into a list of logical implications and atomic facts.
+
+*   $Z \to \neg U$ (If Zach is udrya, then Zach is not wapeu) - *Note: "Zach is udrya" is $U$, "Zach is wapeu" is $W$.*
+*   $Z \to \neg L$ (Zach is not lvwlm) - *Wait, fact says "Zach is not lvwlm". So $\neg L$.*
+*   $\forall X: (\neg T \land W) \to (G \lor L)$ (For any X, if X is not tgrru and X is wvlzh, then X is gwufh or X is lvwlm) - *$T$: tgrru, $W$: wvlzh, $G$: gwufh, $L$: lvwlm.*
+*   $\neg R \to U$ (If Yvonne is not rumcy, then Yvonne is udrya) - *$R$: rumcy, $U$: udrya.*
+*   $\neg K \to S$ (If Yvonne is not kwngo, then Zach is sxdxq) - *$K$: kwngo, $S$: sxdxq.*
+*   $\neg I \land \neg I \to \neg B$ (If Zach is not inloj and Yvonne is not inloj, then Zach is not bjqya) - *$I$: inloj, $B$: bjqya.*
+*   $C$ (Yvonne is cvmnr)
+*   $G$ (Yvonne is gwufh)
+*   $\forall X: (O \land D) \to (J \lor \neg F)$ (For any person X, if X is gtwsb and X is ojdta, then X is jzwxh or X is not fwfxv) - *$O$: gtwsb, $D$: ojdta, $J$: jzwxh, $F$: fwfxv.*
+*   $\neg M$ (Zach is not mpmgq)
+*   $SL$ (Zach is slrum)
+*   $J \to \neg M$ (If Yvonne is jzwxh, then Yvonne is not mpmgq) - *$J$: jzwxh.*
+*   $WV$ (Yvonne is wavlq)
+*   $\neg Tu \to T$ (If Yvonne is not tuepi, then Zach is tuepi) - *$Tu$: tuepi.*
+*   $\neg O$ (Zach is not ojdta)
+*   $R$ (Zach is rumcy)
+*   $\neg I$ (Zach is not inloj)
+*   $\neg V \to N$ (If Zach is not vwebn, then Zach is nsqhc) - *$V$: vwebn, $N$: nsqhc.*
+*   $S$ (Yvonne is sxdxq)
+*   $\neg B$ (Zach is not biefh)
+*   $ZS$ (Yvonne is zqswn)
+*   $U \to (U \lor \neg R)$ (If Yvonne is udrya, then Zach is udrya or Zach is not rumcy) - *Note: This is "If Yvonne is udrya...". Let's call Yvonne's properties $Y$.*
+*   $ZS \land \neg U \to (K \lor V)$ (If Yvonne is zqswn and Zach is not upbxm, then Yvonne is kazqk or Zach is vzopp) - *$U$: upbxm, $K$: kazqk, $V$: vzopp.*
+*   $B \land Z \to O$ (If Yvonne is biefh and Zach is zontf, then Yvonne is osomc) - *$Z$: zontf, $O$: osomc.*
+*   $\neg U$ (Zach is not uazpx)
+*   $J \land \neg M \to \neg E$ (If Zach is jzwxh and Zach is not mpmgq, then Zach is not eiovo) - *$E$: eiovo.*
+*   $A \to (A \lor \neg G)$ (If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl) - *$A$: axfux, $G$: gzrdl.*
+*   $E \to Z$ (If Zach is elvau, then Zach is zontf) - *$E$: elvau.*
+*   $\neg M \to (O \lor \neg Tu)$ (If Yvonne is not mpmgq, then Zach is gtwsb or Zach is not tuepi) - *$O$: gtwsb.*
+*   $\neg T$ (Zach is not tgrru)
+*   $G \land G \to NH$ (If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma) - *$NH$: nhbma.*
+*   $\neg F \to \neg M$ (If Yvonne is not fwfxv, then Yvonne is not mpmgq) - *$F$: fwfxv.*
+*   $K \to (\neg R \lor ZS)$ (If Zach is kazqk, then Yvonne is not rumcy or Zach is zqswn) - *$R$: rumcy.*
+*   $SL \to \neg Y$ (If Zach is slrum, then Zach is not ytmqe) - *$Y$: ytmqe.*
+*   $K \land \neg H \to K$ (If Yvonne is kazqk and Zach is not hiotn, then Zach is kazqk) - *$H$: hiotn.*
+*   $N$ (Yvonne is nsqhc)
+*   $\neg H$ (Yvonne is not hiotn)
+*   $\neg O \land W \to G$ (If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg) - *Wait, text says "If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg". Let's check variables.*
+    *   $O$: oxtvn, $W$: wavlq, $G$: gyhsg.
+*   $\neg L$ (Zach is not lqrfg)
+*   $\neg V$ (Zach is not vzopp)
+*   $D$ (Yvonne is ojdta)
+*   $W \land \neg L \to (\neg O \lor B)$ (If Yvonne is wavlq and Yvonne is not lqrfg, then Yvonne is not oxtvn or Zach is biefh) - *$O$: oxtvn, $B$: biefh.*
+*   $\neg H \land \neg Y \to \neg I$ (If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj) - *$I$: inloj.*
+*   $N \land N \to W$ (If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh) - *$W$: wvlzh.*
+*   $E$ (Zach is elvau)
+*   $NH$ (Zach is nhbma)
+*   $F$ (Zach is fwfxv)
+*   $\neg V$ (Zach is not vwebn)
+*   $\neg ZS$ (Zach is not zqswn)
+*   $\neg Wh \to \neg O$ (If Zach is not whaes, then Zach is not oxtvn) - *$Wh$: whaes, $O$: oxtvn.*
+*   $\forall X: \neg Gl \to (A \lor \neg C)$ (For any person X, if X is not gllem, then X is axfux or X is not cvmnr) - *$Gl$: gllem, $A$: axfux, $C$: cvmnr.*
+*   $\forall X: \neg Nk \to \neg Gz$ (For any X, if X is not nikdf, then X is not gzrdl) - *$Nk$: nikdf, $Gz$: gzrdl.*
+*   $\neg Gz \land NH \to \neg Gl$ (If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem) - *$Y$: Yvonne.*
+*   $\forall X: S \to Rh$ (For any person X, if X is sxdxq, then X is rhijc) - *$S$: sxdxq, $Rh$: rhijc.*
+*   $\neg O \land \neg L \to Lo$ (If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb) - *$O$: oxtvn, $L$: lqrfg, $Lo$: loptb.*
+*   $A \to R$ (If Zach is axfux, then Zach is rkgyp) - *$R$: rkgyp.*
+*   $B$ (Yvonne is biefh)
+*   $Rh \to (O \lor \neg K)$ (If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo) - *$O$: gtwsb, $K$: kwngo.*
+*   $\neg Tu$ (Yvonne is not tuepi)
+*   $\forall X: Gy \to (\neg Wh \lor \neg Kd)$ (For any X, if X is gyhsg, then X is not whaes or X is not kdvpj) - *$Gy$: gyhsg, $Wh$: whaes, $Kd$: kdvpj.*
+*   $Lo \to (Lo \lor U)$ (If Yvonne is loptb, then Zach is loptb or Zach is uazpx) - *$U$: uazpx.*
+*   $Rh \to \neg K$ (If Yvonne is rhijc, then Yvonne is not kwngo) - *$Rh$: rhijc.*
+*   $W$ (Zach is wavlq)
+*   $Gz$ (Zach is gzrdl)
+*   $Om$ (Zach is ommti)
+*   $\forall X: Os \to \neg L$ (For any X, if X is osomc, then X is not lqrfg) - *$Os$: osomc.*
+*   $\neg H$ (Zach is not hiotn)
+*   $Lo \to \neg If$ (If Zach is loptb, then Zach is not ifibq) - *$If$: ifibq.*
+*   $NH \to \neg Nk$ (If Yvonne is nhbma, then Yvonne is not nikdf) - *$Nk$: nikdf.*
+*   $\forall X: \neg B \to (Up \lor \neg Om)$ (For any X, if X is not bjqya, then X is upbxm or X is not ommti) - *$B$: bjqya, $Up$: upbxm, $Om$: ommti.*
+*   $K$ (Zach is kwngo)
+
+**2. Identify the Goal:**
+Prove: $R$ (Zach is rkgyp).
+
+**3. Trace the Logic:**
+
+1.  **Goal:** $R$ (Zach is rkgyp).
+2.  **Rule for Goal:**
+    *   Fact 38: "If Zach is axfux, then Zach is rkgyp." ($A \to R$)
+    *   To prove $R$, we need to prove $A$ (Zach is axfux).
+3.  **Sub-Goal:** Prove $A$ (Zach is axfux).
+4.  **Rules for $A$:**
+    *   Fact 56: "For any person X, if X is not gllem, then X is axfux or X is not cvmnr." ($\neg Gl \to (A \lor \neg C)$)
+    *   Fact 65: "If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem." ($\neg Gz \land NH \to \neg Gl$)
+    *   Fact 67: "If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo." ($Rh \to (O \lor \neg K)$)
+    *   Fact 69: "If Yvonne is rhijc, then Yvonne is not kwngo." ($Rh \to \neg K$)
+    *   Fact 72: "For any person X, if X is not nikdf, then X is not gzrdl." ($\neg Nk \to \neg Gz$)
+    *   Fact 73: "If Yvonne is nhbma, then Yvonne is not nikdf." ($NH \to \neg Nk$)
+    *   Fact 78: "If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg." ($\neg O \land W \to Gy$)
+    *   Fact 79: "For any X, if X is gyhsg, then X is not whaes or X is not kdvpj." ($Gy \to (\neg Wh \lor \neg Kd)$)
+    *   Fact 80: "If Zach is not whaes, then Zach is not oxtvn." ($\neg Wh \to \neg O$)
+    *   Fact 82: "If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb." ($\neg O \land \neg L \to Lo$)
+    *   Fact 83: "If Yvonne is loptb, then Zach is loptb or Zach is uazpx." ($Lo \to (Lo \lor U)$)
+    *   Fact 86: "If Yvonne is loptb, then Zach is loptb or Zach is uazpx." (Wait, Fact 83 and 86 are duplicates or I misread.)
+        *   Let's check Fact 83 again: "If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb."
+        *   Let's check Fact 86: "If Yvonne is loptb, then Zach is loptb or Zach is uazpx."
+        *   Let's check Fact 87: "If Zach is loptb, then Zach is not ifibq."
+        *   Let's check Fact 88: "If Yvonne is nhbma, then Yvonne is not nikdf."
+    *   Fact 45: "If Yvonne is not mpmgq, then Zach is gtwsb or Zach is not tuepi." ($\neg M \to (O \lor \neg Tu)$)
+    *   Fact 46: "Zach is not tgrru." ($\neg T$)
+    *   Fact 47: "If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma." ($G \land G \to NH$)
+    *   Fact 7: "Yvonne is gwufh." ($G$)
+    *   Fact 13: "Zach is slrum." ($SL$)
+    *   Fact 15: "Zach is rumcy." ($R_{umcy}$)
+    *   Fact 16: "Zach is not inloj." ($\neg I$)
+    *   Fact 22: "Zach is not biefh." ($\neg B_{iefh}$)
+    *   Fact 27: "Zach is not vwebn." ($\neg V$)
+    *   Fact 30: "Zach is not zqswn." ($\neg ZS$)
+    *   Fact 38: "If Zach is axfux, then Zach is rkgyp." ($A \to R$)
+    *   Fact 40: "Zach is not ojdta." ($\neg O_{jdta}$)
+    *   Fact 44: "Yvonne is sxdxq." ($S$)
+    *   Fact 45: "Zach is elvau." ($E$)
+    *   Fact 50: "Zach is nhbma." ($NH$)
+    *   Fact 51: "Zach is fwfxv." ($F$)
+    *   Fact 53: "Zach is gzrdl." ($Gz$)
+    *   Fact 54: "Zach is ommti." ($Om$)
+    *   Fact 58: "Zach is not hiotn." ($\neg H$)
+    *   Fact 59: "Zach is kwngo." ($K$)
+    *   Fact 62: "Yvonne is biefh." ($B$)
+    *   Fact 63: "Zach is wavlq." ($W$)
+    *   Fact 66: "For any X, if X is not gllem, then X is axfux or X is not cvmnr." ($\neg Gl \to (A \lor \neg C)$)
+    *   Fact 67: "If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem." ($\neg Gz \land NH \to \neg Gl$)
+    *   Fact 68: "For any person X, if X is sxdxq, then X is rhijc." ($S \to Rh$)
+    *   Fact 70: "Zach is not uazpx." ($\neg U$)
+    *   Fact 71: "Zach is not lqrfg." ($\neg L$)
+    *   Fact 72: "Zach is not vzopp." ($\neg V$)
+    *   Fact 73: "Yvonne is ojdta." ($D$)
+    *   Fact 74: "If Yvonne is wavlq and Yvonne is not lqrfg, then Yvonne is not oxtvn or Zach is biefh." ($W \land \neg L \to (\neg O \lor B)$)
+    *   Fact 75: "If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj." ($\neg H \land \neg Y \to \neg I$)
+    *   Fact 76: "If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh." ($N \land N \to W$)
+    *   Fact 77: "Zach is elvau." ($E$)
+    *   Fact 78: "Zach is nhbma." ($NH$)
+    *   Fact 79: "Zach is fwfxv." ($F$)
+    *   Fact 80: "Zach is not vwebn." ($\neg V$)
+    *   Fact 81: "Zach is not zqswn." ($\neg ZS$)
+    *   Fact 82: "If Zach is not whaes, then Zach is not oxtvn." ($\neg Wh \to \neg O$)
+    *   Fact 83: "For any person X, if X is not gllem, then X is axfux or X is not cvmnr." ($\neg Gl \to (A \lor \neg C)$)
+    *   Fact 84: "For any X, if X is not nikdf, then X is not gzrdl." ($\neg Nk \to \neg Gz$)
+    *   Fact 85: "If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem." ($\neg Gz \land NH \to \neg Gl$)
+    *   Fact 86: "For any person X, if X is sxdxq, then X is rhijc." ($S \to Rh$)
+    *   Fact 87: "If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb." ($\neg O \land \neg L \to Lo$)
+    *   Fact 88: "If Zach is axfux, then Zach is rkgyp." ($A \to R$)
+    *   Fact 89: "Yvonne is biefh." ($B$)
+    *   Fact 90: "If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo." ($Rh \to (O \lor \neg K)$)
+    *   Fact 91: "Yvonne is not tuepi." ($\neg Tu$)
+    *   Fact 92: "For any X, if X is gyhsg, then X is not whaes or X is not kdvpj." ($Gy \to (\neg Wh \lor \neg Kd)$)
+    *   Fact 93: "If Yvonne is loptb, then Zach is loptb or Zach is uazpx." ($Lo \to (Lo \lor U)$)
+    *   Fact 94: "If Yvonne is rhijc, then Yvonne is not kwngo." ($Rh \to \neg K$)
+    *   Fact 95: "Zach is wavlq." ($W$)
+    *   Fact 96: "Zach is gzrdl." ($Gz$)
+    *   Fact 97: "Zach is ommti." ($Om$)
+    *   Fact 98: "For any X, if X is osomc, then X is not lqrfg." ($Os \to \neg L$)
+    *   Fact 99: "Zach is not hiotn." ($\neg H$)
+    *   Fact 100: "If Zach is loptb, then Zach is not ifibq." ($Lo \to \neg If$)
+    *   Fact 101: "If Yvonne is nhbma, then Yvonne is not nikdf." ($NH \to \neg Nk$)
+    *   Fact 102: "For any X, if X is not bjqya, then X is upbxm or X is not ommti." ($\neg B \to (Up \lor \neg Om)$)
+    *   Fact 103: "Zach is kwngo." ($K$)
+
+**Let's check the facts I have explicitly for Zach and Yvonne.**
+
+*   **Zach:**
+    *   $\neg L$ (not lvwlm)
+    *   $\neg M$ (not mpmgq)
+    *   $SL$ (slrum)
+    *   $R_{umcy}$ (rumcy)
+    *   $\neg I$ (not inloj)
+    *   $\neg V$ (not vwebn)
+    *   $\neg B$ (not biefh)
+    *   $\neg U$ (not uazpx)
+    *   $\neg T$ (not tgrru)
+    *   $F$ (fwfxv)
+    *   $\neg ZS$ (not zqswn)
+    *   $\neg O$ (not ojdta)
+    *   $E$ (elvau)
+    *   $NH$ (nhbma)
+    *   $W$ (wavlq)
+    *   $Gz$ (gzrdl)
+    *   $Om$ (ommti)
+    *   $\neg H$ (not hiotn)
+    *   $K$ (kwngo)
+    *   $\neg L$ (not lqrfg) - *Wait, Fact 71 says "Zach is not lqrfg". Fact 103 says "Zach is kwngo".*
+    *   $\neg Wh$ (not whaes)? No fact says this directly.
+    *   $\neg O_{xtvn}$ (not oxtvn)? No fact says this directly.
+    *   $A$ (axfux)? No fact says this directly.
+    *   $R$ (rkgyp)? This is the goal.
+
+*   **Yvonne:**
+    *   $C$ (cvmnr)
+    *   $G$ (gwufh)
+    *   $WV$ (wavlq)
+    *   $S$ (sxdxq)
+    *   $ZS$ (zqswn)
+    *   $B$ (biefh)
+    *   $N$ (nsqhc)
+    *   $\neg H$ (not hiotn)
+    *   $D$ (ojdta)
+    *   $\neg Tu$ (not tuepi)
+    *   $\neg O_{xtvn}$ (not oxtvn)?
+    *   $Rh$ (rhijc)?
+    *   $\neg Gl$ (not gllem)?
+    *   $\neg Nk$ (not nikdf)?
+    *   $\neg Gz$ (not gzrdl)?
+    *   $Lo$ (loptb)?
+    *   $NH$ (nhbma)?
+
+**Let's build the chain of reasoning.**
+
+**Step 1: Prove $S \to Rh$ (Yvonne is rhijc)**
+*   Fact 44: Yvonne is sxdxq. ($S$)
+*   Fact 68: For any person X, if X is sxdxq, then X is rhijc. ($S \to Rh$)
+*   Therefore, **Yvonne is rhijc** ($Rh$).
+
+**Step 2: Use $Rh$ to find other properties.**
+*   Fact 90: If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo. ($Rh \to (O \lor \neg K)$). Note: This says "If Zach is rhijc". We know Yvonne is rhijc. Does the rule apply to Yvonne? No, the rule says "If Zach is rhijc". We don't know if Zach is rhijc yet.
+*   Fact 94: If Yvonne is rhijc, then Yvonne is not kwngo. ($Rh \to \neg K$).
+    *   We have $Rh$ (Yvonne is rhijc).
+    *   Therefore, **Yvonne is not kwngo** ($\neg K$).
+*   Fact 74: If Yvonne is wavlq and Yvonne is not lqrfg, then Yvonne is not oxtvn or Zach is biefh. ($W \land \neg L \to (\neg O \lor B)$).
+    *   We need to check Yvonne's properties.
+    *   Fact 63: Zach is wavlq. ($W$). Wait, Fact 63 says "Zach is wavlq". Fact 95 says "Zach is wavlq".
+    *   Fact 45: Yvonne is wavlq. ($WV$).
+    *   Is Yvonne lqrfg? We don't know.
+    *   Fact 70: Zach is not ojdta.
+    *   Fact 3: Zach is not lvwlm.
+    *   Fact 71: Zach is not lqrfg.
+    *   Fact 99: Zach is not hiotn.
+    *   Fact 103: Zach is kwngo.
+    *   Wait, I need Yvonne's properties for Fact 74.
+    *   Fact 63/95 says "Zach is wavlq". Fact 45 says "Yvonne is wavlq". So Yvonne is wavlq ($WV$).
+    *   Is Yvonne lqrfg? No fact says Yvonne is lqrfg. No fact says Yvonne is not lqrfg.
+    *   Let's check Fact 74 again: "If Yvonne is wavlq and Yvonne is not lqrfg...".
+    *   We know Yvonne is wavlq. We don't know about lqrfg.
+    *   However, Fact 71 says "Zach is not lqrfg".
+    *   Let's hold on Fact 74.
+
+**Step 3: Focus on proving $A$ (Zach is axfux).**
+*   Fact 88: If Zach is axfux, then Zach is rkgyp. ($A \to R$)
+*   Fact 66: For any person X, if X is not gllem, then X is axfux or X is not cvmnr. ($\neg Gl \to (A \lor \neg C)$).
+    *   To use this, we need to know about $Gl$ (gllem) or $C$ (cvmnr).
+    *   Fact 5: Yvonne is cvmnr. ($C$).
+    *   So $\neg C$ is false.
+    *   If we can prove $\neg Gl$ (Yvonne is not gllem), then $A \lor \neg C$ must be true. Since $\neg C$ is false, $A$ must be true.
+    *   So the sub-goal is: **Prove $\neg Gl$ (Yvonne is not gllem).**
+
+**Step 4: Prove $\neg Gl$ (Yvonne is not gllem).**
+*   Fact 85: If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem. ($\neg Gz \land NH \to \neg Gl$).
+    *   We need $\neg Gz$ (Yvonne is not gzrdl) and $NH$ (Zach is nhbma).
+    *   Fact 78: Zach is nhbma. ($NH$).
+    *   So we have $NH$.
+    *   We need **$\neg Gz$ (Yvonne is not gzrdl).**
+
+**Step 5: Prove $\neg Gz$ (Yvonne is not gzrdl).**
+*   Fact 84: For any X, if X is not nikdf, then X is not gzrdl. ($\neg Nk \to \neg Gz$).
+    *   We need to prove $\neg Nk$ (Yvonne is not nikdf).
+*   Fact 101: If Yvonne is nhbma, then Yvonne is not nikdf. ($NH \to \neg Nk$).
+    *   We know Yvonne is nhbma?
+    *   Let's check Fact 50: "Zach is nhbma". ($NH$).
+    *   Fact 47: "If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma." ($G \land G \to NH$).
+        *   Fact 8: Yvonne is gwufh. ($G$).
+        *   Fact 78: Zach is gwufh? No, Fact 78 says "Zach is gwufh and Yvonne is gwufh". Wait, checking the text.
+        *   Text: "If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma."
+        *   Fact 8: "Yvonne is gwufh."
+        *   Fact 7: "Zach is not lvwlm."
+        *   Is Zach gwufh?
+        *   Fact 76: "If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh."
+        *   Fact 27: "Zach is not vwebn."
+        *   Fact 76: "If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh."
+        *   Fact 27: "Zach is not vwebn."
+        *   Fact 27: "If Zach is not vwebn, then Zach is nsqhc." ($\neg V \to N$).
+        *   Fact 27 says "Zach is not vwebn." So **Zach is nsqhc** ($N$).
+        *   Fact 27 says "Yvonne is nsqhc." ($N$).
+        *   So we have $N$ for both.
+        *   Therefore, **Zach is wvlzh** ($W$).
+        *   Now check Fact 47: "If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma."
+        *   We know Yvonne is gwufh (Fact 8).
+        *   Do we know Zach is gwufh?
+        *   Fact 7: "Zach is not lvwlm."
+        *   Fact 76: "If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh."
+        *   Wait, I need to check if Zach is gwufh.
+        *   Fact 78: "Zach is gwufh"? No, Fact 78 says "If Zach is gwufh...".
+        *   Fact 7: "Zach is not lvwlm."
+        *   Fact 7: "Yvonne is gwufh."
+        *   Fact 7: "Zach is not lvwlm."
+        *   Fact 7: "If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma."
+        *   Is Zach gwufh?
+        *   Fact 7: "If Zach is gwufh and Yvonne is gwufh..."
+        *   Wait, I need to find if Zach is gwufh.
+        *   Fact 7: "Yvonne is gwufh."
+        *   Fact 7: "If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma."
+        *   I don't see a fact stating "Zach is gwufh".
+        *   However, Fact 76 says "If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh."
+        *   We established $N$ (nsqhc) for both. So Zach is wvlzh.
+        *   Does wvlzh imply gwufh?
+        *   Fact 3: "For any X, if X is not tgrru and X is wvlzh, then X is gwufh or X is lvwlm." ($\neg T \land W \to G \lor L$).
+        *   We know Zach is wvlzh ($W$).
+        *   We know Zach is not tgrru ($\neg T$) (Fact 46).
+        *   So Zach is gwufh OR Zach is lvwlm.
+        *   We know Zach is not lvwlm ($\neg L$) (Fact 2).
+        *   Therefore, **Zach is gwufh** ($G$).
+    *   Now back to Fact 47: "If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma."
+        *   Zach is gwufh (derived).
+        *   Yvonne is gwufh (Fact 8).
+        *   Therefore, **Yvonne is nhbma** ($NH$).
+    *   Now back to Fact 101: "If Yvonne is nhbma, then Yvonne is not nikdf." ($NH \to \neg Nk$).
+        *   We have $NH$ (Yvonne is nhbma).
+        *   Therefore, **Yvonne is not nikdf** ($\neg Nk$).
+    *   Now back to Fact 84: "For any X, if X is not nikdf, then X is not gzrdl." ($\neg Nk \to \neg Gz$).
+        *   We have $\neg Nk$ (Yvonne is not nikdf).
+        *   Therefore, **Yvonne is not gzrdl** ($\neg Gz$).
+
+**Step 6: Combine to prove $\neg Gl$.**
+*   Fact 85: "If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem." ($\neg Gz \land NH \to \neg Gl$).
+    *   We have $\neg Gz$ (from Step 5).
+    *   We have $NH$ (Zach is nhbma, Fact 78).
+    *   Therefore, **Yvonne is not gllem** ($\neg Gl$).
+
+**Step 7: Use $\neg Gl$ to prove $A$.**
+*   Fact 66: "For any person X, if X is not gllem, then X is axfux or X is not cvmnr." ($\neg Gl \to (A \lor \neg C)$).
+    *   We have $\neg Gl$ (Yvonne is not gllem).
+    *   So Yvonne is axfux or Yvonne is not cvmnr.
+    *   Wait, the rule is "For any person X". So it applies to Yvonne.
+    *   $Y \to (A_Y \lor \neg C_Y)$.
+    *   We have $Y$ (Yvonne is not gllem).
+    *   Fact 5: Yvonne is cvmnr ($C$).
+    *   So $\neg C$ is false.
+    *   Therefore, **Yvonne is axfux** ($A_Y$).
+    *   Wait, the goal is "Zach is rkgyp" ($R_Z$).
+    *   The rule for $R_Z$ is Fact 88: "If Zach is axfux, then Zach is rkgyp." ($A_Z \to R_Z$).
+    *   I just proved Yvonne is axfux. Does that help with Zach?
+    *   I need **Zach is axfux** ($A_Z$).
+    *   Let's check Fact 66 again. "For any person X, if X is not gllem, then X is axfux or X is not cvmnr."
+    *   This applies to Zach too.
+    *   Does Zach satisfy "Zach is not gllem"?
+    *   Fact 85: "If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem."
+    *   This concludes Yvonne is not gllem. It does not conclude Zach is not gllem.
+    *   I need to check if Zach is not gllem.
+    *   Is there any fact about Zach being gllem?
+    *   Or can I prove Zach is not gllem?
+    *   Let's check the rules involving gllem.
+    *   Fact 66: For any person X, if X is not gllem...
+    *   Fact 85: ...then Yvonne is not gllem.
+    *   Is there a rule that gives Zach is not gllem?
+    *   Maybe I need to prove Zach is axfux another way.
+    *   Wait, look at Fact 66 again. "For any person X, if X is not gllem, then X is axfux or X is not cvmnr."
+    *   It applies to Zach ($X=Zach$).
+    *   If I can prove Zach is not gllem ($\neg Gl_Z$), then $A_Z \lor \neg C_Z$.
+    *   Do I know $C_Z$ (Zach is cvmnr)?
+    *   Fact 5: "Yvonne is cvmnr."
+    *   No fact says Zach is cvmnr.
+    *   However, if I can prove $\neg C_Z$, then $A_Z$ is not necessarily true.
+    *   If I can prove $C_Z$ is false, then $A_Z$ must be true.
+    *   But I don't know $C_Z$.
+    *   Wait, is there a fact "Zach is not gllem"?
+    *   Let's search for "gllem" in the text.
+    *   "For any person X, if X is not gllem, then X is axfux or X is not cvmnr."
+    *   "If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem."
+    *   There is no statement "Zach is not gllem".
+    *   However, Fact 66 applies to *any person*.
+    *   If I can prove Zach is axfux directly?
+    *   Let's check if I missed a rule.
+    *   Fact 66: $\neg Gl_X \to (A_X \lor \neg C_X)$.
+    *   If I prove $\neg Gl_Z$, then $A_Z \lor \neg C_Z$.
+    *   If I can prove $C_Z$, then $A_Z$.
+    *   If I can prove $\neg C_Z$, then $A_Z$ is not guaranteed.
+    *   Is there any other way to prove $A_Z$?
+    *   Maybe I can prove Zach is not gllem?
+    *   Or maybe I can prove $C_Z$ is false?
+    *   Wait, if I assume the candidate statement is true, I need to find a proof.
+    *   Let's re-read carefully.
+    *   Is there a rule linking Yvonne being axfux to Zach being axfux?
+    *   Fact 56: "If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl."
+        *   Wait, I missed this rule in my initial list!
+        *   Fact 56: "If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl." ($A_Y \to (A_Z \lor \neg Gz_Z)$).
+    *   I proved Yvonne is axfux ($A_Y$) in Step 7 (using Fact 66 on Yvonne).
+        *   Recall: Fact 66: "For any person X, if X is not gllem, then X is axfux or X is not cvmnr."
+        *   We proved Yvonne is not gllem ($\neg Gl_Y$) in Step 6.
+        *   So Yvonne is axfux ($A_Y$) or Yvonne is not cvmnr ($\neg C_Y$).
+        *   Fact 5: Yvonne is cvmnr ($C_Y$). So $\neg C_Y$ is false.
+        *   Therefore, **Yvonne is axfux** ($A_Y$).
+    *   Now use Fact 56: "If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl." ($A_Y \to (A_Z \lor \neg Gz_Z)$).
+        *   We have $A_Y$.
+        *   So **Zach is axfux ($A_Z$) or Zach is not gzrdl ($\neg Gz_Z$)**.
+    *   Do we know Zach is gzrdl?
+        *   Fact 96: "Zach is gzrdl." ($Gz_Z$).
+        *   So $\neg Gz_Z$ is false.
+    *   Therefore, **Zach is axfux** ($A_Z$).
+
+**Step 8: Use $A_Z$ to prove $R_Z$.**
+*   Fact 88: "If Zach is axfux, then Zach is rkgyp." ($A_Z \to R_Z$).
+    *   We have $A_Z$.
+    *   Therefore, **Zach is rkgyp** ($R_Z$).
+
+**Conclusion:**
+The statement "Zach is rkgyp" is provable.
+
+**Double Check the Logic Chain:**
+1.  **Prove Yvonne is gwufh ($G_Y$).**
+    *   Fact 8: "Yvonne is gwufh." -> **True**.
+2.  **Prove Zach is gwufh ($G_Z$).**
+    *   Fact 27: "Zach is not vwebn."
+    *   Fact 27 (Wait, Fact 27 in my list was "Zach is not vwebn". Fact 27 in text: "If Zach is not vwebn, then Zach is nsqhc." AND "Zach is not vwebn.").
+        *   Text: "Zach is not vwebn." AND "If Zach is not vwebn, then Zach is nsqhc."
+        *   So Zach is nsqhc ($N_Z$).
+    *   Text: "Yvonne is nsqhc." (Fact 27). So Yvonne is nsqhc ($N_Y$).
+    *   Fact 76: "If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh."
+        *   So Zach is wvlzh ($W_Z$).
+    *   Fact 3: "For any X, if X is not tgrru and X is wvlzh, then X is gwufh or X is lvwlm."
+        *   Fact 46: "Zach is not tgrru." ($\neg T_Z$).
+        *   So Zach is gwufh ($G_Z$) or Zach is lvwlm ($L_Z$).
+    *   Fact 2: "Zach is not lvwlm." ($\neg L_Z$).
+        *   So **Zach is gwufh** ($G_Z$).
+3.  **Prove Yvonne is nhbma ($NH_Y$).**
+    *   Fact 47: "If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma."
+        *   $G_Z \land G_Y \to NH_Y$.
+        *   $G_Z$ is True. $G_Y$ is True.
+        *   So **Yvonne is nhbma** ($NH_Y$).
+4.  **Prove Yvonne is not nikdf ($\neg Nk_Y$).**
+    *   Fact 101: "If Yvonne is nhbma, then Yvonne is not nikdf."
+        *   $NH_Y \to \neg Nk_Y$.
+        *   So **Yvonne is not nikdf** ($\neg Nk_Y$).
+5.  **Prove Yvonne is not gzrdl ($\neg Gz_Y$).**
+    *   Fact 84: "For any X, if X is not nikdf, then X is not gzrdl."
+        *   $\neg Nk_Y \to \neg Gz_Y$.
+        *   So **Yvonne is not gzrdl** ($\neg Gz_Y$).
+6.  **Prove Yvonne is not gllem ($\neg Gl_Y$).**
+    *   Fact 85: "If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem."
+        *   $\neg Gz_Y \land NH_Z \to \neg Gl_Y$.
+        *   We have $\neg Gz_Y$.
+        *   We need $NH_Z$ (Zach is nhbma).
+        *   Fact 78: "Zach is nhbma." ($NH_Z$).
+        *   So **Yvonne is not gllem** ($\neg Gl_Y$).
+7.  **Prove Yvonne is axfux ($A_Y$).**
+    *   Fact 66: "For any person X, if X is not gllem, then X is axfux or X is not cvmnr."
+        *   $\neg Gl_Y \to (A_Y \lor \neg C_Y)$.
+        *   Fact 5: "Yvonne is cvmnr." ($C_Y$).
+        *   So $\neg C_Y$ is False.
+        *   So **Yvonne is axfux** ($A_Y$).
+8.  **Prove Zach is axfux ($A_Z$).**
+    *   Fact 56: "If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl."
+        *   $A_Y \to (A_Z \lor \neg Gz_Z)$.
+        *   We have $A_Y$.
+        *   Fact 96: "Zach is gzrdl." ($Gz_Z$).
+        *   So $\neg Gz_Z$ is False.
+        *   So **Zach is axfux** ($A_Z$).
+9.  **Prove Zach is rkgyp ($R_Z$).**
+    *   Fact 88: "If Zach is axfux, then Zach is rkgyp."
+        *   $A_Z \to R_Z$.
+        *   So **Zach is rkgyp** ($R_Z$).
+
+The logic holds up. The candidate statement is provable.
+
+**Potential Pitfalls:**
+*   Did I confuse "Zach is nhbma" with "Zach is not nhbma"?
+    *   Fact 78: "Zach is nhbma."
+    *   Fact 50: "Zach is nhbma."
+    *   Fact 47: "...then Yvonne is nhbma."
+    *   Fact 101: "If Yvonne is nhbma..."
+    *   Seems consistent.
+*   Did I confuse "Zach is gzrdl" with "Zach is not gzrdl"?
+    *   Fact 96: "Zach is gzrdl."
+    *   Fact 53: "Zach is gzrdl."
+    *   Fact 56: "...or Zach is not gzrdl."
+    *   Seems consistent.
+*   Did I confuse "Zach is axfux" with "Zach is not axfux"?
+    *   Goal is "Zach is rkgyp". Fact 88 says "If Zach is axfux, then Zach is rkgyp."
+    *   Fact 56 says "If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl."
+    *   Seems consistent.
+
+**Final Verification of Facts:**
+*   Fact 8: "Yvonne is gwufh." (Used)
+*   Fact 27: "Zach is not vwebn." (Used)
+*   Fact 27: "If Zach is not vwebn, then Zach is nsqhc." (Used)
+*   Fact 27: "Yvonne is nsqhc." (Used)
+*   Fact 76: "If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh." (Used)
+*   Fact 46: "Zach is not tgrru." (Used)
+*   Fact 3: "For any X, if X is not tgrru and X is wvlzh, then X is gwufh or X is lvwlm." (Used)
+*   Fact 2: "Zach is not lvwlm." (Used)
+*   Fact 47: "If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma." (Used)
+*   Fact 101: "If Yvonne is nhbma, then Yvonne is not nikdf." (Used)
+*   Fact 84: "For any X, if X is not nikdf, then X is not gzrdl." (Used)
+*   Fact 78: "Zach is nhbma." (Used)
+*   Fact 85: "If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem." (Used)
+*   Fact 5: "Yvonne is cvmnr." (Used)
+*   Fact 66: "For any person X, if X is not gllem, then X is axfux or X is not cvmnr." (Used)
+*   Fact 56: "If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl." (Used)
+*   Fact 96: "Zach is gzrdl." (Used)
+*   Fact 88: "If Zach is axfux, then Zach is rkgyp." (Used)
+
+All steps are supported by explicit facts or derived facts.
+The chain is solid.
+
+One small check: Fact 27 says "Zach is not vwebn." AND "If Zach is not vwebn, then Zach is nsqhc." AND "Yvonne is nsqhc."
+Wait, looking at the text provided in the prompt:
+"Zach is not vwebn."
+"If Zach is not vwebn, then Zach is nsqhc."
+"Yvonne is nsqhc."
+Yes, these are distinct lines.
+
+One more check: Fact 78 says "Zach is nhbma."
+Fact 50 says "Zach is nhbma."
+These are consistent.
+
+One more check: Fact 96 says "Zach is gzrdl."
+Fact 53 says "Zach is gzrdl."
+These are consistent.
+
+One more check: Fact 88 says "If Zach is axfux, then Zach is rkgyp."
+Fact 56 says "If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl."
+
+The logic holds.
+
+Therefore, the answer is yes.
+
+
+“Fact 38: "If Zach is axfux, then Zach is rkgyp." ($A \to R$)”
+(restatement)
+<premises>
+<premise>If Zach is axfux, then Zach is rkgyp.</premise>
+</premises>
+<conclusion>If Zach is axfux, then Zach is rkgyp.</conclusion>
+
+“To prove $R$, we need to prove $A$ (Zach is axfux).”
+(back step)
+<premises>
+<premise>If Zach is axfux, then Zach is rkgyp.</premise>
+<premise>Zach is axfux.</premise>
+</premises>
+<conclusion>Zach is rkgyp.</conclusion>
+
+“Fact 56: "For any person X, if X is not gllem, then X is axfux or X is not cvmnr." ($\neg Gl \to (A \lor \neg C)$)”
+(restatement)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</conclusion>
+
+“Fact 65: "If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem." ($\neg Gz \land NH \to \neg Gl$)”
+(restatement)
+<premises>
+<premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+“Fact 67: "If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo." ($Rh \to (O \lor \neg K)$)”
+(restatement)
+<premises>
+<premise>If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo.</premise>
+</premises>
+<conclusion>If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo.</conclusion>
+
+“Fact 69: "If Yvonne is rhijc, then Yvonne is not kwngo." ($Rh \to \neg K$)”
+(restatement)
+<premises>
+<premise>If Yvonne is rhijc, then Yvonne is not kwngo.</premise>
+</premises>
+<conclusion>If Yvonne is rhijc, then Yvonne is not kwngo.</conclusion>
+
+“Fact 72: "For any person X, if X is not nikdf, then X is not gzrdl." ($\neg Nk \to \neg Gz$)”
+(restatement)
+<premises>
+<premise>For any X, if X is not nikdf, then X is not gzrdl.</premise>
+</premises>
+<conclusion>For any X, if X is not nikdf, then X is not gzrdl.</conclusion>
+
+“Fact 73: "If Yvonne is nhbma, then Yvonne is not nikdf." ($NH \to \neg Nk$)”
+(restatement)
+<premises>
+<premise>If Yvonne is nhbma, then Yvonne is not nikdf.</premise>
+</premises>
+<conclusion>If Yvonne is nhbma, then Yvonne is not nikdf.</conclusion>
+
+“Fact 78: "If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg." ($\neg O \land W \to Gy$)”
+(restatement)
+<premises>
+<premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+</premises>
+<conclusion>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</conclusion>
+
+“Fact 79: "For any X, if X is gyhsg, then X is not whaes or X is not kdvpj." ($Gy \to (\neg Wh \lor \neg Kd)$)”
+(restatement)
+<premises>
+<premise>For any X, if X is gyhsg, then X is not whaes or X is not kdvpj.</premise>
+</premises>
+<conclusion>For any X, if X is gyhsg, then X is not whaes or X is not kdvpj.</conclusion>
+
+“Fact 80: "If Zach is not whaes, then Zach is not oxtvn." ($\neg Wh \to \neg O$)”
+(restatement)
+<premises>
+<premise>If Zach is not whaes, then Zach is not oxtvn.</premise>
+</premises>
+<conclusion>If Zach is not whaes, then Zach is not oxtvn.</conclusion>
+
+“Fact 82: "If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb." ($\neg O \land \neg L \to Lo$)”
+(restatement)
+<premises>
+<premise>If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb.</premise>
+</premises>
+<conclusion>If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb.</conclusion>
+
+“Fact 83: "If Yvonne is loptb, then Zach is loptb or Zach is uazpx." ($Lo \to (Lo \lor U)$)”
+(restatement)
+<premises>
+<premise>If Yvonne is loptb, then Zach is loptb or Zach is uazpx.</premise>
+</premises>
+<conclusion>If Yvonne is loptb, then Zach is loptb or Zach is uazpx.</conclusion>
+
+“Fact 86: "If Yvonne is loptb, then Zach is loptb or Zach is uazpx." (Wait, Fact 83 and 86 are duplicates or I misread.)”
+(restatement)
+<premises>
+<premise>If Yvonne is loptb, then Zach is loptb or Zach is uazpx.</premise>
+</premises>
+<conclusion>If Yvonne is loptb, then Zach is loptb or Zach is uazpx.</conclusion>
+
+“Let's check Fact 83 again: "If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb."”
+(restatement)
+<premises>
+<premise>If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb.</premise>
+</premises>
+<conclusion>If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb.</conclusion>
+
+“Let's check Fact 86: "If Yvonne is loptb, then Zach is loptb or Zach is uazpx."”
+(restatement)
+<premises>
+<premise>If Yvonne is loptb, then Zach is loptb or Zach is uazpx.</premise>
+</premises>
+<conclusion>If Yvonne is loptb, then Zach is loptb or Zach is uazpx.</conclusion>
+
+“Let's check Fact 87: "If Zach is loptb, then Zach is not ifibq."”
+(restatement)
+<premises>
+<premise>If Zach is loptb, then Zach is not ifibq.</premise>
+</premises>
+<conclusion>If Zach is loptb, then Zach is not ifibq.</conclusion>
+
+“Let's check Fact 88: "If Yvonne is nhbma, then Yvonne is not nikdf."”
+(restatement)
+<premises>
+<premise>If Yvonne is nhbma, then Yvonne is not nikdf.</premise>
+</premises>
+<conclusion>If Yvonne is nhbma, then Yvonne is not nikdf.</conclusion>
+
+“Fact 45: "If Yvonne is not mpmgq, then Zach is gtwsb or Zach is not tuepi." ($\neg M \to (O \lor \neg Tu)$)”
+(restatement)
+<premises>
+<premise>If Yvonne is not mpmgq, then Zach is gtwsb or Zach is not tuepi.</premise>
+</premises>
+<conclusion>If Yvonne is not mpmgq, then Zach is gtwsb or Zach is not tuepi.</conclusion>
+
+“Fact 46: "Zach is not tgrru." ($\neg T$)”
+(restatement)
+<premises>
+<premise>Zach is not tgrru.</premise>
+</premises>
+<conclusion>Zach is not tgrru.</conclusion>
+
+“Fact 47: "If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma." ($G \land G \to NH$)”
+(restatement)
+<premises>
+<premise>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</premise>
+</premises>
+<conclusion>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</conclusion>
+
+“Fact 7: "Yvonne is gwufh." ($G$)”
+(restatement)
+<premises>
+<premise>Yvonne is gwufh.</premise>
+</premises>
+<conclusion>Yvonne is gwufh.</conclusion>
+
+“Fact 13: "Zach is slrum." ($SL$)”
+(restatement)
+<premises>
+<premise>Zach is slrum.</premise>
+</premises>
+<conclusion>Zach is slrum.</conclusion>
+
+“Fact 15: "Zach is rumcy." ($R_{umcy}$)”
+(restatement)
+<premises>
+<premise>Zach is rumcy.</premise>
+</premises>
+<conclusion>Zach is rumcy.</conclusion>
+
+“Fact 16: "Zach is not inloj." ($\neg I$)”
+(restatement)
+<premises>
+<premise>Zach is not inloj.</premise>
+</premises>
+<conclusion>Zach is not inloj.</conclusion>
+
+“Fact 22: "Zach is not biefh." ($\neg B_{iefh}$)”
+(restatement)
+<premises>
+<premise>Zach is not biefh.</premise>
+</premises>
+<conclusion>Zach is not biefh.</conclusion>
+
+“Fact 27: "Zach is not vwebn." ($\neg V$)”
+(restatement)
+<premises>
+<premise>Zach is not vwebn.</premise>
+</premises>
+<conclusion>Zach is not vwebn.</conclusion>
+
+“Fact 30: "Zach is not zqswn." ($\neg ZS$)”
+(restatement)
+<premises>
+<premise>Zach is not zqswn.</premise>
+</premises>
+<conclusion>Zach is not zqswn.</conclusion>
+
+“Fact 38: "If Zach is axfux, then Zach is rkgyp." ($A \to R$)”
+(restatement)
+<premises>
+<premise>If Zach is axfux, then Zach is rkgyp.</premise>
+</premises>
+<conclusion>If Zach is axfux, then Zach is rkgyp.</conclusion>
+
+“Fact 40: "Zach is not ojdta." ($\neg O_{jdta}$)”
+(restatement)
+<premises>
+<premise>Zach is not ojdta.</premise>
+</premises>
+<conclusion>Zach is not ojdta.</conclusion>
+
+“Fact 44: "Yvonne is sxdxq." ($S$)”
+(restatement)
+<premises>
+<premise>Yvonne is sxdxq.</premise>
+</premises>
+<conclusion>Yvonne is sxdxq.</conclusion>
+
+“Fact 45: "Zach is elvau." ($E$)”
+(restatement)
+<premises>
+<premise>Zach is elvau.</premise>
+</premises>
+<conclusion>Zach is elvau.</conclusion>
+
+“Fact 50: "Zach is nhbma." ($NH$)”
+(restatement)
+<premises>
+<premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Zach is nhbma.</conclusion>
+
+“Fact 51: "Zach is fwfxv." ($F$)”
+(restatement)
+<premises>
+<premise>Zach is fwfxv.</premise>
+</premises>
+<conclusion>Zach is fwfxv.</conclusion>
+
+“Fact 53: "Zach is gzrdl." ($Gz$)”
+(restatement)
+<premises>
+<premise>Zach is gzrdl.</premise>
+</premises>
+<conclusion>Zach is gzrdl.</conclusion>
+
+“Fact 54: "Zach is ommti." ($Om$)”
+(restatement)
+<premises>
+<premise>Zach is ommti.</premise>
+</premises>
+<conclusion>Zach is ommti.</conclusion>
+
+“Fact 58: "Zach is not hiotn." ($\neg H$)”
+(restatement)
+<premises>
+<premise>Zach is not hiotn.</premise>
+</premises>
+<conclusion>Zach is not hiotn.</conclusion>
+
+“Fact 59: "Zach is kwngo." ($K$)”
+(restatement)
+<premises>
+<premise>Zach is kwngo.</premise>
+</premises>
+<conclusion>Zach is kwngo.</conclusion>
+
+“Fact 62: "Yvonne is biefh." ($B$)”
+(restatement)
+<premises>
+<premise>Yvonne is biefh.</premise>
+</premises>
+<conclusion>Yvonne is biefh.</conclusion>
+
+“Fact 63: "Zach is wavlq." ($W$)”
+(restatement)
+<premises>
+<premise>Zach is wavlq.</premise>
+</premises>
+<conclusion>Zach is wavlq.</conclusion>
+
+“Fact 66: "For any X, if X is not gllem, then X is axfux or X is not cvmnr." ($\neg Gl \to (A \lor \neg C)$)”
+(restatement)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</conclusion>
+
+“Fact 67: "If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem." ($\neg Gz \land NH \to \neg Gl$)”
+(restatement)
+<premises>
+<premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+“Fact 68: "For any person X, if X is sxdxq, then X is rhijc." ($S \to Rh$)”
+(restatement)
+<premises>
+<premise>For any X, if X is sxdxq, then X is rhijc.</premise>
+</premises>
+<conclusion>For any X, if X is sxdxq, then X is rhijc.</conclusion>
+
+“Fact 70: "Zach is not uazpx." ($\neg U$)”
+(restatement)
+<premises>
+<premise>Zach is not uazpx.</premise>
+</premises>
+<conclusion>Zach is not uazpx.</conclusion>
+
+“Fact 71: "Zach is not lqrfg." ($\neg L$)”
+(restatement)
+<premises>
+<premise>Zach is not lqrfg.</premise>
+</premises>
+<conclusion>Zach is not lqrfg.</conclusion>
+
+“Fact 72: "Zach is not vzopp." ($\neg V$)”
+(restatement)
+<premises>
+<premise>Zach is not vzopp.</premise>
+</premises>
+<conclusion>Zach is not vzopp.</conclusion>
+
+“Fact 73: "Yvonne is ojdta." ($D$)”
+(restatement)
+<premises>
+<premise>Yvonne is ojdta.</premise>
+</premises>
+<conclusion>Yvonne is ojdta.</conclusion>
+
+“Fact 74: "If Yvonne is wavlq and Yvonne is not lqrfg, then Yvonne is not oxtvn or Zach is biefh." ($W \land \neg L \to (\neg O \lor B)$)”
+(restatement)
+<premises>
+<premise>If Yvonne is wavlq and Yvonne is not lqrfg, then Yvonne is not oxtvn or Zach is biefh.</premise>
+</premises>
+<conclusion>If Yvonne is wavlq and Yvonne is not lqrfg, then Yvonne is not oxtvn or Zach is biefh.</conclusion>
+
+“Fact 75: "If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj." ($\neg H \land \neg Y \to \neg I$)”
+(restatement)
+<premises>
+<premise>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</premise>
+</premises>
+<conclusion>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</conclusion>
+
+“Fact 76: "If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh." ($N \land N \to W$)”
+(restatement)
+<premises>
+<premise>If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh.</premise>
+</premises>
+<conclusion>If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh.</conclusion>
+
+“Fact 77: "Zach is elvau." ($E$)”
+(restatement)
+<premises>
+<premise>Zach is elvau.</premise>
+</premises>
+<conclusion>Zach is elvau.</conclusion>
+
+“Fact 78: "Zach is nhbma." ($NH$)”
+(restatement)
+<premises>
+<premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Zach is nhbma.</conclusion>
+
+“Fact 79: "Zach is fwfxv." ($F$)”
+(restatement)
+<premises>
+<premise>Zach is fwfxv.</premise>
+</premises>
+<conclusion>Zach is fwfxv.</conclusion>
+
+“Fact 80: "Zach is not vwebn." ($\neg V$)”
+(restatement)
+<premises>
+<premise>Zach is not vwebn.</premise>
+</premises>
+<conclusion>Zach is not vwebn.</conclusion>
+
+“Fact 81: "Zach is not zqswn." ($\neg ZS$)”
+(restatement)
+<premises>
+<premise>Zach is not zqswn.</premise>
+</premises>
+<conclusion>Zach is not zqswn.</conclusion>
+
+“Fact 82: "If Zach is not whaes, then Zach is not oxtvn." ($\neg Wh \to \neg O$)”
+(restatement)
+<premises>
+<premise>If Zach is not whaes, then Zach is not oxtvn.</premise>
+</premises>
+<conclusion>If Zach is not whaes, then Zach is not oxtvn.</conclusion>
+
+“Fact 83: "For any person X, if X is not gllem, then X is axfux or X is not cvmnr." ($\neg Gl \to (A \lor \neg C)$)”
+(restatement)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</conclusion>
+
+“Fact 84: "For any X, if X is not nikdf, then X is not gzrdl." ($\neg Nk \to \neg Gz$)”
+(restatement)
+<premises>
+<premise>For any X, if X is not nikdf, then X is not gzrdl.</premise>
+</premises>
+<conclusion>For any X, if X is not nikdf, then X is not gzrdl.</conclusion>
+
+“Fact 85: "If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem." ($\neg Gz \land NH \to \neg Gl$)”
+(restatement)
+<premises>
+<premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+“Fact 86: "For any person X, if X is sxdxq, then X is rhijc." ($S \to Rh$)”
+(restatement)
+<premises>
+<premise>For any X, if X is sxdxq, then X is rhijc.</premise>
+</premises>
+<conclusion>For any X, if X is sxdxq, then X is rhijc.</conclusion>
+
+“Fact 87: "If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb." ($\neg O \land \neg L \to Lo$)”
+(restatement)
+<premises>
+<premise>If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb.</premise>
+</premises>
+<conclusion>If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb.</conclusion>
+
+“Fact 88: "If Zach is axfux, then Zach is rkgyp." ($A \to R$)”
+(restatement)
+<premises>
+<premise>If Zach is axfux, then Zach is rkgyp.</premise>
+</premises>
+<conclusion>If Zach is axfux, then Zach is rkgyp.</conclusion>
+
+“Fact 89: "Yvonne is biefh." ($B$)”
+(restatement)
+<premises>
+<premise>Yvonne is biefh.</premise>
+</premises>
+<conclusion>Yvonne is biefh.</conclusion>
+
+“Fact 90: "If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo." ($Rh \to (O \lor \neg K)$)”
+(restatement)
+<premises>
+<premise>If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo.</premise>
+</premises>
+<conclusion>If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo.</conclusion>
+
+“Fact 91: "Yvonne is not tuepi." ($\neg Tu$)”
+(restatement)
+<premises>
+<premise>Yvonne is not tuepi.</premise>
+</premises>
+<conclusion>Yvonne is not tuepi.</conclusion>
+
+“Fact 92: "For any X, if X is gyhsg, then X is not whaes or X is not kdvpj." ($Gy \to (\neg Wh \lor \neg Kd)$)”
+(restatement)
+<premises>
+<premise>For any X, if X is gyhsg, then X is not whaes or X is not kdvpj.</premise>
+</premises>
+<conclusion>For any X, if X is gyhsg, then X is not whaes or X is not kdvpj.</conclusion>
+
+“Fact 93: "If Yvonne is loptb, then Zach is loptb or Zach is uazpx." ($Lo \to (Lo \lor U)$)”
+(restatement)
+<premises>
+<premise>If Yvonne is loptb, then Zach is loptb or Zach is uazpx.</premise>
+</premises>
+<conclusion>If Yvonne is loptb, then Zach is loptb or Zach is uazpx.</conclusion>
+
+“Fact 94: "If Yvonne is rhijc, then Yvonne is not kwngo." ($Rh \to \neg K$)”
+(restatement)
+<premises>
+<premise>If Yvonne is rhijc, then Yvonne is not kwngo.</premise>
+</premises>
+<conclusion>If Yvonne is rhijc, then Yvonne is not kwngo.</conclusion>
+
+“Fact 95: "Zach is wavlq." ($W$)”
+(restatement)
+<premises>
+<premise>Zach is wavlq.</premise>
+</premises>
+<conclusion>Zach is wavlq.</conclusion>
+
+“Fact 96: "Zach is gzrdl." ($Gz$)”
+(restatement)
+<premises>
+<premise>Zach is gzrdl.</premise>
+</premises>
+<conclusion>Zach is gzrdl.</conclusion>
+
+“Fact 97: "Zach is ommti." ($Om$)”
+(restatement)
+<premises>
+<premise>Zach is ommti.</premise>
+</premises>
+<conclusion>Zach is ommti.</conclusion>
+
+“Fact 98: "For any X, if X is osomc, then X is not lqrfg." ($Os \to \neg L$)”
+(restatement)
+<premises>
+<premise>For any X, if X is osomc, then X is not lqrfg.</premise>
+</premises>
+<conclusion>For any X, if X is osomc, then X is not lqrfg.</conclusion>
+
+“Fact 99: "Zach is not hiotn." ($\neg H$)”
+(restatement)
+<premises>
+<premise>Zach is not hiotn.</premise>
+</premises>
+<conclusion>Zach is not hiotn.</conclusion>
+
+“Fact 100: "If Zach is loptb, then Zach is not ifibq." ($Lo \to \neg If$)”
+(restatement)
+<premises>
+<premise>If Zach is loptb, then Zach is not ifibq.</premise>
+</premises>
+<conclusion>If Zach is loptb, then Zach is not ifibq.</conclusion>
+
+“Fact 101: "If Yvonne is nhbma, then Yvonne is not nikdf." ($NH \to \neg Nk$)”
+(restatement)
+<premises>
+<premise>If Yvonne is nhbma, then Yvonne is not nikdf.</premise>
+</premises>
+<conclusion>If Yvonne is nhbma, then Yvonne is not nikdf.</conclusion>
+
+“Fact 102: "For any X, if X is not bjqya, then X is upbxm or X is not ommti." ($\neg B \to (Up \lor \neg Om)$)”
+(restatement)
+<premises>
+<premise>For any X, if X is not bjqya, then X is upbxm or X is not ommti.</premise>
+</premises>
+<conclusion>For any X, if X is not bjqya, then X is upbxm or X is not ommti.</conclusion>
+
+“Fact 103: "Zach is kwngo." ($K$)”
+(restatement)
+<premises>
+<premise>Zach is kwngo.</premise>
+</premises>
+<conclusion>Zach is kwngo.</conclusion>
+
+“$\neg L$ (not lvwlm)”
+(restatement)
+<premises>
+<premise>Zach is not lvwlm.</premise>
+</premises>
+<conclusion>Zach is not lvwlm.</conclusion>
+
+“$\neg M$ (not mpmgq)”
+(restatement)
+<premises>
+<premise>Zach is not mpmgq.</premise>
+</premises>
+<conclusion>Zach is not mpmgq.</conclusion>
+
+“$SL$ (slrum)”
+(restatement)
+<premises>
+<premise>Zach is slrum.</premise>
+</premises>
+<conclusion>Zach is slrum.</conclusion>
+
+“$R_{umcy}$ (rumcy)”
+(restatement)
+<premises>
+<premise>Zach is rumcy.</premise>
+</premises>
+<conclusion>Zach is rumcy.</conclusion>
+
+“$\neg I$ (not inloj)”
+(restatement)
+<premises>
+<premise>Zach is not inloj.</premise>
+</premises>
+<conclusion>Zach is not inloj.</conclusion>
+
+“$\neg V$ (not vwebn)”
+(restatement)
+<premises>
+<premise>Zach is not vwebn.</premise>
+</premises>
+<conclusion>Zach is not vwebn.</conclusion>
+
+“$\neg B$ (not biefh)”
+(restatement)
+<premises>
+<premise>Zach is not biefh.</premise>
+</premises>
+<conclusion>Zach is not biefh.</conclusion>
+
+“$\neg U$ (not uazpx)”
+(restatement)
+<premises>
+<premise>Zach is not uazpx.</premise>
+</premises>
+<conclusion>Zach is not uazpx.</conclusion>
+
+“$\neg T$ (not tgrru)”
+(restatement)
+<premises>
+<premise>Zach is not tgrru.</premise>
+</premises>
+<conclusion>Zach is not tgrru.</conclusion>
+
+“$F$ (fwfxv)”
+(restatement)
+<premises>
+<premise>Zach is fwfxv.</premise>
+</premises>
+<conclusion>Zach is fwfxv.</conclusion>
+
+“$\neg ZS$ (not zqswn)”
+(restatement)
+<premises>
+<premise>Zach is not zqswn.</premise>
+</premises>
+<conclusion>Zach is not zqswn.</conclusion>
+
+“$\neg O$ (not ojdta)”
+(restatement)
+<premises>
+<premise>Zach is not ojdta.</premise>
+</premises>
+<conclusion>Zach is not ojdta.</conclusion>
+
+“$E$ (elvau)”
+(restatement)
+<premises>
+<premise>Zach is elvau.</premise>
+</premises>
+<conclusion>Zach is elvau.</conclusion>
+
+“$NH$ (nhbma)”
+(restatement)
+<premises>
+<premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Zach is nhbma.</conclusion>
+
+“$W$ (wavlq)”
+(restatement)
+<premises>
+<premise>Zach is wavlq.</premise>
+</premises>
+<conclusion>Zach is wavlq.</conclusion>
+
+“$Gz$ (gzrdl)”
+(restatement)
+<premises>
+<premise>Zach is gzrdl.</premise>
+</premises>
+<conclusion>Zach is gzrdl.</conclusion>
+
+“$Om$ (ommti)”
+(restatement)
+<premises>
+<premise>Zach is ommti.</premise>
+</premises>
+<conclusion>Zach is ommti.</conclusion>
+
+“$\neg H$ (not hiotn)”
+(restatement)
+<premises>
+<premise>Zach is not hiotn.</premise>
+</premises>
+<conclusion>Zach is not hiotn.</conclusion>
+
+“$K$ (kwngo)”
+(restatement)
+<premises>
+<premise>Zach is kwngo.</premise>
+</premises>
+<conclusion>Zach is kwngo.</conclusion>
+
+“$\neg L$ (not lqrfg) - *Wait, Fact 71 says "Zach is not lqrfg".”
+(restatement)
+<premises>
+<premise>Zach is not lqrfg.</premise>
+</premises>
+<conclusion>Zach is not lqrfg.</conclusion>
+
+“Fact 103 says "Zach is kwngo".*”
+(restatement)
+<premises>
+<premise>Zach is kwngo.</premise>
+</premises>
+<conclusion>Zach is kwngo.</conclusion>
+
+“$C$ (cvmnr)”
+(restatement)
+<premises>
+<premise>Yvonne is cvmnr.</premise>
+</premises>
+<conclusion>Yvonne is cvmnr.</conclusion>
+
+“$G$ (gwufh)”
+(restatement)
+<premises>
+<premise>Yvonne is gwufh.</premise>
+</premises>
+<conclusion>Yvonne is gwufh.</conclusion>
+
+“$WV$ (wavlq)”
+(restatement)
+<premises>
+<premise>Yvonne is wavlq.</premise>
+</premises>
+<conclusion>Yvonne is wavlq.</conclusion>
+
+“$S$ (sxdxq)”
+(restatement)
+<premises>
+<premise>Yvonne is sxdxq.</premise>
+</premises>
+<conclusion>Yvonne is sxdxq.</conclusion>
+
+“$ZS$ (zqswn)”
+(restatement)
+<premises>
+<premise>Yvonne is zqswn.</premise>
+</premises>
+<conclusion>Yvonne is zqswn.</conclusion>
+
+“$B$ (biefh)”
+(restatement)
+<premises>
+<premise>Yvonne is biefh.</premise>
+</premises>
+<conclusion>Yvonne is biefh.</conclusion>
+
+“$N$ (nsqhc)”
+(restatement)
+<premises>
+<premise>Yvonne is nsqhc.</premise>
+</premises>
+<conclusion>Yvonne is nsqhc.</conclusion>
+
+“$\neg H$ (not hiotn)”
+(restatement)
+<premises>
+<premise>Yvonne is not hiotn.</premise>
+</premises>
+<conclusion>Yvonne is not hiotn.</conclusion>
+
+“$D$ (ojdta)”
+(restatement)
+<premises>
+<premise>Yvonne is ojdta.</premise>
+</premises>
+<conclusion>Yvonne is ojdta.</conclusion>
+
+“$\neg Tu$ (not tuepi)”
+(restatement)
+<premises>
+<premise>Yvonne is not tuepi.</premise>
+</premises>
+<conclusion>Yvonne is not tuepi.</conclusion>
+
+“Fact 44: Yvonne is sxdxq. ($S$)”
+(restatement)
+<premises>
+<premise>Yvonne is sxdxq.</premise>
+</premises>
+<conclusion>Yvonne is sxdxq.</conclusion>
+
+“Fact 68: For any person X, if X is sxdxq, then X is rhijc. ($S \to Rh$)”
+(restatement)
+<premises>
+<premise>For any X, if X is sxdxq, then X is rhijc.</premise>
+</premises>
+<conclusion>For any X, if X is sxdxq, then X is rhijc.</conclusion>
+
+“Therefore, **Yvonne is rhijc** ($Rh$).”
+(forward - rule application)
+<premises>
+<premise>For any X, if X is sxdxq, then X is rhijc.</premise>
+<premise>Yvonne is sxdxq.</premise>
+</premises>
+<conclusion>Yvonne is rhijc.</conclusion>
+
+“Fact 90: If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo. ($Rh \to (O \lor \neg K)$).”
+(restatement)
+<premises>
+<premise>If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo.</premise>
+</premises>
+<conclusion>If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo.</conclusion>
+
+“Fact 94: If Yvonne is rhijc, then Yvonne is not kwngo. ($Rh \to \neg K$).”
+(restatement)
+<premises>
+<premise>If Yvonne is rhijc, then Yvonne is not kwngo.</premise>
+</premises>
+<conclusion>If Yvonne is rhijc, then Yvonne is not kwngo.</conclusion>
+
+“Therefore, **Yvonne is not kwngo** ($\neg K$).”
+(forward - rule application)
+<premises>
+<premise>If Yvonne is rhijc, then Yvonne is not kwngo.</premise>
+<premise>Yvonne is rhijc.</premise>
+</premises>
+<conclusion>Yvonne is not kwngo.</conclusion>
+
+“Fact 74: If Yvonne is wavlq and Yvonne is not lqrfg, then Yvonne is not oxtvn or Zach is biefh. ($W \land \neg L \to (\neg O \lor B)$).”
+(restatement)
+<premises>
+<premise>If Yvonne is wavlq and Yvonne is not lqrfg, then Yvonne is not oxtvn or Zach is biefh.</premise>
+</premises>
+<conclusion>If Yvonne is wavlq and Yvonne is not lqrfg, then Yvonne is not oxtvn or Zach is biefh.</conclusion>
+
+“Fact 63: Zach is wavlq. ($W$).”
+(restatement)
+<premises>
+<premise>Zach is wavlq.</premise>
+</premises>
+<conclusion>Zach is wavlq.</conclusion>
+
+“Wait, Fact 63 says "Zach is wavlq".”
+(restatement)
+<premises>
+<premise>Zach is wavlq.</premise>
+</premises>
+<conclusion>Zach is wavlq.</conclusion>
+
+“Fact 95 says "Zach is wavlq".”
+(restatement)
+<premises>
+<premise>Zach is wavlq.</premise>
+</premises>
+<conclusion>Zach is wavlq.</conclusion>
+
+“Fact 45: Yvonne is wavlq. ($WV$).”
+(restatement)
+<premises>
+<premise>Yvonne is wavlq.</premise>
+</premises>
+<conclusion>Yvonne is wavlq.</conclusion>
+
+“Fact 70: Zach is not ojdta.”
+(restatement)
+<premises>
+<premise>Zach is not ojdta.</premise>
+</premises>
+<conclusion>Zach is not ojdta.</conclusion>
+
+“Fact 3: Zach is not lvwlm.”
+(restatement)
+<premises>
+<premise>Zach is not lvwlm.</premise>
+</premises>
+<conclusion>Zach is not lvwlm.</conclusion>
+
+“Fact 71: Zach is not lqrfg.”
+(restatement)
+<premises>
+<premise>Zach is not lqrfg.</premise>
+</premises>
+<conclusion>Zach is not lqrfg.</conclusion>
+
+“Fact 99: Zach is not hiotn.”
+(restatement)
+<premises>
+<premise>Zach is not hiotn.</premise>
+</premises>
+<conclusion>Zach is not hiotn.</conclusion>
+
+“Fact 103: Zach is kwngo.”
+(restatement)
+<premises>
+<premise>Zach is kwngo.</premise>
+</premises>
+<conclusion>Zach is kwngo.</conclusion>
+
+“Fact 63/95 says "Zach is wavlq".”
+(restatement)
+<premises>
+<premise>Zach is wavlq.</premise>
+</premises>
+<conclusion>Zach is wavlq.</conclusion>
+
+“Fact 45 says "Yvonne is wavlq".”
+(restatement)
+<premises>
+<premise>Yvonne is wavlq.</premise>
+</premises>
+<conclusion>Yvonne is wavlq.</conclusion>
+
+“So Yvonne is wavlq ($WV$).”
+(restatement)
+<premises>
+<premise>Yvonne is wavlq.</premise>
+</premises>
+<conclusion>Yvonne is wavlq.</conclusion>
+
+“We know Yvonne is wavlq.”
+(restatement)
+<premises>
+<premise>Yvonne is wavlq.</premise>
+</premises>
+<conclusion>Yvonne is wavlq.</conclusion>
+
+“However, Fact 71 says "Zach is not lqrfg".”
+(restatement)
+<premises>
+<premise>Zach is not lqrfg.</premise>
+</premises>
+<conclusion>Zach is not lqrfg.</conclusion>
+
+“Fact 88: If Zach is axfux, then Zach is rkgyp. ($A \to R$)”
+(restatement)
+<premises>
+<premise>If Zach is axfux, then Zach is rkgyp.</premise>
+</premises>
+<conclusion>If Zach is axfux, then Zach is rkgyp.</conclusion>
+
+“Fact 66: For any person X, if X is not gllem, then X is axfux or X is not cvmnr. ($\neg Gl \to (A \lor \neg C)$).”
+(restatement)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</conclusion>
+
+“Fact 5: Yvonne is cvmnr. ($C$).”
+(restatement)
+<premises>
+<premise>Yvonne is cvmnr.</premise>
+</premises>
+<conclusion>Yvonne is cvmnr.</conclusion>
+
+“If we can prove $\neg Gl$ (Yvonne is not gllem), then $A \lor \neg C$ must be true.”
+(universal quantifier instantiation)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>If Yvonne is not gllem, then Yvonne is axfux or Yvonne is not cvmnr.</conclusion>
+
+“So the sub-goal is: **Prove $\neg Gl$ (Yvonne is not gllem).**”
+(back step)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+<premise>Yvonne is not gllem.</premise>
+</premises>
+<conclusion>Yvonne is axfux or Yvonne is not cvmnr.</conclusion>
+
+“Fact 85: If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem. ($\neg Gz \land NH \to \neg Gl$).”
+(restatement)
+<premises>
+<premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+“We need $\neg Gz$ (Yvonne is not gzrdl) and $NH$ (Zach is nhbma).”
+(back step)
+<premises>
+<premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+<premise>Yvonne is not gzrdl.</premise>
+<premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Yvonne is not gllem.</conclusion>
+
+“Fact 78: Zach is nhbma. ($NH$).”
+(restatement)
+<premises>
+<premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Zach is nhbma.</conclusion>
+
+“So we have $NH$.”
+(restatement)
+<premises>
+<premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Zach is nhbma.</conclusion>
+
+“We need **$\neg Gz$ (Yvonne is not gzrdl).**”
+(back step)
+<premises>
+<premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+<premise>Yvonne is not gzrdl.</premise>
+<premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Yvonne is not gllem.</conclusion>
+
+“Fact 84: For any X, if X is not nikdf, then X is not gzrdl. ($\neg Nk \to \neg Gz$).”
+(restatement)
+<premises>
+<premise>For any X, if X is not nikdf, then X is not gzrdl.</premise>
+</premises>
+<conclusion>For any X, if X is not nikdf, then X is not gzrdl.</conclusion>
+
+“We need to prove $\neg Nk$ (Yvonne is not nikdf).”
+(back step)
+<premises>
+<premise>For any X, if X is not nikdf, then X is not gzrdl.</premise>
+<premise>Yvonne is not nikdf.</premise>
+</premises>
+<conclusion>Yvonne is not gzrdl.</conclusion>
+
+“Fact 101: If Yvonne is nhbma, then Yvonne is not nikdf. ($NH \to \neg Nk$).”
+(restatement)
+<premises>
+<premise>If Yvonne is nhbma, then Yvonne is not nikdf.</premise>
+</premises>
+<conclusion>If Yvonne is nhbma, then Yvonne is not nikdf.</conclusion>
+
+“Let's check Fact 50: "Zach is nhbma". ($NH$).”
+(restatement)
+<premises>
+<premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Zach is nhbma.</conclusion>
+
+“Fact 47: "If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma." ($G \land G \to NH$).”
+(restatement)
+<premises>
+<premise>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</premise>
+</premises>
+<conclusion>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</conclusion>
+
+“Fact 8: Yvonne is gwufh. ($G$).”
+(restatement)
+<premises>
+<premise>Yvonne is gwufh.</premise>
+</premises>
+<conclusion>Yvonne is gwufh.</conclusion>
+
+“Text: "If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma."”
+(restatement)
+<premises>
+<premise>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</premise>
+</premises>
+<conclusion>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</conclusion>
+
+“Fact 8: "Yvonne is gwufh."”
+(restatement)
+<premises>
+<premise>Yvonne is gwufh.</premise>
+</premises>
+<conclusion>Yvonne is gwufh.</conclusion>
+
+“Fact 7: "Zach is not lvwlm."”
+(restatement)
+<premises>
+<premise>Zach is not lvwlm.</premise>
+</premises>
+<conclusion>Zach is not lvwlm.</conclusion>
+
+“Fact 76: "If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh."”
+(restatement)
+<premises>
+<premise>If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh.</premise>
+</premises>
+<conclusion>If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh.</conclusion>
+
+“Fact 27: "Zach is not vwebn."”
+(restatement)
+<premises>
+<premise>Zach is not vwebn.</premise>
+</premises>
+<conclusion>Zach is not vwebn.</conclusion>
+
+“Fact 76: "If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh."”
+(restatement)
+<premises>
+<premise>If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh.</premise>
+</premises>
+<conclusion>If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh.</conclusion>
+
+“Fact 27: "Zach is not vwebn."”
+(restatement)
+<premises>
+<premise>Zach is not vwebn.</premise>
+</premises>
+<conclusion>Zach is not vwebn.</conclusion>
+
+“Fact 27: "If Zach is not vwebn, then Zach is nsqhc." ($\neg V \to N$).”
+(restatement)
+<premises>
+<premise>If Zach is not vwebn, then Zach is nsqhc.</premise>
+</premises>
+<conclusion>If Zach is not vwebn, then Zach is nsqhc.</conclusion>
+
+“Fact 27 says "Zach is not vwebn."”
+(restatement)
+<premises>
+<premise>Zach is not vwebn.</premise>
+</premises>
+<conclusion>Zach is not vwebn.</conclusion>
+
+“So **Zach is nsqhc** ($N$).”
+(forward - rule application)
+<premises>
+<premise>If Zach is not vwebn, then Zach is nsqhc.</premise>
+<premise>Zach is not vwebn.</premise>
+</premises>
+<conclusion>Zach is nsqhc.</conclusion>
+
+“Fact 27 says "Yvonne is nsqhc." ($N$).”
+(restatement)
+<premises>
+<premise>Yvonne is nsqhc.</premise>
+</premises>
+<conclusion>Yvonne is nsqhc.</conclusion>
+
+“So we have $N$ for both.”
+(restatement)
+<premises>
+<premise>Yvonne is nsqhc.</premise>
+</premises>
+<conclusion>Yvonne is nsqhc.</conclusion>
+
+“Therefore, **Zach is wvlzh** ($W$).”
+(forward - rule application)
+<premises>
+<premise>If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh.</premise>
+<premise>Zach is nsqhc.</premise>
+<premise>Yvonne is nsqhc.</premise>
+</premises>
+<conclusion>Zach is wvlzh.</conclusion>
+
+“Now check Fact 47: "If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma."”
+(restatement)
+<premises>
+<premise>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</premise>
+</premises>
+<conclusion>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</conclusion>
+
+“We know Yvonne is gwufh (Fact 8).”
+(restatement)
+<premises>
+<premise>Yvonne is gwufh.</premise>
+</premises>
+<conclusion>Yvonne is gwufh.</conclusion>
+
+“Fact 7: "Zach is not lvwlm."”
+(restatement)
+<premises>
+<premise>Zach is not lvwlm.</premise>
+</premises>
+<conclusion>Zach is not lvwlm.</conclusion>
+
+“Fact 76: "If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh."”
+(restatement)
+<premises>
+<premise>If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh.</premise>
+</premises>
+<conclusion>If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh.</conclusion>
+
+“Fact 7: "Zach is not lvwlm."”
+(restatement)
+<premises>
+<premise>Zach is not lvwlm.</premise>
+</premises>
+<conclusion>Zach is not lvwlm.</conclusion>
+
+“Fact 7: "Yvonne is gwufh."”
+(restatement)
+<premises>
+<premise>Yvonne is gwufh.</premise>
+</premises>
+<conclusion>Yvonne is gwufh.</conclusion>
+
+“Fact 7: "Zach is not lvwlm."”
+(restatement)
+<premises>
+<premise>Zach is not lvwlm.</premise>
+</premises>
+<conclusion>Zach is not lvwlm.</conclusion>
+
+“Fact 7: "If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma."”
+(restatement)
+<premises>
+<premise>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</premise>
+</premises>
+<conclusion>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</conclusion>
+
+“Fact 7: "Yvonne is gwufh."”
+(restatement)
+<premises>
+<premise>Yvonne is gwufh.</premise>
+</premises>
+<conclusion>Yvonne is gwufh.</conclusion>
+
+“Fact 7: "If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma."”
+(restatement)
+<premises>
+<premise>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</premise>
+</premises>
+<conclusion>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</conclusion>
+
+“However, Fact 76 says "If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh."”
+(restatement)
+<premises>
+<premise>If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh.</premise>
+</premises>
+<conclusion>If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh.</conclusion>
+
+“We established $N$ (nsqhc) for both.”
+(restatement)
+<premises>
+<premise>Yvonne is nsqhc.</premise>
+</premises>
+<conclusion>Yvonne is nsqhc.</conclusion>
+
+“So Zach is wvlzh.”
+(forward - rule application)
+<premises>
+<premise>If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh.</premise>
+<premise>Zach is nsqhc.</premise>
+<premise>Yvonne is nsqhc.</premise>
+</premises>
+<conclusion>Zach is wvlzh.</conclusion>
+
+“Fact 3: "For any X, if X is not tgrru and X is wvlzh, then X is gwufh or X is lvwlm." ($\neg T \land W \to G \lor L$).”
+(restatement)
+<premises>
+<premise>For any X, if X is not tgrru and X is wvlzh, then X is gwufh or X is lvwlm.</premise>
+</premises>
+<conclusion>For any X, if X is not tgrru and X is wvlzh, then X is gwufh or X is lvwlm.</conclusion>
+
+“We know Zach is not tgrru ($\neg T$) (Fact 46).”
+(restatement)
+<premises>
+<premise>Zach is not tgrru.</premise>
+</premises>
+<conclusion>Zach is not tgrru.</conclusion>
+
+“So Zach is gwufh OR Zach is lvwlm.”
+(forward - rule application)
+<premises>
+<premise>For any X, if X is not tgrru and X is wvlzh, then X is gwufh or X is lvwlm.</premise>
+<premise>Zach is not tgrru.</premise>
+<premise>Zach is wvlzh.</premise>
+</premises>
+<conclusion>Zach is gwufh or Zach is lvwlm.</conclusion>
+
+“We know Zach is not lvwlm ($\neg L$) (Fact 2).”
+(restatement)
+<premises>
+<premise>Zach is not lvwlm.</premise>
+</premises>
+<conclusion>Zach is not lvwlm.</conclusion>
+
+“Therefore, **Zach is gwufh** ($G$).”
+(disjunctive syllogism)
+<premises>
+<premise>Zach is gwufh or Zach is lvwlm.</premise>
+<premise>Zach is not lvwlm.</premise>
+</premises>
+<conclusion>Zach is gwufh.</conclusion>
+
+“Now back to Fact 47: "If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma."”
+(restatement)
+<premises>
+<premise>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</premise>
+</premises>
+<conclusion>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</conclusion>
+
+“Yvonne is gwufh (Fact 8).”
+(restatement)
+<premises>
+<premise>Yvonne is gwufh.</premise>
+</premises>
+<conclusion>Yvonne is gwufh.</conclusion>
+
+“Therefore, **Yvonne is nhbma** ($NH$).”
+(forward - rule application)
+<premises>
+<premise>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</premise>
+<premise>Zach is gwufh.</premise>
+<premise>Yvonne is gwufh.</premise>
+</premises>
+<conclusion>Yvonne is nhbma.</conclusion>
+
+“Now back to Fact 101: "If Yvonne is nhbma, then Yvonne is not nikdf." ($NH \to \neg Nk$).”
+(restatement)
+<premises>
+<premise>If Yvonne is nhbma, then Yvonne is not nikdf.</premise>
+</premises>
+<conclusion>If Yvonne is nhbma, then Yvonne is not nikdf.</conclusion>
+
+“Therefore, **Yvonne is not nikdf** ($\neg Nk$).”
+(forward - rule application)
+<premises>
+<premise>If Yvonne is nhbma, then Yvonne is not nikdf.</premise>
+<premise>Yvonne is nhbma.</premise>
+</premises>
+<conclusion>Yvonne is not nikdf.</conclusion>
+
+“Now back to Fact 84: "For any X, if X is not nikdf, then X is not gzrdl." ($\neg Nk \to \neg Gz$).”
+(restatement)
+<premises>
+<premise>For any X, if X is not nikdf, then X is not gzrdl.</premise>
+</premises>
+<conclusion>For any X, if X is not nikdf, then X is not gzrdl.</conclusion>
+
+“Therefore, **Yvonne is not gzrdl** ($\neg Gz$).”
+(forward - rule application)
+<premises>
+<premise>For any X, if X is not nikdf, then X is not gzrdl.</premise>
+<premise>Yvonne is not nikdf.</premise>
+</premises>
+<conclusion>Yvonne is not gzrdl.</conclusion>
+
+“Fact 85: "If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem." ($\neg Gz \land NH \to \neg Gl$).”
+(restatement)
+<premises>
+<premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+“We have $NH$ (Zach is nhbma, Fact 78).”
+(restatement)
+<premises>
+<premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Zach is nhbma.</conclusion>
+
+“Therefore, **Yvonne is not gllem** ($\neg Gl$).”
+(forward - rule application)
+<premises>
+<premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+<premise>Yvonne is not gzrdl.</premise>
+<premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Yvonne is not gllem.</conclusion>
+
+“Fact 66: "For any person X, if X is not gllem, then X is axfux or X is not cvmnr." ($\neg Gl \to (A \lor \neg C)$).”
+(restatement)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</conclusion>
+
+“So Yvonne is axfux or Yvonne is not cvmnr.”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+<premise>Yvonne is not gllem.</premise>
+</premises>
+<conclusion>Yvonne is axfux or Yvonne is not cvmnr.</conclusion>
+
+“$Y \to (A_Y \lor \neg C_Y)$.”
+(universal quantifier instantiation)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>If Yvonne is not gllem, then Yvonne is axfux or Yvonne is not cvmnr.</conclusion>
+
+“Fact 5: Yvonne is cvmnr ($C$).”
+(restatement)
+<premises>
+<premise>Yvonne is cvmnr.</premise>
+</premises>
+<conclusion>Yvonne is cvmnr.</conclusion>
+
+“Therefore, **Yvonne is axfux** ($A_Y$).”
+(disjunctive syllogism)
+<premises>
+<premise>Yvonne is axfux or Yvonne is not cvmnr.</premise>
+<premise>Yvonne is cvmnr.</premise>
+</premises>
+<conclusion>Yvonne is axfux.</conclusion>
+
+“The rule for $R_Z$ is Fact 88: "If Zach is axfux, then Zach is rkgyp." ($A_Z \to R_Z$).”
+(restatement)
+<premises>
+<premise>If Zach is axfux, then Zach is rkgyp.</premise>
+</premises>
+<conclusion>If Zach is axfux, then Zach is rkgyp.</conclusion>
+
+“I need **Zach is axfux** ($A_Z$).”
+(back step)
+<premises>
+<premise>If Zach is axfux, then Zach is rkgyp.</premise>
+<premise>Zach is axfux.</premise>
+</premises>
+<conclusion>Zach is rkgyp.</conclusion>
+
+“Let's check Fact 66 again. "For any person X, if X is not gllem, then X is axfux or X is not cvmnr."”
+(restatement)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</conclusion>
+
+“Fact 85: "If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem."”
+(restatement)
+<premises>
+<premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+“Wait, look at Fact 66 again. "For any person X, if X is not gllem, then X is axfux or X is not cvmnr."”
+(restatement)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</conclusion>
+
+“If I can prove Zach is not gllem ($\neg Gl_Z$), then $A_Z \lor \neg C_Z$.”
+(universal quantifier instantiation)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>If Zach is not gllem, then Zach is axfux or Zach is not cvmnr.</conclusion>
+
+“Fact 5: "Yvonne is cvmnr."”
+(restatement)
+<premises>
+<premise>Yvonne is cvmnr.</premise>
+</premises>
+<conclusion>Yvonne is cvmnr.</conclusion>
+
+“"For any person X, if X is not gllem, then X is axfux or X is not cvmnr."”
+(restatement)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</conclusion>
+
+“"If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem."”
+(restatement)
+<premises>
+<premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+“Fact 66: $\neg Gl_X \to (A_X \lor \neg C_X)$.”
+(restatement)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</conclusion>
+
+“If I prove $\neg Gl_Z$, then $A_Z \lor \neg C_Z$.”
+(universal quantifier instantiation)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>If Zach is not gllem, then Zach is axfux or Zach is not cvmnr.</conclusion>
+
+“Fact 56: "If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl."”
+(restatement)
+<premises>
+<premise>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</premise>
+</premises>
+<conclusion>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</conclusion>
+
+“Fact 56: "If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl." ($A_Y \to (A_Z \lor \neg Gz_Z)$).”
+(restatement)
+<premises>
+<premise>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</premise>
+</premises>
+<conclusion>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</conclusion>
+
+“Recall: Fact 66: "For any person X, if X is not gllem, then X is axfux or X is not cvmnr."”
+(restatement)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</conclusion>
+
+“So Yvonne is axfux ($A_Y$) or Yvonne is not cvmnr ($\neg C_Y$).”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+<premise>Yvonne is not gllem.</premise>
+</premises>
+<conclusion>Yvonne is axfux or Yvonne is not cvmnr.</conclusion>
+
+“Fact 5: Yvonne is cvmnr ($C_Y$).”
+(restatement)
+<premises>
+<premise>Yvonne is cvmnr.</premise>
+</premises>
+<conclusion>Yvonne is cvmnr.</conclusion>
+
+“Therefore, **Yvonne is axfux** ($A_Y$).”
+(disjunctive syllogism)
+<premises>
+<premise>Yvonne is axfux or Yvonne is not cvmnr.</premise>
+<premise>Yvonne is cvmnr.</premise>
+</premises>
+<conclusion>Yvonne is axfux.</conclusion>
+
+“Now use Fact 56: "If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl." ($A_Y \to (A_Z \lor \neg Gz_Z)$).”
+(restatement)
+<premises>
+<premise>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</premise>
+</premises>
+<conclusion>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</conclusion>
+
+“So **Zach is axfux ($A_Z$) or Zach is not gzrdl ($\neg Gz_Z$)**.”
+(forward - rule application)
+<premises>
+<premise>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</premise>
+<premise>Yvonne is axfux.</premise>
+</premises>
+<conclusion>Zach is axfux or Zach is not gzrdl.</conclusion>
+
+“Fact 96: "Zach is gzrdl." ($Gz_Z$).”
+(restatement)
+<premises>
+<premise>Zach is gzrdl.</premise>
+</premises>
+<conclusion>Zach is gzrdl.</conclusion>
+
+“Therefore, **Zach is axfux** ($A_Z$).”
+(disjunctive syllogism)
+<premises>
+<premise>Zach is axfux or Zach is not gzrdl.</premise>
+<premise>Zach is gzrdl.</premise>
+</premises>
+<conclusion>Zach is axfux.</conclusion>
+
+“Fact 88: "If Zach is axfux, then Zach is rkgyp." ($A_Z \to R_Z$).”
+(restatement)
+<premises>
+<premise>If Zach is axfux, then Zach is rkgyp.</premise>
+</premises>
+<conclusion>If Zach is axfux, then Zach is rkgyp.</conclusion>
+
+“Therefore, **Zach is rkgyp** ($R_Z$).”
+(forward - rule application)
+<premises>
+<premise>If Zach is axfux, then Zach is rkgyp.</premise>
+<premise>Zach is axfux.</premise>
+</premises>
+<conclusion>Zach is rkgyp.</conclusion>
+
+“Fact 8: "Yvonne is gwufh." -> **True**.”
+(restatement)
+<premises>
+<premise>Yvonne is gwufh.</premise>
+</premises>
+<conclusion>Yvonne is gwufh.</conclusion>
+
+“Fact 27: "Zach is not vwebn."”
+(restatement)
+<premises>
+<premise>Zach is not vwebn.</premise>
+</premises>
+<conclusion>Zach is not vwebn.</conclusion>
+
+“Fact 27 (Wait, Fact 27 in my list was "Zach is not vwebn".”
+(restatement)
+<premises>
+<premise>Zach is not vwebn.</premise>
+</premises>
+<conclusion>Zach is not vwebn.</conclusion>
+
+“Fact 27 in text: "If Zach is not vwebn, then Zach is nsqhc."”
+(restatement)
+<premises>
+<premise>If Zach is not vwebn, then Zach is nsqhc.</premise>
+</premises>
+<conclusion>If Zach is not vwebn, then Zach is nsqhc.</conclusion>
+
+“AND "Zach is not vwebn.").”
+(restatement)
+<premises>
+<premise>Zach is not vwebn.</premise>
+</premises>
+<conclusion>Zach is not vwebn.</conclusion>
+
+“Text: "Zach is not vwebn."”
+(restatement)
+<premises>
+<premise>Zach is not vwebn.</premise>
+</premises>
+<conclusion>Zach is not vwebn.</conclusion>
+
+“AND "If Zach is not vwebn, then Zach is nsqhc."”
+(restatement)
+<premises>
+<premise>If Zach is not vwebn, then Zach is nsqhc.</premise>
+</premises>
+<conclusion>If Zach is not vwebn, then Zach is nsqhc.</conclusion>
+
+“So Zach is nsqhc ($N_Z$).”
+(forward - rule application)
+<premises>
+<premise>If Zach is not vwebn, then Zach is nsqhc.</premise>
+<premise>Zach is not vwebn.</premise>
+</premises>
+<conclusion>Zach is nsqhc.</conclusion>
+
+“Text: "Yvonne is nsqhc." (Fact 27).”
+(restatement)
+<premises>
+<premise>Yvonne is nsqhc.</premise>
+</premises>
+<conclusion>Yvonne is nsqhc.</conclusion>
+
+“So Yvonne is nsqhc ($N_Y$).”
+(restatement)
+<premises>
+<premise>Yvonne is nsqhc.</premise>
+</premises>
+<conclusion>Yvonne is nsqhc.</conclusion>
+
+“Fact 76: "If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh."”
+(restatement)
+<premises>
+<premise>If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh.</premise>
+</premises>
+<conclusion>If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh.</conclusion>
+
+“So Zach is wvlzh ($W_Z$).”
+(forward - rule application)
+<premises>
+<premise>If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh.</premise>
+<premise>Zach is nsqhc.</premise>
+<premise>Yvonne is nsqhc.</premise>
+</premises>
+<conclusion>Zach is wvlzh.</conclusion>
+
+“Fact 3: "For any X, if X is not tgrru and X is wvlzh, then X is gwufh or X is lvwlm."”
+(restatement)
+<premises>
+<premise>For any X, if X is not tgrru and X is wvlzh, then X is gwufh or X is lvwlm.</premise>
+</premises>
+<conclusion>For any X, if X is not tgrru and X is wvlzh, then X is gwufh or X is lvwlm.</conclusion>
+
+“Fact 46: "Zach is not tgrru." ($\neg T_Z$).”
+(restatement)
+<premises>
+<premise>Zach is not tgrru.</premise>
+</premises>
+<conclusion>Zach is not tgrru.</conclusion>
+
+“So Zach is gwufh ($G_Z$) or Zach is lvwlm ($L_Z$).”
+(forward - rule application)
+<premises>
+<premise>For any X, if X is not tgrru and X is wvlzh, then X is gwufh or X is lvwlm.</premise>
+<premise>Zach is not tgrru.</premise>
+<premise>Zach is wvlzh.</premise>
+</premises>
+<conclusion>Zach is gwufh or Zach is lvwlm.</conclusion>
+
+“Fact 2: "Zach is not lvwlm." ($\neg L_Z$).”
+(restatement)
+<premises>
+<premise>Zach is not lvwlm.</premise>
+</premises>
+<conclusion>Zach is not lvwlm.</conclusion>
+
+“So **Zach is gwufh** ($G_Z$).”
+(disjunctive syllogism)
+<premises>
+<premise>Zach is gwufh or Zach is lvwlm.</premise>
+<premise>Zach is not lvwlm.</premise>
+</premises>
+<conclusion>Zach is gwufh.</conclusion>
+
+“Fact 47: "If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma."”
+(restatement)
+<premises>
+<premise>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</premise>
+</premises>
+<conclusion>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</conclusion>
+
+“$G_Z \land G_Y \to NH_Y$.”
+(restatement)
+<premises>
+<premise>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</premise>
+</premises>
+<conclusion>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</conclusion>
+
+“$G_Y$ is True.”
+(restatement)
+<premises>
+<premise>Yvonne is gwufh.</premise>
+</premises>
+<conclusion>Yvonne is gwufh.</conclusion>
+
+“So **Yvonne is nhbma** ($NH_Y$).”
+(forward - rule application)
+<premises>
+<premise>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</premise>
+<premise>Zach is gwufh.</premise>
+<premise>Yvonne is gwufh.</premise>
+</premises>
+<conclusion>Yvonne is nhbma.</conclusion>
+
+“Fact 101: "If Yvonne is nhbma, then Yvonne is not nikdf."”
+(restatement)
+<premises>
+<premise>If Yvonne is nhbma, then Yvonne is not nikdf.</premise>
+</premises>
+<conclusion>If Yvonne is nhbma, then Yvonne is not nikdf.</conclusion>
+
+“$NH_Y \to \neg Nk_Y$.”
+(restatement)
+<premises>
+<premise>If Yvonne is nhbma, then Yvonne is not nikdf.</premise>
+</premises>
+<conclusion>If Yvonne is nhbma, then Yvonne is not nikdf.</conclusion>
+
+“So **Yvonne is not nikdf** ($\neg Nk_Y$).”
+(forward - rule application)
+<premises>
+<premise>If Yvonne is nhbma, then Yvonne is not nikdf.</premise>
+<premise>Yvonne is nhbma.</premise>
+</premises>
+<conclusion>Yvonne is not nikdf.</conclusion>
+
+“Fact 84: "For any X, if X is not nikdf, then X is not gzrdl."”
+(restatement)
+<premises>
+<premise>For any X, if X is not nikdf, then X is not gzrdl.</premise>
+</premises>
+<conclusion>For any X, if X is not nikdf, then X is not gzrdl.</conclusion>
+
+“$\neg Nk_Y \to \neg Gz_Y$.”
+(universal quantifier instantiation)
+<premises>
+<premise>For any X, if X is not nikdf, then X is not gzrdl.</premise>
+</premises>
+<conclusion>If Yvonne is not nikdf, then Yvonne is not gzrdl.</conclusion>
+
+“So **Yvonne is not gzrdl** ($\neg Gz_Y$).”
+(forward - rule application)
+<premises>
+<premise>For any X, if X is not nikdf, then X is not gzrdl.</premise>
+<premise>Yvonne is not nikdf.</premise>
+</premises>
+<conclusion>Yvonne is not gzrdl.</conclusion>
+
+“Fact 85: "If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem."”
+(restatement)
+<premises>
+<premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+“$\neg Gz_Y \land NH_Z \to \neg Gl_Y$.”
+(restatement)
+<premises>
+<premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+“We need $NH_Z$ (Zach is nhbma).”
+(back step)
+<premises>
+<premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+<premise>Zach is nhbma.</premise>
+<premise>Yvonne is not gzrdl.</premise>
+</premises>
+<conclusion>Yvonne is not gllem.</conclusion>
+
+“Fact 78: "Zach is nhbma." ($NH_Z$).”
+(restatement)
+<premises>
+<premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Zach is nhbma.</conclusion>
+
+“So **Yvonne is not gllem** ($\neg Gl_Y$).”
+(forward - rule application)
+<premises>
+<premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+<premise>Yvonne is not gzrdl.</premise>
+<premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Yvonne is not gllem.</conclusion>
+
+“Fact 66: "For any person X, if X is not gllem, then X is axfux or X is not cvmnr."”
+(restatement)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</conclusion>
+
+“$\neg Gl_Y \to (A_Y \lor \neg C_Y)$.”
+(universal quantifier instantiation)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>If Yvonne is not gllem, then Yvonne is axfux or Yvonne is not cvmnr.</conclusion>
+
+“Fact 5: "Yvonne is cvmnr." ($C_Y$).”
+(restatement)
+<premises>
+<premise>Yvonne is cvmnr.</premise>
+</premises>
+<conclusion>Yvonne is cvmnr.</conclusion>
+
+“So **Yvonne is axfux** ($A_Y$).”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+<premise>Yvonne is not gllem.</premise>
+</premises>
+<conclusion>Yvonne is axfux or Yvonne is not cvmnr.</conclusion>
+
+(disjunctive syllogism)
+<premises>
+<premise>Yvonne is axfux or Yvonne is not cvmnr.</premise>
+<premise>Yvonne is cvmnr.</premise>
+</premises>
+<conclusion>Yvonne is axfux.</conclusion>
+
+“Fact 56: "If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl."”
+(restatement)
+<premises>
+<premise>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</premise>
+</premises>
+<conclusion>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</conclusion>
+
+“$A_Y \to (A_Z \lor \neg Gz_Z)$.”
+(restatement)
+<premises>
+<premise>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</premise>
+</premises>
+<conclusion>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</conclusion>
+
+“Fact 96: "Zach is gzrdl." ($Gz_Z$).”
+(restatement)
+<premises>
+<premise>Zach is gzrdl.</premise>
+</premises>
+<conclusion>Zach is gzrdl.</conclusion>
+
+“So **Zach is axfux** ($A_Z$).”
+(forward - rule application)
+<premises>
+<premise>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</premise>
+<premise>Yvonne is axfux.</premise>
+</premises>
+<conclusion>Zach is axfux or Zach is not gzrdl.</conclusion>
+
+(disjunctive syllogism)
+<premises>
+<premise>Zach is axfux or Zach is not gzrdl.</premise>
+<premise>Zach is gzrdl.</premise>
+</premises>
+<conclusion>Zach is axfux.</conclusion>
+
+“Fact 88: "If Zach is axfux, then Zach is rkgyp."”
+(restatement)
+<premises>
+<premise>If Zach is axfux, then Zach is rkgyp.</premise>
+</premises>
+<conclusion>If Zach is axfux, then Zach is rkgyp.</conclusion>
+
+“$A_Z \to R_Z$.”
+(restatement)
+<premises>
+<premise>If Zach is axfux, then Zach is rkgyp.</premise>
+</premises>
+<conclusion>If Zach is axfux, then Zach is rkgyp.</conclusion>
+
+“So **Zach is rkgyp** ($R_Z$).”
+(forward - rule application)
+<premises>
+<premise>If Zach is axfux, then Zach is rkgyp.</premise>
+<premise>Zach is axfux.</premise>
+</premises>
+<conclusion>Zach is rkgyp.</conclusion>
+
+“Fact 78: "Zach is nhbma."”
+(restatement)
+<premises>
+<premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Zach is nhbma.</conclusion>
+
+“Fact 50: "Zach is nhbma."”
+(restatement)
+<premises>
+<premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Zach is nhbma.</conclusion>
+
+“Fact 96: "Zach is gzrdl."”
+(restatement)
+<premises>
+<premise>Zach is gzrdl.</premise>
+</premises>
+<conclusion>Zach is gzrdl.</conclusion>
+
+“Fact 53: "Zach is gzrdl."”
+(restatement)
+<premises>
+<premise>Zach is gzrdl.</premise>
+</premises>
+<conclusion>Zach is gzrdl.</conclusion>
+
+“Fact 88 says "If Zach is axfux, then Zach is rkgyp."”
+(restatement)
+<premises>
+<premise>If Zach is axfux, then Zach is rkgyp.</premise>
+</premises>
+<conclusion>If Zach is axfux, then Zach is rkgyp.</conclusion>
+
+“Fact 56 says "If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl."”
+(restatement)
+<premises>
+<premise>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</premise>
+</premises>
+<conclusion>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</conclusion>
+
+“Fact 8: "Yvonne is gwufh." (Used)”
+(restatement)
+<premises>
+<premise>Yvonne is gwufh.</premise>
+</premises>
+<conclusion>Yvonne is gwufh.</conclusion>
+
+“Fact 27: "Zach is not vwebn." (Used)”
+(restatement)
+<premises>
+<premise>Zach is not vwebn.</premise>
+</premises>
+<conclusion>Zach is not vwebn.</conclusion>
+
+“Fact 27: "If Zach is not vwebn, then Zach is nsqhc." (Used)”
+(restatement)
+<premises>
+<premise>If Zach is not vwebn, then Zach is nsqhc.</premise>
+</premises>
+<conclusion>If Zach is not vwebn, then Zach is nsqhc.</conclusion>
+
+“Fact 27: "Yvonne is nsqhc." (Used)”
+(restatement)
+<premises>
+<premise>Yvonne is nsqhc.</premise>
+</premises>
+<conclusion>Yvonne is nsqhc.</conclusion>
+
+“Fact 76: "If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh." (Used)”
+(restatement)
+<premises>
+<premise>If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh.</premise>
+</premises>
+<conclusion>If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh.</conclusion>
+
+“Fact 46: "Zach is not tgrru." (Used)”
+(restatement)
+<premises>
+<premise>Zach is not tgrru.</premise>
+</premises>
+<conclusion>Zach is not tgrru.</conclusion>
+
+“Fact 3: "For any X, if X is not tgrru and X is wvlzh, then X is gwufh or X is lvwlm." (Used)”
+(restatement)
+<premises>
+<premise>For any X, if X is not tgrru and X is wvlzh, then X is gwufh or X is lvwlm.</premise>
+</premises>
+<conclusion>For any X, if X is not tgrru and X is wvlzh, then X is gwufh or X is lvwlm.</conclusion>
+
+“Fact 2: "Zach is not lvwlm." (Used)”
+(restatement)
+<premises>
+<premise>Zach is not lvwlm.</premise>
+</premises>
+<conclusion>Zach is not lvwlm.</conclusion>
+
+“Fact 47: "If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma." (Used)”
+(restatement)
+<premises>
+<premise>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</premise>
+</premises>
+<conclusion>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</conclusion>
+
+“Fact 101: "If Yvonne is nhbma, then Yvonne is not nikdf." (Used)”
+(restatement)
+<premises>
+<premise>If Yvonne is nhbma, then Yvonne is not nikdf.</premise>
+</premises>
+<conclusion>If Yvonne is nhbma, then Yvonne is not nikdf.</conclusion>
+
+“Fact 84: "For any X, if X is not nikdf, then X is not gzrdl." (Used)”
+(restatement)
+<premises>
+<premise>For any X, if X is not nikdf, then X is not gzrdl.</premise>
+</premises>
+<conclusion>For any X, if X is not nikdf, then X is not gzrdl.</conclusion>
+
+“Fact 78: "Zach is nhbma." (Used)”
+(restatement)
+<premises>
+<premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Zach is nhbma.</conclusion>
+
+“Fact 85: "If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem." (Used)”
+(restatement)
+<premises>
+<premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+“Fact 5: "Yvonne is cvmnr." (Used)”
+(restatement)
+<premises>
+<premise>Yvonne is cvmnr.</premise>
+</premises>
+<conclusion>Yvonne is cvmnr.</conclusion>
+
+“Fact 66: "For any person X, if X is not gllem, then X is axfux or X is not cvmnr." (Used)”
+(restatement)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</conclusion>
+
+“Fact 56: "If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl." (Used)”
+(restatement)
+<premises>
+<premise>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</premise>
+</premises>
+<conclusion>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</conclusion>
+
+“Fact 96: "Zach is gzrdl." (Used)”
+(restatement)
+<premises>
+<premise>Zach is gzrdl.</premise>
+</premises>
+<conclusion>Zach is gzrdl.</conclusion>
+
+“Fact 88: "If Zach is axfux, then Zach is rkgyp." (Used)”
+(restatement)
+<premises>
+<premise>If Zach is axfux, then Zach is rkgyp.</premise>
+</premises>
+<conclusion>If Zach is axfux, then Zach is rkgyp.</conclusion>
+
+“One small check: Fact 27 says "Zach is not vwebn."”
+(restatement)
+<premises>
+<premise>Zach is not vwebn.</premise>
+</premises>
+<conclusion>Zach is not vwebn.</conclusion>
+
+“AND "If Zach is not vwebn, then Zach is nsqhc."”
+(restatement)
+<premises>
+<premise>If Zach is not vwebn, then Zach is nsqhc.</premise>
+</premises>
+<conclusion>If Zach is not vwebn, then Zach is nsqhc.</conclusion>
+
+“AND "Yvonne is nsqhc."”
+(restatement)
+<premises>
+<premise>Yvonne is nsqhc.</premise>
+</premises>
+<conclusion>Yvonne is nsqhc.</conclusion>
+
+“"Zach is not vwebn."”
+(restatement)
+<premises>
+<premise>Zach is not vwebn.</premise>
+</premises>
+<conclusion>Zach is not vwebn.</conclusion>
+
+“"If Zach is not vwebn, then Zach is nsqhc."”
+(restatement)
+<premises>
+<premise>If Zach is not vwebn, then Zach is nsqhc.</premise>
+</premises>
+<conclusion>If Zach is not vwebn, then Zach is nsqhc.</conclusion>
+
+“"Yvonne is nsqhc."”
+(restatement)
+<premises>
+<premise>Yvonne is nsqhc.</premise>
+</premises>
+<conclusion>Yvonne is nsqhc.</conclusion>
+
+“One more check: Fact 78 says "Zach is nhbma."”
+(restatement)
+<premises>
+<premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Zach is nhbma.</conclusion>
+
+“Fact 50 says "Zach is nhbma."”
+(restatement)
+<premises>
+<premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Zach is nhbma.</conclusion>
+
+“One more check: Fact 96 says "Zach is gzrdl."”
+(restatement)
+<premises>
+<premise>Zach is gzrdl.</premise>
+</premises>
+<conclusion>Zach is gzrdl.</conclusion>
+
+“Fact 53 says "Zach is gzrdl."”
+(restatement)
+<premises>
+<premise>Zach is gzrdl.</premise>
+</premises>
+<conclusion>Zach is gzrdl.</conclusion>
+
+“One more check: Fact 88 says "If Zach is axfux, then Zach is rkgyp."”
+(restatement)
+<premises>
+<premise>If Zach is axfux, then Zach is rkgyp.</premise>
+</premises>
+<conclusion>If Zach is axfux, then Zach is rkgyp.</conclusion>
+
+“Fact 56 says "If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl."”
+(restatement)
+<premises>
+<premise>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</premise>
+</premises>
+<conclusion>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</conclusion>
