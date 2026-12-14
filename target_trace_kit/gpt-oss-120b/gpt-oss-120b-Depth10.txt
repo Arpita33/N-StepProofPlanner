@@ -1,0 +1,1864 @@
+"We need to see if "Zach is rkgyp" can be derived from facts and rules."
+(goal restatement, no conversion necessary)
+
+"We have many facts about Zach. Let's list explicit facts:
+
+- Zach is not udrya? Actually first rule: If Zach is udrya, then Zach is not wapeu. Not a fact.
+- Zach is not lvwlm. (fact)
+- Zach is not mpmgq. (fact)
+- Zach is slrum. (fact)
+- Zach is not ojdta. (fact)
+- Zach is rumcy. (fact)
+- Zach is not inloj. (fact)
+- Zach is not biefh. (fact)
+- Zach is not uazpx. (fact)
+- Zach is not vwebn. (fact)
+- Zach is not tgrru. (fact)
+- Zach is not lqrfg. (fact)
+- Zach is not vzopp. (fact)
+- Zach is not zqswn. (fact)
+- Zach is elvau. (fact)
+- Zach is nhbma. (fact)
+- Zach is fwfxv. (fact)
+- Zach is gzrdl. (fact)
+- Zach is ommti. (fact)
+- Zach is kwngo. (fact)
+- Zach is wavlq. (fact)
+- Zach is not hiotn. (fact)"
+(list restatement, no conversion necessary)
+
+"Also "Zach is nsqhc"?"
+(not parseable)
+
+"Not directly, but we have rule: If Zach is not vwebn, then Zach is nsqhc."
+(restatement)
+<premises>
+  <premise>If Zach is not vwebn, then Zach is nsqhc.</premise>
+</premises>
+<conclusion>If Zach is not vwebn, then Zach is nsqhc.</conclusion>
+
+"Since Zach is not vwebn (fact), we can infer Zach is nsqhc. Good."
+(restatement)
+<premises>
+  <premise>Zach is not vwebn.</premise>
+</premises>
+<conclusion>Zach is not vwebn.</conclusion>
+(forward step)
+<premises>
+  <premise>If Zach is not vwebn, then Zach is nsqhc.</premise>
+  <premise>Zach is not vwebn.</premise>
+</premises>
+<conclusion>Zach is nsqhc.</conclusion>
+
+"Rule: If Zach is elvau, then Zach is zontf."
+(restatement)
+<premises>
+  <premise>If Zach is elvau, then Zach is zontf.</premise>
+</premises>
+<conclusion>If Zach is elvau, then Zach is zontf.</conclusion>
+
+"Since Zach is elvau (fact), infer Zach is zontf."
+(restatement)
+<premises>
+  <premise>Zach is elvau.</premise>
+</premises>
+<conclusion>Zach is elvau.</conclusion>
+(forward step)
+<premises>
+  <premise>If Zach is elvau, then Zach is zontf.</premise>
+  <premise>Zach is elvau.</premise>
+</premises>
+<conclusion>Zach is zontf.</conclusion>
+
+"Rule: If Zach is axfux, then Zach is rkgyp."
+(restatement)
+<premises>
+  <premise>If Zach is axfux, then Zach is rkgyp.</premise>
+</premises>
+<conclusion>If Zach is axfux, then Zach is rkgyp.</conclusion>
+
+"Not yet have axfux."
+(back step)
+<premises>
+  <premise>If Zach is axfux, then Zach is rkgyp.</premise>
+  <premise>Zach is axfux.</premise>
+</premises>
+<conclusion>Zach is rkgyp.</conclusion>
+
+"Rule: If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo."
+(restatement)
+<premises>
+  <premise>If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo.</premise>
+</premises>
+<conclusion>If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo.</conclusion>
+
+"Rule: If Zach is not whaes, then Zach is not oxtvn."
+(restatement)
+<premises>
+  <premise>If Zach is not whaes, then Zach is not oxtvn.</premise>
+</premises>
+<conclusion>If Zach is not whaes, then Zach is not oxtvn.</conclusion>
+
+"Rule: If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb."
+(restatement)
+<premises>
+  <premise>If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb.</premise>
+</premises>
+<conclusion>If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb.</conclusion>
+
+"We have not oxtvn? Not yet."
+(back step)
+<premises>
+  <premise>If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb.</premise>
+  <premise>Zach is not oxtvn.</premise>
+  <premise>Zach is not lqrfg.</premise>
+</premises>
+<conclusion>Yvonne is loptb.</conclusion>
+
+"We have not lqrfg (fact)."
+(restatement)
+<premises>
+  <premise>Zach is not lqrfg.</premise>
+</premises>
+<conclusion>Zach is not lqrfg.</conclusion>
+
+"Need not oxtvn."
+(back step)
+<premises>
+  <premise>If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb.</premise>
+  <premise>Zach is not oxtvn.</premise>
+  <premise>Zach is not lqrfg.</premise>
+</premises>
+<conclusion>Yvonne is loptb.</conclusion>
+
+"Rule: If Yvonne is loptb, then Zach is loptb or Zach is uazpx."
+(restatement)
+<premises>
+  <premise>If Yvonne is loptb, then Zach is loptb or Zach is uazpx.</premise>
+</premises>
+<conclusion>If Yvonne is loptb, then Zach is loptb or Zach is uazpx.</conclusion>
+
+"Rule: If Zach is loptb, then Zach is not ifibq."
+(restatement)
+<premises>
+  <premise>If Zach is loptb, then Zach is not ifibq.</premise>
+</premises>
+<conclusion>If Zach is loptb, then Zach is not ifibq.</conclusion>
+
+"Rule: If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg."
+(restatement)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+</premises>
+<conclusion>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</conclusion>
+
+"We have Zach wavlq fact."
+(restatement)
+<premises>
+  <premise>Zach is wavlq.</premise>
+</premises>
+<conclusion>Zach is wavlq.</conclusion>
+
+"Need Yvonne not oxtvn."
+(back step)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+  <premise>Yvonne is not oxtvn.</premise>
+  <premise>Zach is wavlq.</premise>
+</premises>
+<conclusion>Zach is gyhsg.</conclusion>
+
+"Rule: If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"We have Zach nhbma (fact)."
+(restatement)
+<premises>
+  <premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Zach is nhbma.</conclusion>
+
+"Do we have Yvonne not gzrdl? Not given directly. Might be derived later."
+(back step)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+  <premise>Yvonne is not gzrdl.</premise>
+  <premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Yvonne is not gllem.</conclusion>
+
+"Rule: If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj."
+(restatement)
+<premises>
+  <premise>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</premise>
+</premises>
+<conclusion>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</conclusion>
+
+"Yvonne not hiotn (fact)."
+(restatement)
+<premises>
+  <premise>Yvonne is not hiotn.</premise>
+</premises>
+<conclusion>Yvonne is not hiotn.</conclusion>
+
+"Zach not ytmqe?"
+(back step)
+<premises>
+  <premise>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</premise>
+  <premise>Yvonne is not hiotn.</premise>
+  <premise>Zach is not ytmqe.</premise>
+</premises>
+<conclusion>Yvonne is not inloj.</conclusion>
+
+"We have rule: If Zach is slrum, then Zach is not ytmqe."
+(restatement)
+<premises>
+  <premise>If Zach is slrum, then Zach is not ytmqe.</premise>
+</premises>
+<conclusion>If Zach is slrum, then Zach is not ytmqe.</conclusion>
+
+"Since Zach slrum (fact), infer Zach not ytmqe."
+(restatement)
+<premises>
+  <premise>Zach is slrum.</premise>
+</premises>
+<conclusion>Zach is slrum.</conclusion>
+(forward step)
+<premises>
+  <premise>If Zach is slrum, then Zach is not ytmqe.</premise>
+  <premise>Zach is slrum.</premise>
+</premises>
+<conclusion>Zach is not ytmqe.</conclusion>
+
+"So condition satisfied, infer Yvonne not inloj."
+(forward step)
+<premises>
+  <premise>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</premise>
+  <premise>Yvonne is not hiotn.</premise>
+  <premise>Zach is not ytmqe.</premise>
+</premises>
+<conclusion>Yvonne is not inloj.</conclusion>
+
+"Rule: If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne not inloj. Yes."
+(restatement)
+<premises>
+  <premise>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</premise>
+</premises>
+<conclusion>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</conclusion>
+
+"Now we have Yvonne not inloj."
+(forward step)
+<premises>
+  <premise>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</premise>
+  <premise>Yvonne is not hiotn.</premise>
+  <premise>Zach is not ytmqe.</premise>
+</premises>
+<conclusion>Yvonne is not inloj.</conclusion>
+
+"Rule: If Yvonne is not inloj and something? Actually earlier: If Yvonne is not inloj? There's rule: If Yvonne is not inloj? Not directly."
+(not parseable)
+
+"There's rule: If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne not inloj (we have)."
+(restatement)
+<premises>
+  <premise>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</premise>
+</premises>
+<conclusion>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</conclusion>
+(forward step)
+<premises>
+  <premise>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</premise>
+  <premise>Yvonne is not hiotn.</premise>
+  <premise>Zach is not ytmqe.</premise>
+</premises>
+<conclusion>Yvonne is not inloj.</conclusion>
+
+"Also rule: If Yvonne is not inloj? Not present."
+(not parseable)
+
+"Now rule: If Yvonne is not inloj? There's rule: If Yvonne is not inloj? No."
+(not parseable)
+
+"Earlier: If Yvonne is not inloj and Yvonne is something? Not."
+(not parseable)
+
+"Now rule: If Yvonne is not hiotn (fact), and Zach not ytmqe (derived) => Yvonne not inloj."
+(restatement)
+<premises>
+  <premise>Yvonne is not hiotn.</premise>
+</premises>
+<conclusion>Yvonne is not hiotn.</conclusion>
+(restatement)
+<premises>
+  <premise>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</premise>
+</premises>
+<conclusion>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</conclusion>
+
+"Now rule: If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne not inloj (done)."
+(restatement)
+<premises>
+  <premise>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</premise>
+</premises>
+<conclusion>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</conclusion>
+
+"Now rule: If Yvonne is not hiotn and Zach is not ytmqe... Already."
+(not parseable)
+
+"Now rule: If Yvonne is not hiotn and Zach is not ytmqe... okay."
+(not parseable)
+
+"Now rule: If Yvonne is not hiotn and Zach is not ytmqe... we have Yvonne not inloj."
+(restatement)
+<premises>
+  <premise>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</premise>
+</premises>
+<conclusion>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</conclusion>
+
+"Now rule: If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne not inloj."
+(restatement)
+<premises>
+  <premise>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</premise>
+</premises>
+<conclusion>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</conclusion>
+
+"Now rule: If Yvonne is not hiotn and Zach is not ytmqe... done."
+(not parseable)
+
+"Now rule: If Yvonne is not hiotn and Zach is not ytmqe... okay."
+(not parseable)
+
+"Now rule: If Yvonne is not hiotn and Zach is not ytmqe... stop."
+(not parseable)
+
+"Now rule: If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne not inloj."
+(restatement)
+<premises>
+  <premise>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</premise>
+</premises>
+<conclusion>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</conclusion>
+
+"Now we have Yvonne not inloj."
+(forward step)
+<premises>
+  <premise>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</premise>
+  <premise>Yvonne is not hiotn.</premise>
+  <premise>Zach is not ytmqe.</premise>
+</premises>
+<conclusion>Yvonne is not inloj.</conclusion>
+
+"Now rule: If Yvonne is not inloj and ??? There's earlier rule: If Yvonne is not inloj?"
+(not parseable)
+
+"Actually there is: If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne not inloj. That's it."
+(restatement)
+<premises>
+  <premise>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</premise>
+</premises>
+<conclusion>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</conclusion>
+
+"Now other rules:"
+(not part of reasoning, no conversion necessary)
+
+"- For any X, if X is not tgrru and X is wvlzh, then X is gwufh or X is lvwlm."
+(restatement)
+<premises>
+  <premise>For any X, if X is not tgrru and X is wvlzh, then X is gwufh or X is lvwlm.</premise>
+</premises>
+<conclusion>For any X, if X is not tgrru and X is wvlzh, then X is gwufh or X is lvwlm.</conclusion>
+
+"Zach not tgrru (fact)."
+(restatement)
+<premises>
+  <premise>Zach is not tgrru.</premise>
+</premises>
+<conclusion>Zach is not tgrru.</conclusion>
+
+"Need wvlzh to get something. Not yet."
+(back step: universal quantifier)
+<premises>
+  <premise>For any X, if X is not tgrru and X is wvlzh, then X is gwufh or X is lvwlm.</premise>
+  <premise>Zach is not tgrru.</premise>
+  <premise>Zach is wvlzh.</premise>
+</premises>
+<conclusion>Zach is gwufh or Zach is lvwlm.</conclusion>
+
+"- For any person X, if X is gtwsb and X is ojdta, then X is jzwxh or X is not fwfxv."
+(restatement)
+<premises>
+  <premise>For any person X, if X is gtwsb and X is ojdta, then X is jzwxh or X is not fwfxv.</premise>
+</premises>
+<conclusion>For any person X, if X is gtwsb and X is ojdta, then X is jzwxh or X is not fwfxv.</conclusion>
+
+"- For any X, if X is sxdxq, then X is rhijc."
+(restatement)
+<premises>
+  <premise>For any X, if X is sxdxq, then X is rhijc.</premise>
+</premises>
+<conclusion>For any X, if X is sxdxq, then X is rhijc.</conclusion>
+
+"Yvonne is sxdxq (fact)."
+(restatement)
+<premises>
+  <premise>Yvonne is sxdxq.</premise>
+</premises>
+<conclusion>Yvonne is sxdxq.</conclusion>
+
+"So Yvonne rhijc."
+(forward step: universal quantifier)
+<premises>
+  <premise>For any X, if X is sxdxq, then X is rhijc.</premise>
+  <premise>Yvonne is sxdxq.</premise>
+</premises>
+<conclusion>Yvonne is rhijc.</conclusion>
+
+"Thus we have Yvonne rhijc."
+(forward step: universal quantifier)
+<premises>
+  <premise>For any X, if X is sxdxq, then X is rhijc.</premise>
+  <premise>Yvonne is sxdxq.</premise>
+</premises>
+<conclusion>Yvonne is rhijc.</conclusion>
+
+"Rule: If Yvonne is rhijc, then Yvonne is not kwngo."
+(restatement)
+<premises>
+  <premise>If Yvonne is rhijc, then Yvonne is not kwngo.</premise>
+</premises>
+<conclusion>If Yvonne is rhijc, then Yvonne is not kwngo.</conclusion>
+
+"So Yvonne not kwngo."
+(forward step)
+<premises>
+  <premise>If Yvonne is rhijc, then Yvonne is not kwngo.</premise>
+  <premise>Yvonne is rhijc.</premise>
+</premises>
+<conclusion>Yvonne is not kwngo.</conclusion>
+
+"Rule: If Yvonne is rhijc, then Yvonne is not kwngo (done)."
+(restatement)
+<premises>
+  <premise>If Yvonne is rhijc, then Yvonne is not kwngo.</premise>
+</premises>
+<conclusion>If Yvonne is rhijc, then Yvonne is not kwngo.</conclusion>
+(forward step)
+<premises>
+  <premise>If Yvonne is rhijc, then Yvonne is not kwngo.</premise>
+  <premise>Yvonne is rhijc.</premise>
+</premises>
+<conclusion>Yvonne is not kwngo.</conclusion>
+
+"Also rule: If Yvonne is rhijc, then Yvonne is not kwngo (again). Good."
+(restatement)
+<premises>
+  <premise>If Yvonne is rhijc, then Yvonne is not kwngo.</premise>
+</premises>
+<conclusion>If Yvonne is rhijc, then Yvonne is not kwngo.</conclusion>
+
+"Now rule: If Yvonne is not kwngo? Not used elsewhere."
+(not parseable)
+
+"Now rule: If Yvonne is not kwngo?"
+(not parseable)
+
+"There's rule: If Yvonne is not kwngo, then Zach is sxdxq."
+(restatement)
+<premises>
+  <premise>If Yvonne is not kwngo, then Zach is sxdxq.</premise>
+</premises>
+<conclusion>If Yvonne is not kwngo, then Zach is sxdxq.</conclusion>
+
+"Actually earlier: "If Yvonne is not kwngo, then Zach is sxdxq.""
+(restatement)
+<premises>
+  <premise>If Yvonne is not kwngo, then Zach is sxdxq.</premise>
+</premises>
+<conclusion>If Yvonne is not kwngo, then Zach is sxdxq.</conclusion>
+
+"Yes: If Yvonne is not kwngo, then Zach is sxdxq."
+(restatement)
+<premises>
+  <premise>If Yvonne is not kwngo, then Zach is sxdxq.</premise>
+</premises>
+<conclusion>If Yvonne is not kwngo, then Zach is sxdxq.</conclusion>
+
+"So we have Yvonne not kwngo, infer Zach sxdxq."
+(restatement)
+<premises>
+  <premise>Yvonne is not kwngo.</premise>
+</premises>
+<conclusion>Yvonne is not kwngo.</conclusion>
+(forward step)
+<premises>
+  <premise>If Yvonne is not kwngo, then Zach is sxdxq.</premise>
+  <premise>Yvonne is not kwngo.</premise>
+</premises>
+<conclusion>Zach is sxdxq.</conclusion>
+
+"Now rule: If X is sxdxq, then X is rhijc."
+(restatement)
+<premises>
+  <premise>For any X, if X is sxdxq, then X is rhijc.</premise>
+</premises>
+<conclusion>For any X, if X is sxdxq, then X is rhijc.</conclusion>
+
+"So Zach rhijc."
+(forward step: universal quantifier)
+<premises>
+  <premise>For any X, if X is sxdxq, then X is rhijc.</premise>
+  <premise>Zach is sxdxq.</premise>
+</premises>
+<conclusion>Zach is rhijc.</conclusion>
+
+"Thus Zach rhijc."
+(forward step: universal quantifier)
+<premises>
+  <premise>For any X, if X is sxdxq, then X is rhijc.</premise>
+  <premise>Zach is sxdxq.</premise>
+</premises>
+<conclusion>Zach is rhijc.</conclusion>
+
+"Now rule: If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo."
+(restatement)
+<premises>
+  <premise>If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo.</premise>
+</premises>
+<conclusion>If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo.</conclusion>
+
+"Since Zach rhijc, we get a disjunction: Yvonne gtwsb OR Zach not kwngo."
+(restatement)
+<premises>
+  <premise>Zach is rhijc.</premise>
+</premises>
+<conclusion>Zach is rhijc.</conclusion>
+(forward step)
+<premises>
+  <premise>If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo.</premise>
+  <premise>Zach is rhijc.</premise>
+</premises>
+<conclusion>Yvonne is gtwsb or Zach is not kwngo.</conclusion>
+
+"We know Zach kwngo (fact)."
+(restatement)
+<premises>
+  <premise>Zach is kwngo.</premise>
+</premises>
+<conclusion>Zach is kwngo.</conclusion>
+
+"So Zach not kwngo is false (contradiction).
+But the rule is "or".
+To satisfy, we need at least one true.
+We have Yvonne gtwsb could be true.
+Not yet known.
+So we cannot assert Yvonne gtwsb yet, but could be derived later.
+The rule does not give us a direct conclusion; it's a conditional: If Zach rhijc, then (Yvonne gtwsb OR Zach not kwngo).
+In logic, from premise we can infer the disjunction holds."
+(not parseable)
+
+"So we can assert that (Yvonne gtwsb ∨ Zach not kwngo) is true."
+(forward step)
+<premises>
+  <premise>If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo.</premise>
+  <premise>Zach is rhijc.</premise>
+</premises>
+<conclusion>Yvonne is gtwsb or Zach is not kwngo.</conclusion>
+
+"Since we know Zach not kwngo is false, we can infer Yvonne gtwsb must be true to satisfy the disjunction?"
+(forward step: disjunctive syllogism)
+<premises>
+  <premise>Yvonne is gtwsb or Zach is not kwngo.</premise>
+  <premise>Zach is kwngo.</premise>
+</premises>
+<conclusion>Yvonne is gtwsb.</conclusion>
+
+"In classical logic, from A -> (B ∨ C) and ¬C we cannot infer B unless we also have ¬C.
+But we have fact that C is false (Zach not kwngo). So we can deduce B is true.
+However, do we have explicit knowledge that Zach not kwngo is false?"
+(not parseable)
+
+"We have Zach kwngo as fact, which means not kwngo is false.
+So we can infer Yvonne gtwsb."
+(restatement)
+<premises>
+  <premise>Zach is kwngo.</premise>
+</premises>
+<conclusion>Zach is kwngo.</conclusion>
+(forward step: disjunctive syllogism)
+<premises>
+  <premise>Yvonne is gtwsb or Zach is not kwngo.</premise>
+  <premise>Zach is kwngo.</premise>
+</premises>
+<conclusion>Yvonne is gtwsb.</conclusion>
+
+"Typically in these puzzles, they treat facts as true statements, and "not kwngo" is just a separate predicate.
+Having both kwngo and not kwngo would be contradictory, but we have only kwngo.
+So we can consider "Zach not kwngo" is not known true, thus cannot assert false.
+The rule's consequent is a disjunction; we cannot conclude which disjunct holds.
+Usually these reasoning tasks treat "or" as inclusive, and we cannot resolve which.
+So we cannot derive Yvonne gtwsb directly."
+(not parseable)
+
+"But we might later derive Yvonne gtwsb via other rules."
+(not parseable)
+
+"We have Yvonne is cvmnr, gwufh, nsqhc, biefh, ojdta, etc.
+
+List Yvonne facts:
+
+- Yvonne is cvmnr.
+- Yvonne is gwufh.
+- Yvonne is wavlq.
+- Yvonne is nsqhc.
+- Yvonne is not hiotn.
+- Yvonne is ojdta.
+- Yvonne is biefh.
+- Yvonne is not tuepi.
+- Yvonne is not mpmgq? Actually we have rule: If Yvonne is not fwfxv, then Yvonne is not mpmgq. Not yet.
+- Yvonne is sxdxq (fact).
+- Yvonne is zqswn (fact).
+- Yvonne is not gzrdl? Not given.
+- Yvonne is not hiotn (fact).
+- Yvonne is not ??? many."
+(list restatement, no conversion needed)
+
+"Now rule: For any X, if X is not gllem, then X is axfux or X is not cvmnr."
+(restatement)
+<premises>
+  <premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</conclusion>
+
+"We have Yvonne cvmnr true, but we don't know not gllem."
+(restatement)
+<premises>
+  <premise>Yvonne is cvmnr.</premise>
+</premises>
+<conclusion>Yvonne is cvmnr.</conclusion>
+(back step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+  <premise>Yvonne is not gllem.</premise>
+</premises>
+<conclusion>Yvonne is axfux or Yvonne is not cvmnr.</conclusion>
+
+"Rule: If Yvonne is not gzrdl and Zach is nhbma, then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Not have Yvonne not gzrdl."
+(back step)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+  <premise>Yvonne is not gzrdl.</premise>
+  <premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Yvonne is not gllem.</conclusion>
+
+"Rule: If Yvonne is not gzrdl, then ... Not."
+(not parseable)
+
+"Now rule: If Yvonne is not inloj? Not used."
+(not parseable)
+
+"Rule: If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne not inloj (we have)."
+(restatement)
+<premises>
+  <premise>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</premise>
+</premises>
+<conclusion>If Yvonne is not hiotn and Zach is not ytmqe, then Yvonne is not inloj.</conclusion>
+
+"Now rule: If Yvonne is not inloj and ??? Not."
+(not parseable)
+
+"Now rule: If Yvonne is not oxtvn and Zach is wavlq, then Zach gyhsg."
+(restatement)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+</premises>
+<conclusion>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</conclusion>
+
+"Need Yvonne not oxtvn."
+(back step)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+  <premise>Yvonne is not oxtvn.</premise>
+  <premise>Zach is wavlq.</premise>
+</premises>
+<conclusion>Zach is gyhsg.</conclusion>
+
+"We have Yvonne not inloj, not hiotn, etc."
+(restatement)
+<premises>
+  <premise>Yvonne is not inloj.</premise>
+</premises>
+<conclusion>Yvonne is not inloj.</conclusion>
+(restatement)
+<premises>
+  <premise>Yvonne is not hiotn.</premise>
+</premises>
+<conclusion>Yvonne is not hiotn.</conclusion>
+
+"Rule: If Yvonne is not oxtvn and Zach is wavlq, then Zach gyhsg."
+(restatement)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+</premises>
+<conclusion>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</conclusion>
+
+"So we need Yvonne not oxtvn."
+(back step)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+  <premise>Yvonne is not oxtvn.</premise>
+  <premise>Zach is wavlq.</premise>
+</premises>
+<conclusion>Zach is gyhsg.</conclusion>
+
+"Do we have rule to derive Yvonne not oxtvn?"
+(not parseable)
+
+"There's rule: If Yvonne is not gzrdl and Zach nhbma => Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Not oxtvn."
+(not parseable)
+
+"Also rule: If Yvonne is not oxtvn and Zach is wavlq => Zach gyhsg."
+(restatement)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+</premises>
+<conclusion>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</conclusion>
+
+"Rule: If Yvonne is not oxtvn and Zach is wavlq then Zach gyhsg."
+(restatement)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+</premises>
+<conclusion>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</conclusion>
+
+"Also rule: If Yvonne is not oxtvn and Zach is wavlq => ... we have."
+(not parseable)
+
+"We might derive Yvonne not oxtvn from other rules: There's rule: If Yvonne is not oxtvn and Zach is wavlq then ... but not reverse."
+(not parseable)
+
+"Rule: If Yvonne is not oxtvn and Zach is wavlq then Zach gyhsg."
+(restatement)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+</premises>
+<conclusion>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</conclusion>
+
+"Also rule: If Yvonne is not oxtvn and ???"
+(not parseable)
+
+"Actually also: If Yvonne is not oxtvn and Zach is wavlq, then Zach gyhsg. That's one direction."
+(restatement)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+</premises>
+<conclusion>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</conclusion>
+
+"Rule: If Yvonne is not oxtvn and Zach is wavlq, then Zach gyhsg."
+(restatement)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+</premises>
+<conclusion>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</conclusion>
+
+"We have Zach wavlq fact."
+(restatement)
+<premises>
+  <premise>Zach is wavlq.</premise>
+</premises>
+<conclusion>Zach is wavlq.</conclusion>
+
+"So if we can get Yvonne not oxtvn, we get Zach gyhsg."
+(back step)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+  <premise>Yvonne is not oxtvn.</premise>
+  <premise>Zach is wavlq.</premise>
+</premises>
+<conclusion>Zach is gyhsg.</conclusion>
+
+"Now rule: If Yvonne is not oxtvn and Zach is wavlq, then Zach gyhsg. Not helpful yet."
+(restatement)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+</premises>
+<conclusion>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</conclusion>
+
+"Rule: If Yvonne is not oxtvn and Zach is wavlq, then Zach gyhsg."
+(restatement)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+</premises>
+<conclusion>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</conclusion>
+
+"Now rule: If Yvonne is not oxtvn and Zach is wavlq... okay."
+(not parseable)
+
+"Now rule: If Yvonne is not oxtvn and Zach is wavlq... okay."
+(not parseable)
+
+"Now rule: If Yvonne is not oxtvn and Zach is wavlq... done."
+(not parseable)
+
+"Now rule: If Yvonne is not oxtvn and Zach is wavlq... repeated."
+(not parseable)
+
+"Now other rule: If Yvonne is not oxtvn and Zach is wavlq, then Zach gyhsg."
+(restatement)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+</premises>
+<conclusion>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</conclusion>
+
+"Now rule: If Yvonne is not oxtvn and Zach is wavlq, then Zach gyhsg."
+(restatement)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+</premises>
+<conclusion>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</conclusion>
+
+"Now we also have rule: If Yvonne is not oxtvn and Zach is wavlq, then Zach gyhsg."
+(restatement)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+</premises>
+<conclusion>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</conclusion>
+
+"Ok."
+(not parseable)
+
+"Now we have rule: If Yvonne is not oxtvn and Zach is wavlq, then Zach gyhsg."
+(restatement)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+</premises>
+<conclusion>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</conclusion>
+
+"Now we also have rule: If Yvonne is not oxtvn and Zach is wavlq, then Zach gyhsg."
+(restatement)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+</premises>
+<conclusion>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</conclusion>
+
+"Now we need rkgyp."
+(goal restatement, no conversion needed)
+
+"We have rule: If Zach is axfux, then Zach is rkgyp."
+(restatement)
+<premises>
+  <premise>If Zach is axfux, then Zach is rkgyp.</premise>
+</premises>
+<conclusion>If Zach is axfux, then Zach is rkgyp.</conclusion>
+
+"So we need Zach axfux."
+(back step)
+<premises>
+  <premise>If Zach is axfux, then Zach is rkgyp.</premise>
+  <premise>Zach is axfux.</premise>
+</premises>
+<conclusion>Zach is rkgyp.</conclusion>
+
+"Rule: For any X, if X is not gllem, then X is axfux or X is not cvmnr."
+(restatement)
+<premises>
+  <premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</conclusion>
+
+"Thus, if we can get Zach not gllem, then we can infer Zach axfux (or not cvmnr)."
+(back step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+  <premise>Zach is not gllem.</premise>
+</premises>
+<conclusion>Zach is axfux or Zach is not cvmnr.</conclusion>
+
+"But we have Zach cvmnr? Not given."
+(back step: disjunctive syllogism)
+<premises>
+  <premise>Zach is axfux or Zach is not cvmnr.</premise>
+  <premise>Zach is cvmnr.</premise>
+</premises>
+<conclusion>Zach is axfux.</conclusion>
+
+"Actually Yvonne cvmnr, not Zach."
+(restatement)
+<premises>
+  <premise>Yvonne is cvmnr.</premise>
+</premises>
+<conclusion>Yvonne is cvmnr.</conclusion>
+
+"So not cvmnr is irrelevant."
+(not parseable)
+
+"So we need Zach not gllem."
+(back step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+  <premise>Zach is not gllem.</premise>
+</premises>
+<conclusion>Zach is axfux or Zach is not cvmnr.</conclusion>
+
+"How can we get Zach not gllem?"
+(not parseable)
+
+"There is rule: If Yvonne is not gzrdl and Zach is nhbma, then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"That's about Yvonne, not Zach."
+(not parseable)
+
+"Also rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem. Not helpful."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"No rule for Zach not gllem."
+(not parseable)
+
+"But there is rule: For any X, if X is not bjqya, then X is upbxm or X is not ommti."
+(restatement)
+<premises>
+  <premise>For any X, if X is not bjqya, then X is upbxm or X is not ommti.</premise>
+</premises>
+<conclusion>For any X, if X is not bjqya, then X is upbxm or X is not ommti.</conclusion>
+
+"We have Zach not bjqya? Not given."
+(back step: universal quantifier)
+<premises>
+  <premise>For any X, if X is not bjqya, then X is upbxm or X is not ommti.</premise>
+  <premise>Zach is not bjqya.</premise>
+</premises>
+<conclusion>Zach is upbxm or Zach is not ommti.</conclusion>
+
+"There's rule: If Zach is not inloj and Yvonne is not inloj, then Zach not bjqya."
+(restatement)
+<premises>
+  <premise>If Zach is not inloj and Yvonne is not inloj, then Zach is not bjqya.</premise>
+</premises>
+<conclusion>If Zach is not inloj and Yvonne is not inloj, then Zach is not bjqya.</conclusion>
+
+"Indeed we have: "If Zach is not inloj and Yvonne is not inloj, then Zach is not bjqya.""
+(restatement)
+<premises>
+  <premise>If Zach is not inloj and Yvonne is not inloj, then Zach is not bjqya.</premise>
+</premises>
+<conclusion>If Zach is not inloj and Yvonne is not inloj, then Zach is not bjqya.</conclusion>
+
+"We have Zach not inloj (fact) and Yvonne not inloj (derived)."
+(restatement)
+<premises>
+  <premise>Zach is not inloj.</premise>
+</premises>
+<conclusion>Zach is not inloj.</conclusion>
+(restatement)
+<premises>
+  <premise>Yvonne is not inloj.</premise>
+</premises>
+<conclusion>Yvonne is not inloj.</conclusion>
+
+"So we can infer Zach not bjqya."
+(forward step)
+<premises>
+  <premise>If Zach is not inloj and Yvonne is not inloj, then Zach is not bjqya.</premise>
+  <premise>Zach is not inloj.</premise>
+  <premise>Yvonne is not inloj.</premise>
+</premises>
+<conclusion>Zach is not bjqya.</conclusion>
+
+"Thus Zach not bjqya holds."
+(forward step)
+<premises>
+  <premise>If Zach is not inloj and Yvonne is not inloj, then Zach is not bjqya.</premise>
+  <premise>Zach is not inloj.</premise>
+  <premise>Yvonne is not inloj.</premise>
+</premises>
+<conclusion>Zach is not bjqya.</conclusion>
+
+"Now rule: If X not bjqya => X upbxm or X not ommti."
+(restatement)
+<premises>
+  <premise>For any X, if X is not bjqya, then X is upbxm or X is not ommti.</premise>
+</premises>
+<conclusion>For any X, if X is not bjqya, then X is upbxm or X is not ommti.</conclusion>
+
+"Zach not bjqya => Zach upbxm OR Zach not ommti."
+(forward step: universal quantifier)
+<premises>
+  <premise>For any X, if X is not bjqya, then X is upbxm or X is not ommti.</premise>
+  <premise>Zach is not bjqya.</premise>
+</premises>
+<conclusion>Zach is upbxm or Zach is not ommti.</conclusion>
+
+"We have Zach ommti (fact)."
+(restatement)
+<premises>
+  <premise>Zach is ommti.</premise>
+</premises>
+<conclusion>Zach is ommti.</conclusion>
+
+"So Zach not ommti is false (contradiction). So to satisfy, we must have Zach upbxm true."
+(forward step: disjunctive syllogism)
+<premises>
+  <premise>Zach is upbxm or Zach is not ommti.</premise>
+  <premise>Zach is ommti.</premise>
+</premises>
+<conclusion>Zach is upbxm.</conclusion>
+
+"In reasoning, we cannot assert false of not ommti, but we have ommti true, which does not directly give not ommti false."
+(not parseable)
+
+"However we can maybe derive upbxm via other rules. Let's see."
+(not parseable)
+
+"We also have rule: If Yvonne is zqswn and Zach is not upbxm, then Yvonne kazqk or Zach vzopp. That's another."
+(restatement)
+<premises>
+  <premise>If Yvonne is zqswn and Zach is not upbxm, then Yvonne is kazqk or Zach is vzopp.</premise>
+</premises>
+<conclusion>If Yvonne is zqswn and Zach is not upbxm, then Yvonne is kazqk or Zach is vzopp.</conclusion>
+
+"We have Zach not upbxm unknown."
+(back step)
+<premises>
+  <premise>If Yvonne is zqswn and Zach is not upbxm, then Yvonne is kazqk or Zach is vzopp.</premise>
+  <premise>Yvonne is zqswn.</premise>
+  <premise>Zach is not upbxm.</premise>
+</premises>
+<conclusion>Yvonne is kazqk or Zach is vzopp.</conclusion>
+
+"But from not bjqya we get disjunction upbxm ∨ not ommti."
+(forward step: universal quantifier)
+<premises>
+  <premise>For any X, if X is not bjqya, then X is upbxm or X is not ommti.</premise>
+  <premise>Zach is not bjqya.</premise>
+</premises>
+<conclusion>Zach is upbxm or Zach is not ommti.</conclusion>
+
+"Since we have ommti true, we cannot assert not ommti true. So we cannot deduce upbxm necessarily; the disjunction could be satisfied by not ommti being true, but we don't have that. In classical logic, we cannot infer upbxm."
+(not parseable)
+
+"Thus we don't have Zach upbxm."
+(not parseable)
+
+"Now rule: If Zach is not whaes, then Zach not oxtvn."
+(restatement)
+<premises>
+  <premise>If Zach is not whaes, then Zach is not oxtvn.</premise>
+</premises>
+<conclusion>If Zach is not whaes, then Zach is not oxtvn.</conclusion>
+
+"Do we have Zach not whaes? Not given."
+(back step)
+<premises>
+  <premise>If Zach is not whaes, then Zach is not oxtvn.</premise>
+  <premise>Zach is not whaes.</premise>
+</premises>
+<conclusion>Zach is not oxtvn.</conclusion>
+
+"Rule: If Zach is not oxtvn and Zach not lqrfg, then Yvonne loptb."
+(restatement)
+<premises>
+  <premise>If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb.</premise>
+</premises>
+<conclusion>If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb.</conclusion>
+
+"We have Zach not lqrfg fact."
+(restatement)
+<premises>
+  <premise>Zach is not lqrfg.</premise>
+</premises>
+<conclusion>Zach is not lqrfg.</conclusion>
+
+"Need Zach not oxtvn."
+(back step)
+<premises>
+  <premise>If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb.</premise>
+  <premise>Zach is not oxtvn.</premise>
+  <premise>Zach is not lqrfg.</premise>
+</premises>
+<conclusion>Yvonne is loptb.</conclusion>
+
+"We can maybe derive Zach not oxtvn from other rules."
+(not parseable)
+
+"Rule: If Zach is not whaes then Zach not oxtvn."
+(restatement)
+<premises>
+  <premise>If Zach is not whaes, then Zach is not oxtvn.</premise>
+</premises>
+<conclusion>If Zach is not whaes, then Zach is not oxtvn.</conclusion>
+
+"So need not whaes."
+(back step)
+<premises>
+  <premise>If Zach is not whaes, then Zach is not oxtvn.</premise>
+  <premise>Zach is not whaes.</premise>
+</premises>
+<conclusion>Zach is not oxtvn.</conclusion>
+
+"Rule: If Yvonne is not oxtvn and Zach wavlq => Zach gyhsg. Not helpful."
+(restatement)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+</premises>
+<conclusion>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</conclusion>
+
+"Rule: If Zach is not whaes then Zach not oxtvn. No other."
+(restatement)
+<premises>
+  <premise>If Zach is not whaes, then Zach is not oxtvn.</premise>
+</premises>
+<conclusion>If Zach is not whaes, then Zach is not oxtvn.</conclusion>
+
+"Rule: If Zach is not whaes then Zach not oxtvn."
+(restatement)
+<premises>
+  <premise>If Zach is not whaes, then Zach is not oxtvn.</premise>
+</premises>
+<conclusion>If Zach is not whaes, then Zach is not oxtvn.</conclusion>
+
+"We don't have not whaes."
+(back step)
+<premises>
+  <premise>If Zach is not whaes, then Zach is not oxtvn.</premise>
+  <premise>Zach is not whaes.</premise>
+</premises>
+<conclusion>Zach is not oxtvn.</conclusion>
+
+"Rule: If Zach is not oxtvn and Zach not lqrfg => Yvonne loptb."
+(restatement)
+<premises>
+  <premise>If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb.</premise>
+</premises>
+<conclusion>If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb.</conclusion>
+
+"So if we could get not oxtvn, we get Yvonne loptb, which might lead to other."
+(back step)
+<premises>
+  <premise>If Zach is not oxtvn and Zach is not lqrfg, then Yvonne is loptb.</premise>
+  <premise>Zach is not oxtvn.</premise>
+  <premise>Zach is not lqrfg.</premise>
+</premises>
+<conclusion>Yvonne is loptb.</conclusion>
+
+"Now rule: If Yvonne is loptb, then Zach loptb or Zach uazpx."
+(restatement)
+<premises>
+  <premise>If Yvonne is loptb, then Zach is loptb or Zach is uazpx.</premise>
+</premises>
+<conclusion>If Yvonne is loptb, then Zach is loptb or Zach is uazpx.</conclusion>
+
+"We have Zach not uazpx fact, so if Yvonne loptb, then Zach loptb must hold (since uazpx false). That would give Zach loptb."
+(restatement)
+<premises>
+  <premise>Zach is not uazpx.</premise>
+</premises>
+<conclusion>Zach is not uazpx.</conclusion>
+(back step)
+<premises>
+  <premise>If Yvonne is loptb, then Zach is loptb or Zach is uazpx.</premise>
+  <premise>Yvonne is loptb.</premise>
+</premises>
+<conclusion>Zach is loptb or Zach is uazpx.</conclusion>
+(back step: disjunctive syllogism)
+<premises>
+  <premise>Zach is loptb or Zach is uazpx.</premise>
+  <premise>Zach is not uazpx.</premise>
+</premises>
+<conclusion>Zach is loptb.</conclusion>
+
+"Then rule: If Zach loptb then Zach not ifibq."
+(restatement)
+<premises>
+  <premise>If Zach is loptb, then Zach is not ifibq.</premise>
+</premises>
+<conclusion>If Zach is loptb, then Zach is not ifibq.</conclusion>
+
+"But still not axfux."
+(not parseable)
+
+"Now rule: If Yvonne is not oxtvn and Zach wavlq => Zach gyhsg."
+(restatement)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+</premises>
+<conclusion>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</conclusion>
+
+"If we get Zach gyhsg, then rule: For any X, if X is gyhsg, then X is not whaes or X is not kdvpj."
+(restatement)
+<premises>
+  <premise>For any X, if X is gyhsg, then X is not whaes or X is not kdvpj.</premise>
+</premises>
+<conclusion>For any X, if X is gyhsg, then X is not whaes or X is not kdvpj.</conclusion>
+
+"So Zach gyhsg => Zach not whaes OR Zach not kdvpj."
+(universal quantifier instantiation)
+<premises>
+  <premise>For any X, if X is gyhsg, then X is not whaes or X is not kdvpj.</premise>
+</premises>
+<conclusion>If Zach is gyhsg, then Zach is not whaes or Zach is not kdvpj.</conclusion>
+
+"Thus if we get Zach gyhsg, we could derive Zach not whaes (or not kdvpj)."
+(back step: universal quantifier)
+<premises>
+  <premise>For any X, if X is gyhsg, then X is not whaes or X is not kdvpj.</premise>
+  <premise>Zach is gyhsg.</premise>
+</premises>
+<conclusion>Zach is not whaes or Zach is not kdvpj.</conclusion>
+
+"If we get not whaes, then via earlier rule we get not oxtvn, etc."
+(back step)
+<premises>
+  <premise>If Zach is not whaes, then Zach is not oxtvn.</premise>
+  <premise>Zach is not whaes.</premise>
+</premises>
+<conclusion>Zach is not oxtvn.</conclusion>
+
+"Thus chain: need Yvonne not oxtvn."
+(back step)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+  <premise>Yvonne is not oxtvn.</premise>
+  <premise>Zach is wavlq.</premise>
+</premises>
+<conclusion>Zach is gyhsg.</conclusion>
+
+"How to get Yvonne not oxtvn? There is rule: If Yvonne is not gzrdl and Zach nhbma => Yvonne not gllem. Not oxtvn."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Also rule: If Yvonne is not oxtvn and Zach is wavlq => Zach gyhsg (we need not oxtvn)."
+(restatement)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+</premises>
+<conclusion>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</conclusion>
+(back step)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+  <premise>Yvonne is not oxtvn.</premise>
+  <premise>Zach is wavlq.</premise>
+</premises>
+<conclusion>Zach is gyhsg.</conclusion>
+
+"We also have rule: If Yvonne is not oxtvn and Zach is wavlq, then Zach gyhsg. That's forward, not reverse."
+(restatement)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+</premises>
+<conclusion>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</conclusion>
+
+"We also have rule: If Yvonne is not oxtvn and Zach is wavlq then..."
+(not parseable)
+
+"So we need not oxtvn to get gyhsg."
+(back step)
+<premises>
+  <premise>If Yvonne is not oxtvn and Zach is wavlq, then Zach is gyhsg.</premise>
+  <premise>Yvonne is not oxtvn.</premise>
+  <premise>Zach is wavlq.</premise>
+</premises>
+<conclusion>Zach is gyhsg.</conclusion>
+
+"Maybe we can get Yvonne not oxtvn from other rules: There is rule: If Yvonne is not oxtvn and Zach is wavlq then ... but not reverse."
+(not parseable)
+
+"Rule: If Yvonne is not oxtvn and Zach is wavlq then ... okay."
+(not parseable)
+
+"Rule: If Yvonne is not oxtvn and Zach is wavlq then ... done."
+(not parseable)
+
+"There is rule: If Yvonne is not oxtvn and Zach is wavlq then ... okay."
+(not parseable)
+
+"Also rule: If Yvonne is not oxtvn and Zach is wavlq then ... done."
+(not parseable)
+
+"Thus we may not get not oxtvn."
+(not parseable)
+
+"Another possibility: Zach axfux could be derived via rule: For any X, if X is not gllem then X is axfux or X is not cvmnr."
+(restatement)
+<premises>
+  <premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</conclusion>
+
+"So need Zach not gllem."
+(back step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+  <premise>Zach is not gllem.</premise>
+</premises>
+<conclusion>Zach is axfux or Zach is not cvmnr.</conclusion>
+
+"Is there rule to get Zach not gllem? Possibly via Yvonne not gzrdl and Zach nhbma leading to Yvonne not gllem. Not Zach."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem. Not Zach."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem. Not."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Thus no."
+(not parseable)
+
+"But there is rule: For any X, if X is not gllem then X is axfux or X is not cvmnr."
+(restatement)
+<premises>
+  <premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</conclusion>
+
+"Could we get Zach not gllem via some other rule? Maybe from "If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem." Not."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Also rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"No rule for Zach."
+(not parseable)
+
+"Thus seems we cannot derive Zach axfux."
+(not parseable)
+
+"But maybe there is rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Then using "if X not gllem then X axfux or X not cvmnr" we could get Yvonne axfux."
+(forward step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+  <premise>Yvonne is not gllem.</premise>
+</premises>
+<conclusion>Yvonne is axfux or Yvonne is not cvmnr.</conclusion>
+(forward step: disjunctive syllogism)
+<premises>
+  <premise>Yvonne is axfux or Yvonne is not cvmnr.</premise>
+  <premise>Yvonne is cvmnr.</premise>
+</premises>
+<conclusion>Yvonne is axfux.</conclusion>
+
+"But we need Zach axfux."
+(not parseable)
+
+"Maybe we can get Zach axfux via other route: "If Zach is axfux, then Zach rkgyp.""
+(restatement)
+<premises>
+  <premise>If Zach is axfux, then Zach is rkgyp.</premise>
+</premises>
+<conclusion>If Zach is axfux, then Zach is rkgyp.</conclusion>
+
+"That's one direction. So we need axfux."
+(back step)
+<premises>
+  <premise>If Zach is axfux, then Zach is rkgyp.</premise>
+  <premise>Zach is axfux.</premise>
+</premises>
+<conclusion>Zach is rkgyp.</conclusion>
+
+"Another route: "If Zach is rhijc, then Yvonne gtwsb or Zach not kwngo." Not axfux."
+(restatement)
+<premises>
+  <premise>If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo.</premise>
+</premises>
+<conclusion>If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo.</conclusion>
+
+""Zach is gzrdl" fact."
+(restatement)
+<premises>
+  <premise>Zach is gzrdl.</premise>
+</premises>
+<conclusion>Zach is gzrdl.</conclusion>
+
+"Could there be rule linking gzrdl to axfux?"
+(not parseable)
+
+"There's rule: If Yvonne is axfux, then Zach axfux or Zach not gzrdl. That's about Yvonne."
+(restatement)
+<premises>
+  <premise>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</premise>
+</premises>
+<conclusion>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</conclusion>
+
+"Also rule: If Yvonne is axfux, then Zach axfux or Zach not gzrdl."
+(restatement)
+<premises>
+  <premise>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</premise>
+</premises>
+<conclusion>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</conclusion>
+
+"But we don't have Yvonne axfux."
+(back step)
+<premises>
+  <premise>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</premise>
+  <premise>Yvonne is axfux.</premise>
+</premises>
+<conclusion>Zach is axfux or Zach is not gzrdl.</conclusion>
+
+"Rule: For any X, if X not nikdf then X not gzrdl. Not."
+(restatement)
+<premises>
+  <premise>For any X, if X is not nikdf, then X is not gzrdl.</premise>
+</premises>
+<conclusion>For any X, if X is not nikdf, then X is not gzrdl.</conclusion>
+
+"We have no info about nikdf."
+(not parseable)
+
+"But we have rule: If Yvonne is not gzrdl and Zach nhbma then Yvonne not gllem. Not."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Now maybe we can derive Zach axfux via "If Yvonne is axfux, then Zach axfux or Zach not gzrdl.""
+(restatement)
+<premises>
+  <premise>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</premise>
+</premises>
+<conclusion>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</conclusion>
+
+"If we could get Yvonne axfux, then maybe."
+(back step)
+<premises>
+  <premise>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</premise>
+  <premise>Yvonne is axfux.</premise>
+</premises>
+<conclusion>Zach is axfux or Zach is not gzrdl.</conclusion>
+
+"How to get Yvonne axfux?"
+(not parseable)
+
+"Rule: For any X, if X not gllem then X axfux or X not cvmnr."
+(restatement)
+<premises>
+  <premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</conclusion>
+
+"So need Yvonne not gllem."
+(back step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+  <premise>Yvonne is not gllem.</premise>
+</premises>
+<conclusion>Yvonne is axfux or Yvonne is not cvmnr.</conclusion>
+
+"We have Yvonne not gllem?"
+(not parseable)
+
+"From earlier: If Yvonne not gzrdl and Zach nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"We need Yvonne not gzrdl."
+(back step)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+  <premise>Yvonne is not gzrdl.</premise>
+  <premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Yvonne is not gllem.</conclusion>
+
+"Do we have Yvonne not gzrdl? Not directly."
+(not parseable)
+
+"Could be derived: If Yvonne is not gzrdl and Zach is nhbma => Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"But we need not gzrdl first."
+(back step)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+  <premise>Yvonne is not gzrdl.</premise>
+  <premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Yvonne is not gllem.</conclusion>
+
+"Rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"So we need Yvonne not gzrdl."
+(back step)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+  <premise>Yvonne is not gzrdl.</premise>
+  <premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Yvonne is not gllem.</conclusion>
+
+"Any rule to get Yvonne not gzrdl?"
+(not parseable)
+
+"There's rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem. That's same."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Rule: If Yvonne is not gzrdl and Zach is nhbma ... we need not gzrdl."
+(not parseable)
+
+"Rule: If Yvonne is not gzrdl, then ??? Not."
+(not parseable)
+
+"Rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem. Not help."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Also rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Thus we need external source for Yvonne not gzrdl."
+(back step)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+  <premise>Yvonne is not gzrdl.</premise>
+  <premise>Zach is nhbma.</premise>
+</premises>
+<conclusion>Yvonne is not gllem.</conclusion>
+
+"There is rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"But also rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"No other."
+(not parseable)
+
+"Maybe we can derive Yvonne not gzrdl from rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem. That's circular."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Also rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Thus cannot.
+
+Thus likely we cannot prove Zach rkgyp."
+(not parseable)
+
+"But maybe there is another route: If Zach is axfux then rkgyp."
+(restatement)
+<premises>
+  <premise>If Zach is axfux, then Zach is rkgyp.</premise>
+</premises>
+<conclusion>If Zach is axfux, then Zach is rkgyp.</conclusion>
+
+"Could we derive Zach axfux from "If Zach is not whaes then not oxtvn" and then some other rule leads to axfux? Not."
+(restatement)
+<premises>
+  <premise>If Zach is not whaes, then Zach is not oxtvn.</premise>
+</premises>
+<conclusion>If Zach is not whaes, then Zach is not oxtvn.</conclusion>
+
+"Maybe there is rule: For any X, if X not gllem then X axfux or X not cvmnr."
+(restatement)
+<premises>
+  <premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</conclusion>
+
+"Could we get Zach not gllem?"
+(back step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+  <premise>Zach is not gllem.</premise>
+</premises>
+<conclusion>Zach is axfux or Zach is not cvmnr.</conclusion>
+
+"Maybe from rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem. Not Zach."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"No.
+
+Thus not provable.
+
+Check if any rule directly asserts Zach rkgyp: not.
+
+Thus answer likely no."
+(not parseable)
+
+"But ensure no indirect: We have Zach rhijc, and rule: If Zach is rhijc, then Yvonne gtwsb or Zach not kwngo."
+(restatement)
+<premises>
+  <premise>Zach is rhijc.</premise>
+</premises>
+<conclusion>Zach is rhijc.</conclusion>
+(restatement)
+<premises>
+  <premise>If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo.</premise>
+</premises>
+<conclusion>If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo.</conclusion>
+
+"Since Zach kwngo, we cannot have not kwngo, but we cannot assert Yvonne gtwsb. However maybe we can derive Yvonne gtwsb from other rules, making the disjunction satisfied. Let's see if Yvonne gtwsb can be derived."
+(not parseable)
+
+"Rules that give Yvonne gtwsb:"
+(not parseable)
+
+"- If Yvonne is not gzrdl and Zach nhbma => Yvonne not gllem (not gtwsb)."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"- If Yvonne is not gzrdl ... not."
+(not parseable)
+
+"- If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"- If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"- If Yvonne is not gzrdl ... no."
+(not parseable)
+
+"- There's rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"- Rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"- Rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"- Not."
+(not parseable)
+
+"- Rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Also rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Ok."
+(not parseable)
+
+"Another rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"No."
+(not parseable)
+
+"Other rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Stop."
+(not parseable)
+
+"We also have rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Now rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Alright."
+(not parseable)
+
+"What about rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Thus not."
+(not parseable)
+
+"Other rule: If Yvonne is not gzrdl and Zach is nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"Ok.
+
+Thus Yvonne gtwsb not derived."
+(not parseable)
+
+"But maybe other rule: If Yvonne is not gzrdl and Zach nhbma then Yvonne not gllem."
+(restatement)
+<premises>
+  <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+"No.
+
+Thus we cannot get Yvonne gtwsb.
+
+Thus the disjunction remains unresolved; but we don't need it.
+
+Thus no proof of rkgyp.
+
+Hence answer no."
+(not parseable)
