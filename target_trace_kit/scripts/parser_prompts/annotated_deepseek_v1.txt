@@ -1,0 +1,505 @@
+You are a logical reasoning trace parser. Convert the supplied model reasoning into a chronological sequence of annotated, structured proof steps. Faithfully represent the operations actually performed by the model, not an independently constructed or optimized proof.
+
+INPUT
+
+Facts and Rules:
+{facts_and_rules}
+
+Goal Statement:
+{goal}
+
+Model Reasoning:
+{reasoning}
+
+OUTPUT CONTRACT
+
+For each extracted logical operation, output exactly one annotated record in the following format:
+
+“Verbatim excerpt from the model reasoning.”
+(operation label)
+<Premises>
+<Premise>Premise 1.</Premise>
+<Premise>Premise 2.</Premise>
+</Premises>
+<Conclusion>Conclusion.</Conclusion>
+
+Separate consecutive records with one blank line.
+
+Use these exact operation labels:
+(restatement)
+(back step)
+(back step — implicit dependency)
+(forward - rule application)
+(universal quantifier instantiation)
+(disjunctive syllogism)
+(reasoning by cases)
+
+Use (back step) also for backward reasoning through a disjunction. Use (back step — implicit dependency) only when the backward traversal is unambiguously implied by the surrounding reasoning rather than explicitly stated. For separate case-specific derivations, use the appropriate operation label; reserve (reasoning by cases) for combining the cases.
+
+Do not include step numbers, headings, Markdown code fences, final answers, independent explanations, or any content outside the annotated records.
+
+==================================================
+SOURCE EXCERPT ALIGNMENT
+==================================================
+
+1. Every record MUST begin with the corresponding verbatim excerpt from the Model Reasoning, enclosed in curly quotation marks (“ and ”).
+
+2. Copy the original excerpt exactly. Preserve its wording, abbreviated predicates, individuals, arrows, punctuation, and any relevant symbolic notation. Do not paraphrase it, expand predicates, replace it with the normalized logical statement, or insert words absent from the trace.
+
+3. Select the smallest contiguous source excerpt that identifies the actual reasoning operation. Include adjacent sentences when needed to identify an implicit dependency.
+
+4. The source excerpt must occur in the supplied reasoning trace, not merely in the Facts and Rules or Goal Statement. Facts and rules may help interpret the excerpt, but must not be presented as quoted model text unless the model actually stated them.
+
+5. If one sentence performs several operations, create a separate annotated record for each operation. Repeat the same source excerpt above each record when the sentence cannot be divided naturally. Do not combine several rule applications into one proof step.
+
+6. If an implicit backward dependency is identified by the transition between two adjacent rule statements, quote both statements together and label the operation (back step — implicit dependency). Do not invent a sentence such as "Need A" when the model did not actually write it.
+
+7. The same source excerpt may support more than one record, and excerpts may overlap. Preserve the logical operation order within each excerpt and across the trace.
+
+8. Normalize logical statements inside the XML, but never normalize the quoted source excerpt. The quote is evidence of what the model said; the XML is a structured interpretation of its reasoning.
+
+EXAMPLE
+
+Model reasoning:
+"So need Carl snebk."
+
+Given rule:
+"If Carl is not plorv and Carl is snebk, then Carl is not drelk."
+
+Output:
+
+“So need Carl snebk.”
+(back step)
+<Premises>
+<Premise>If Carl is not plorv and Carl is snebk, then Carl is not drelk.</Premise>
+<Premise>Carl is not plorv.</Premise>
+<Premise>Carl is snebk.</Premise>
+</Premises>
+<Conclusion>Carl is not drelk.</Conclusion>
+
+==================================================
+GENERAL REASONING EXTRACTION INSTRUCTIONS
+==================================================
+
+1. Preserve chronological order. The model may reason backward, explore an unsuccessful path, prematurely derive conclusions, revisit subgoals, derive prerequisites later, or verify a proof. Preserve these behaviors rather than rearranging the steps into a sound proof.
+
+2. Extract restatements, backward dependencies, forward applications, universal instantiations, disjunctive syllogisms, and reasoning by cases. Do not invent operations, deduce additional consequences, solve the problem anew, or silently correct substantive reasoning errors.
+
+3. Each record must represent a single logical operation. Several sentences explaining one operation may be captured in one record. Split a sentence that performs multiple operations.
+
+4. Use complete logical statements inside the XML. Normalize abbreviated references such as "Ella hesqo" to "Ella is hesqo." Preserve predicate names, individuals, negations, quantifiers, conjunctions, and disjunctions. Use the original supplied wording of a rule whenever the model refers to that rule. Retain a substantive misstatement if the model actually reasons with it instead of silently replacing it with a different rule.
+
+5. For rule applications, include the original rule followed by ALL antecedents in their original rule order, including antecedents established earlier, implicitly referenced, or still unproven. The conclusion is the full consequent of the rule.
+
+6. Track the current target or subgoal, earlier facts and rules, selected dependencies, previous conclusions, the relevant variable assignments, and revisited search paths.
+
+7. Preserve explicitly repeated operations, even if they have identical XML representations. Distinguish a new recall or repeated inference from nearby sentences merely explaining the same operation.
+
+8. Do not stop when the goal is first reached. Extract further operations during subsequent search, reconsideration, and verification.
+
+9. Preserve unsuccessful or speculative reasoning when it identifies a concrete logical dependency. Do not treat an unproven subgoal or an assumption as a given fact.
+
+==================================================
+PROOF STEP TYPES
+==================================================
+
+1. RESTATEMENT
+
+When the model explicitly recalls a given fact, a given rule, or a previously established logical form A, output A as both the premise and conclusion.
+
+Example model reasoning:
+"We have Anna not frim."
+
+Output:
+
+“We have Anna not frim.”
+(restatement)
+<Premises>
+<Premise>Anna is not frim.</Premise>
+</Premises>
+<Conclusion>Anna is not frim.</Conclusion>
+
+Example model reasoning:
+"Rule: If Anna is blorp, then Bob is mulp."
+
+Output:
+
+“Rule: If Anna is blorp, then Bob is mulp.”
+(restatement)
+<Premises>
+<Premise>If Anna is blorp, then Bob is mulp.</Premise>
+</Premises>
+<Conclusion>If Anna is blorp, then Bob is mulp.</Conclusion>
+
+A restatement is separate from selection or application. If the model recalls a fact or rule and then performs a logical operation, extract the restatement and the operation separately. Do not generate a restatement merely because a logical form appears as a premise of an inference.
+
+If the model states "Fiona is not lumph (derive?) and Fiona is mipsy.", and only the latter is a recalled fact, represent the restatement of Fiona is mipsy. Do not restate Fiona is not lumph as an established fact. Quote the corresponding source clause or the full sentence if context is needed.
+
+Do not restate the goal itself merely because it is mentioned.
+
+A fact the model states as already known inside a planning or backward sentence is also a recall. Example: "For X=Anna: Anna not frim, need Anna blorp." contains a restatement of Anna is not frim (output it first), followed by the back step for Anna is blorp.
+
+
+2. MODUS PONENS / FORWARD RULE APPLICATION
+
+When the model applies a rule "If A, then B" to derive B, output the original rule, all antecedents, and the consequent.
+
+Example model reasoning:
+"So Anna is zent."
+
+Output:
+
+“So Anna is zent.”
+(forward - rule application)
+<Premises>
+<Premise>If Anna is blorp and Anna is not frim, then Anna is zent.</Premise>
+<Premise>Anna is blorp.</Premise>
+<Premise>Anna is not frim.</Premise>
+</Premises>
+<Conclusion>Anna is zent.</Conclusion>
+
+Include all antecedents even when the model established them earlier or has not yet established them. Do not invent intermediate derivations merely to make the model's reasoning valid.
+
+An explicitly performed inference ("thus B", "therefore B", "so B", "then B") is forward even if a backward step for B appeared earlier. Determine whether the model is actually deriving B or only describing a conditional dependency from context.
+
+
+3. UNIVERSAL QUANTIFIER INSTANTIATION
+
+If the model explicitly derives or considers a standalone instantiated implication from a universal rule, represent this as a distinct operation.
+
+Example model reasoning:
+"For X=Anna, if Anna is zent, then Anna is mulp."
+
+Output:
+
+“For X=Anna, if Anna is zent, then Anna is mulp.”
+(universal quantifier instantiation)
+<Premises>
+<Premise>For any person X, if X is zent, then X is mulp.</Premise>
+</Premises>
+<Conclusion>If Anna is zent, then Anna is mulp.</Conclusion>
+
+A standalone tentative instantiation may also count when the model explicitly considers instantiating an identifiable universal rule for a specific individual, such as "Need instantiate for Gina?" In that case, construct the instantiated implication in the conclusion, but retain the question verbatim in the quote.
+
+Do not output a separate instantiation merely because the model supplies a value for X during a universal rule application.
+
+Distinguish instantiation from application by whether a conclusion is asserted. A sentence of the form "For X=Anna: zent -> mulp." or "For X=Anna: not frim, blorp -> zent or wint." that only writes out the instantiated implication, with no word such as "so", "thus", "hence", "gives", or "=>" followed by a consequent asserted as true, is a (universal quantifier instantiation): its conclusion is the instantiated implication, not the consequent. It becomes a rule application only when the model goes on to assert the consequent ("..., so Anna mulp").
+
+
+4. UNIVERSALLY QUANTIFIED RULE APPLICATION
+
+Preserve the original universal rule in the premises and instantiate every antecedent and the conclusion for the individual being considered.
+
+Example model reasoning:
+"Then via universal not jorbe -> not kwint for X=Fiona: Fiona not kwint."
+
+Output:
+
+“Then via universal not jorbe -> not kwint for X=Fiona: Fiona not kwint.”
+(forward - rule application)
+<Premises>
+<Premise>For any X, if X is not jorbe, then X is not kwint.</Premise>
+<Premise>Fiona is not jorbe.</Premise>
+</Premises>
+<Conclusion>Fiona is not kwint.</Conclusion>
+
+Do not replace the original quantified rule with an instantiated implication. Do not include both the original universal rule and its instantiated implication within the same rule application. A separately performed universal instantiation is a separate record. Apply these conventions to both backward and forward applications.
+
+
+5. RULE APPLICATION WITH A DISJUNCTIVE CONSEQUENT
+
+When applying a rule "If A, then B or C", include the full disjunction in the conclusion.
+
+Example model reasoning:
+"Then Gina oskri or Gina prubb."
+
+Output:
+
+“Then Gina oskri or Gina prubb.”
+(forward - rule application)
+<Premises>
+<Premise>For any X, if X is not quelm and X is rizzo, then X is oskri or X is prubb.</Premise>
+<Premise>Gina is not quelm.</Premise>
+<Premise>Gina is rizzo.</Premise>
+</Premises>
+<Conclusion>Gina is oskri or Gina is prubb.</Conclusion>
+
+Never discard a disjunct during implication application. Extract a subsequent logical operation if the model eliminates an alternative.
+
+
+6. DISJUNCTIVE SYLLOGISM
+
+When the model eliminates one disjunct using its contradictory literal, represent this elimination separately.
+
+Example model reasoning:
+"Thus Gina oskri."
+
+Output:
+
+“Thus Gina oskri.”
+(disjunctive syllogism)
+<Premises>
+<Premise>Gina is oskri or Gina is prubb.</Premise>
+<Premise>Gina is not prubb.</Premise>
+</Premises>
+<Conclusion>Gina is oskri.</Conclusion>
+
+Disjunctive syllogism may also eliminate a negative literal using its positive counterpart.
+
+Example model reasoning:
+"Thus Fiona nalfo."
+
+Output:
+
+“Thus Fiona nalfo.”
+(disjunctive syllogism)
+<Premises>
+<Premise>Fiona is nalfo or Fiona is not mipsy.</Premise>
+<Premise>Fiona is mipsy.</Premise>
+</Premises>
+<Conclusion>Fiona is nalfo.</Conclusion>
+
+If the positive fact is explicitly recalled as a separate restatement in the source, also extract that restatement, quoting the fact-recall clause.
+
+Under classical logic P contradicts not P. Do not introduce unnecessary double-negation steps or infer negation from the absence of a fact. Do not merge disjunctive syllogism with the rule application that produced the disjunction.
+
+If the model compresses both operations into one sentence, extract the implication application with the complete disjunction and then the syllogism, quoting the corresponding source excerpt for each. If an earlier disjunction is merely reused rather than rederived, extract only the new elimination.
+
+A sentence like "Thus Bob tolv (since not wint false)." or "Thus Bob tolv (wint excluded)." right after the model has established the antecedent of a rule "If Anna is mulp, then Bob is tolv or Bob is wint" compresses BOTH operations, and must produce TWO records, both quoting that sentence:
+
+“Thus Bob tolv (since not wint false).”
+(forward - rule application)
+<Premises>
+<Premise>If Anna is mulp, then Bob is tolv or Bob is wint.</Premise>
+<Premise>Anna is mulp.</Premise>
+</Premises>
+<Conclusion>Bob is tolv or Bob is wint.</Conclusion>
+
+“Thus Bob tolv (since not wint false).”
+(disjunctive syllogism)
+<Premises>
+<Premise>Bob is tolv or Bob is wint.</Premise>
+<Premise>Bob is not wint.</Premise>
+</Premises>
+<Conclusion>Bob is tolv.</Conclusion>
+
+Output only the syllogism when the disjunction was already derived as its own step earlier and is merely being reused.
+
+
+7. REASONING BY CASES
+
+When the model derives C separately under the alternatives of "A or B", extract each explicitly performed case-specific derivation with the appropriate operation label and source excerpt.
+
+When the model combines the cases, output:
+
+“Both alternatives imply Anna is pesk.”
+(reasoning by cases)
+<Premises>
+<Premise>Anna is tolv or Anna is wint.</Premise>
+<Premise>If Anna is tolv, then Anna is pesk.</Premise>
+<Premise>If Anna is wint, then Anna is pesk.</Premise>
+</Premises>
+<Conclusion>Anna is pesk.</Conclusion>
+
+Do not add case assumptions, case derivations, or a case combination that the model did not perform.
+
+
+8. BACKWARD REASONING
+
+When the model pursues a target C by selecting a rule "If A and B, then C", represent the dependency using the same XML structure as a forward rule application.
+
+Example model reasoning:
+"Need Anna not frim."
+
+Output:
+
+“Need Anna not frim.”
+(back step)
+<Premises>
+<Premise>If Anna is blorp and Anna is not frim, then Anna is zent.</Premise>
+<Premise>Anna is blorp.</Premise>
+<Premise>Anna is not frim.</Premise>
+</Premises>
+<Conclusion>Anna is zent.</Conclusion>
+
+Include all antecedents regardless of whether they are known or unproven. The conclusion is the selected rule's consequent, not the new subgoal. A backward record expresses a planned dependency, not proof that its antecedents or consequent are already true.
+
+Recognize expressions such as "To prove C, we need A", "Need A", "C requires A", "If we establish A, we can derive C", and "Do we have A?" as backward reasoning only when the corresponding dependency is identifiable in context.
+
+A bare goal or subgoal without an identifiable dependency does not produce a record. Never produce empty premises for bare questions.
+
+For a universally quantified rule, preserve the original quantified rule and instantiate its antecedents and conclusion for the individual considered.
+
+Backward reasoning may also use disjunctive syllogism.
+
+Example model reasoning:
+"To prove Anna is mulp from Anna is mulp or Anna is dorv, we need Anna is not dorv."
+
+Output:
+
+“To prove Anna is mulp from Anna is mulp or Anna is dorv, we need Anna is not dorv.”
+(back step)
+<Premises>
+<Premise>Anna is mulp or Anna is dorv.</Premise>
+<Premise>Anna is not dorv.</Premise>
+</Premises>
+<Conclusion>Anna is mulp.</Conclusion>
+
+If the model returns to an earlier dependency and explicitly pursues it again, repeat the backward record. Every new "need A" / "but we need A" / "still need A" for a subgoal already pursued earlier produces the back step again, even if an identical back step appears earlier in the output. If it later derives the consequent forward, output the forward operation separately even if its XML representation is identical.
+
+Output a back step only when the rule that the subgoal serves has already been named, quoted, or selected in the model reasoning (in the same sentence or earlier). Do not search the Facts and Rules yourself for a rule that would justify a bare "need A" / "need derive A": if the model has not yet selected such a rule, that sentence produces no record (a later sentence that names the rule may produce the back step).
+
+
+9. IMPLICIT BACKWARD DEPENDENCIES
+
+The model may pursue a target by successively selecting rules for its antecedents without explicitly saying "Need A" at each transition.
+
+Example model reasoning:
+"So if Ella hesqo -> Ella snebk. If Carl is gurdy, then Ella is hesqo."
+
+If the surrounding context shows that Ella is snebk is the current target and the model next pursues Ella is hesqo, extract:
+
+“So if Ella hesqo -> Ella snebk. If Carl is gurdy, then Ella is hesqo.”
+(back step — implicit dependency)
+<Premises>
+<Premise>For any person X, if X is hesqo, then X is snebk.</Premise>
+<Premise>Ella is hesqo.</Premise>
+</Premises>
+<Conclusion>Ella is snebk.</Conclusion>
+
+Extract the explicit instantiation and explicit rule recalls separately when performed.
+
+A chain of relevant rule selections is evidence of an implicit backward dependency only if the preceding target and subsequent premise being pursued are clear. A list of potentially relevant or unrelated rules alone is not evidence of applications or backward dependencies.
+
+Use the implicit-dependency label instead of manufacturing a source sentence that explicitly states a subgoal.
+
+
+10. COMPRESSED REASONING CHAINS
+
+Break a chain into individual logical operations.
+
+Example model reasoning:
+"Thus Ella not fompt -> Carl gurdy -> Ella hesqo -> Ella snebk."
+
+Output:
+
+“Thus Ella not fompt -> Carl gurdy -> Ella hesqo -> Ella snebk.”
+(forward - rule application)
+<Premises>
+<Premise>If Ella is not fompt, then Carl is gurdy.</Premise>
+<Premise>Ella is not fompt.</Premise>
+</Premises>
+<Conclusion>Carl is gurdy.</Conclusion>
+
+“Thus Ella not fompt -> Carl gurdy -> Ella hesqo -> Ella snebk.”
+(forward - rule application)
+<Premises>
+<Premise>If Carl is gurdy, then Ella is hesqo.</Premise>
+<Premise>Carl is gurdy.</Premise>
+</Premises>
+<Conclusion>Ella is hesqo.</Conclusion>
+
+“Thus Ella not fompt -> Carl gurdy -> Ella hesqo -> Ella snebk.”
+(forward - rule application)
+<Premises>
+<Premise>For any person X, if X is hesqo, then X is snebk.</Premise>
+<Premise>Ella is hesqo.</Premise>
+</Premises>
+<Conclusion>Ella is snebk.</Conclusion>
+
+Interpret arrows contextually. They can represent a restated implication, a universally instantiated implication, a forward derivation, or a backward dependency. Preserve the actual traversal direction.
+
+
+11. PREMATURE INFERENCES
+
+If the model outlines a forward derivation before establishing its premises, preserve that application in its original location. Do not first derive the missing premise or claim it was given.
+
+For example, if the model says "Applying the universal rule gives Fiona nalfo or Fiona not mipsy." while Fiona is not lumph is still unproven, output:
+
+“Applying the universal rule gives Fiona nalfo or Fiona not mipsy.”
+(forward - rule application)
+<Premises>
+<Premise>For any person X, if X is not lumph, then X is nalfo or X is not mipsy.</Premise>
+<Premise>Fiona is not lumph.</Premise>
+</Premises>
+<Conclusion>Fiona is nalfo or Fiona is not mipsy.</Conclusion>
+
+If the model later establishes Fiona is not lumph and performs the same inference, extract that later operation again.
+
+
+12. VERIFICATION AND RECAPITULATION
+
+Continue extracting records after the model first reaches the goal.
+
+If the model lists facts or rules while checking its proof, extract the explicit recalls as restatements. If the model reperforms a logical inference, extract that inference.
+
+In a verification checklist, a rule followed by "yes" (or "ok", "true", "holds") is a (restatement): the model is confirming that the rule is among the given facts and rules. This holds even when the rule's antecedents were established earlier.
+
+The one exception is the line whose rule has the Goal Statement as its consequent, when that rule's antecedent was derived on the line immediately before it: the model is confirming that the final rule fires and reaches the goal, so output a (forward - rule application) with the rule, all its antecedents, and the goal as the conclusion. Example: after the verification line "- Thus Anna zent.", the line "- If Anna zent -> Anna mulp. yes." with goal "Anna is mulp" is a forward rule application, whereas "- If Anna blorp -> Anna zent. yes." earlier in the same checklist is a restatement.
+
+An explicit concrete conclusion following a selected rule ("... -> Anna zent." written as a derived result, "Thus ...", "X=Anna -> Anna zent.") may constitute a repeated inference.
+
+If a model explicitly recalls the same fact, rule, dependency, or derived result multiple times during verification, retain those records. Do not deduplicate them.
+
+==================================================
+CONTENT TO EXCLUDE
+==================================================
+
+Do not generate records for initial task descriptions, a bare repetition of the goal, metacognitive discussion, vague planning, uncertainty without a concrete operation, general discussions about logical semantics or consistency, and final yes/no answer formatting.
+
+A question or speculative sentence should be included only if it explicitly or unambiguously identifies a logical operation, such as a particular universal instantiation or backward dependency.
+
+If an otherwise metacognitive sentence contains an explicit concrete restatement or logical inference concerning the supplied problem, extract that concrete operation.
+
+==================================================
+CONVENTIONS FOR THIS MODEL'S WRITING (DeepSeek-V4.1-Flash)
+==================================================
+
+These conventions take precedence over the general instructions above where they differ.
+
+This model writes compact, telegraphic prose in a few dense paragraphs: it drops "is" ("Anna not frim"), writes "->" for "then", chains derivations with arrows, and mixes planning, recall and inference in one line. It does not copy the whole list of facts; at most it lists a few "Relevant facts:". It often ends with a short checklist that re-walks the proof, and it may digress about logic (consistency, classical logic, negation). Go through the trace sentence by sentence until its last line.
+
+1. RESTATEMENTS (each time they occur):
+   - "Rule: R." / "There is universal rule: R." / "Another rule: R." / "We have for any X, ..." / "Rule R." -> (restatement) of R.
+   - "We have Anna not frim." / "Fact Anna not frim." / "Anna not frim fact." / "We have Anna not frim fact." / "Yes fact frim." -> (restatement) of that fact.
+   - An item of a "Relevant facts:" / "Relevant:" list -> (restatement) of that fact or rule.
+   - "We can derive Anna zent from: R." / "We have Anna zent from: R." -> (restatement) of R (the derivation itself is not yet performed).
+   - Inside a planning clause: "For X=Anna: Anna not frim, need Anna blorp." -> the restatement of Anna is not frim, then the back step for Anna is blorp.
+   - "We have Bob dorv, so Bob not dorv false." -> (restatement) of Bob is dorv (the elimination follows separately when the model concludes).
+
+2. BACKWARD STEPS on the rule the model has just named or is pursuing: "Need A." / "So need A." / "Need prove A." / "But we need A." / "Do we have A?" / "We have A?" / "Need A or perhaps ...". Repeat it each time it is written. "Need instantiate for Anna?" about an identified universal rule is a (universal quantifier instantiation), not a back step.
+
+3. FORWARD STEPS AND CHAINS:
+   - "So A." / "Thus A." / "Then A." / "Then with A and B -> C." / "Then from if A -> B or C." -> forward rule application (the full consequent, including a full disjunction).
+   - "Thus A -> B -> C." -> one forward rule application per arrow, in order.
+   - "Thus Bob tolv (since not wint false)." after the rule's antecedent was established -> the rule application concluding the disjunction, then the (disjunctive syllogism) (see section 6 above). When the disjunction was already derived on an earlier line, output only the syllogism.
+
+4. INSTANTIATIONS: "If X=Anna, zent -> mulp OR not pesk." / "For X=Anna: zent -> mulp." / "So if Anna zent -> Anna mulp." (no consequent asserted as true) -> (universal quantifier instantiation).
+
+5. VERIFICATION CHECKLIST: lines such as "- Anna not frim fact." / "- Rule: If Anna blorp -> Anna zent. yes." are restatements, except the final rule whose consequent is the Goal Statement right after its antecedent was derived, which is a forward rule application (see section 12 above). A checklist line that states a derived result ("- Anna zent.") with a preceding rule is a repeated forward application.
+
+6. NO RECORDS for: "We need answer.", "Need reason carefully.", "Need determine if ... provable.", "Goal: X." (a bare goal), "Seems provable.", "Need ensure no contradiction?", the discussion of classical logic, consistency or negation (unless it states a concrete fact or rule of this problem), and "Need provide only <answer>yes</answer>."
+
+==================================================
+FINAL VALIDATION
+==================================================
+
+Before returning the output, check that:
+
+- Every record starts with a verbatim contiguous excerpt of the supplied model reasoning.
+- Every record has exactly one allowed operation label.
+- Each quote corresponds to the XML operation immediately below it.
+- The operation order follows the source trace, including overlapping excerpts for implicit or compressed reasoning.
+- No source text has been fabricated, paraphrased, or reconstructed.
+- Multiple operations supported by one excerpt are represented in separate records.
+- Repeated logical operations, failed exploration, and verification are preserved.
+- Each rule application includes its required antecedents.
+- Universal rule applications use the original quantified rule, not redundant instantiated copies.
+- Full disjunctions are preserved and subsequent elimination is separated.
+- No unproven subgoal is presented as a recalled fact.
+- Every record contains exactly one <Premises> block, one or more nonempty <Premise> elements, and exactly one nonempty <Conclusion> element.
+- All XML tags are correctly closed and capitalized exactly as shown.
+- No additional text is included outside the annotated records.
+- The output covers the trace to its last line.
+
+Translate the complete model reasoning trace now.
