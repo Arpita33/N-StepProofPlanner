@@ -1,0 +1,1538 @@
+"We need to determine if Wendy is nppmz can be derived from the facts and rules. This is a logical reasoning problem with many facts and rules. We need to see if Wendy nppmz is provable."
+(goal restatement and non-reasoning, no conversion necessary)
+
+"We have explicit fact: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.""
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"Also "Wendy is not ftbji.""
+(restatement)
+<premises>
+  <premise>Wendy is not ftbji.</premise>
+</premises>
+<conclusion>Wendy is not ftbji.</conclusion>
+
+"Fact: "Wendy is not ftbji.""
+(restatement)
+<premises>
+  <premise>Wendy is not ftbji.</premise>
+</premises>
+<conclusion>Wendy is not ftbji.</conclusion>
+
+"Yes given: "Wendy is not ftbji.""
+(restatement)
+<premises>
+  <premise>Wendy is not ftbji.</premise>
+</premises>
+<conclusion>Wendy is not ftbji.</conclusion>
+
+"Also we have "Wendy is qterf"? Not directly."
+(back step)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+  <premise>Wendy is not ftbji.</premise>
+  <premise>Wendy is qterf.</premise>
+</premises>
+<conclusion>Wendy is nppmz.</conclusion>
+
+"Do we have Wendy qterf? Let's check."
+(back step)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+  <premise>Wendy is not ftbji.</premise>
+  <premise>Wendy is qterf.</premise>
+</premises>
+<conclusion>Wendy is nppmz.</conclusion>
+
+"We have rule: "If Wendy is zmjut, then Wendy is qterf.""
+(restatement)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+</premises>
+<conclusion>If Wendy is zmjut, then Wendy is qterf.</conclusion>
+
+"Also "For any person X, if X is pdazq, then X is zmjut.""
+(restatement)
+<premises>
+  <premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+</premises>
+<conclusion>For any person X, if X is pdazq, then X is zmjut.</conclusion>
+
+"Also "If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.""
+(restatement)
+<premises>
+  <premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+</premises>
+<conclusion>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</conclusion>
+
+"We have Wendy xiofh? Not given."
+(back step)
+<premises>
+  <premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+  <premise>Tina is not ftbji.</premise>
+  <premise>Wendy is xiofh.</premise>
+</premises>
+<conclusion>Wendy is pdazq.</conclusion>
+
+"Another: "If Tina is zmjut, then Wendy is xiofh.""
+(restatement)
+<premises>
+  <premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+</premises>
+<conclusion>If Tina is zmjut, then Wendy is xiofh.</conclusion>
+
+"So if we can get Tina zmjut, then Wendy xiofh, then maybe Wendy pdazq, then Wendy zmjut, then Wendy qterf, then with not ftbji gives nppmz."
+(back step)
+<premises>
+  <premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+  <premise>Tina is zmjut.</premise>
+</premises>
+<conclusion>Wendy is xiofh.</conclusion>
+(forward step)
+<premises>
+  <premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+  <premise>Tina is zmjut.</premise>
+</premises>
+<conclusion>Wendy is xiofh.</conclusion>
+(forward step)
+<premises>
+  <premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+  <premise>Tina is not ftbji.</premise>
+  <premise>Wendy is xiofh.</premise>
+</premises>
+<conclusion>Wendy is pdazq.</conclusion>
+(forward step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+  <premise>Wendy is pdazq.</premise>
+</premises>
+<conclusion>Wendy is zmjut.</conclusion>
+(forward step)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+  <premise>Wendy is zmjut.</premise>
+</premises>
+<conclusion>Wendy is qterf.</conclusion>
+(forward step)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+  <premise>Wendy is not ftbji.</premise>
+  <premise>Wendy is qterf.</premise>
+</premises>
+<conclusion>Wendy is nppmz.</conclusion>
+
+"We also have rule: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.""
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"So we need Wendy qterf."
+(back step)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+  <premise>Wendy is not ftbji.</premise>
+  <premise>Wendy is qterf.</premise>
+</premises>
+<conclusion>Wendy is nppmz.</conclusion>
+
+"Do we have Wendy qterf directly? Not as fact."
+(back step)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+  <premise>Wendy is not ftbji.</premise>
+  <premise>Wendy is qterf.</premise>
+</premises>
+<conclusion>Wendy is nppmz.</conclusion>
+
+"There's rule: "If Wendy is zmjut, then Wendy is qterf.""
+(restatement)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+</premises>
+<conclusion>If Wendy is zmjut, then Wendy is qterf.</conclusion>
+
+"So need Wendy zmjut."
+(back step)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+  <premise>Wendy is zmjut.</premise>
+</premises>
+<conclusion>Wendy is qterf.</conclusion>
+
+"How to get Wendy zmjut?"
+(back step)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+  <premise>Wendy is zmjut.</premise>
+</premises>
+<conclusion>Wendy is qterf.</conclusion>
+
+"Rule: "For any person X, if X is pdazq, then X is zmjut.""
+(restatement)
+<premises>
+  <premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+</premises>
+<conclusion>For any person X, if X is pdazq, then X is zmjut.</conclusion>
+
+"So need Wendy pdazq."
+(back step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+  <premise>Wendy is pdazq.</premise>
+</premises>
+<conclusion>Wendy is zmjut.</conclusion>
+
+"How can Wendy get pdazq?"
+(back step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+  <premise>Wendy is pdazq.</premise>
+</premises>
+<conclusion>Wendy is zmjut.</conclusion>
+
+"There is rule: "If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.""
+(restatement)
+<premises>
+  <premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+</premises>
+<conclusion>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</conclusion>
+
+"We have Tina not ftbji (fact)."
+(restatement)
+<premises>
+  <premise>Tina is not ftbji.</premise>
+</premises>
+<conclusion>Tina is not ftbji.</conclusion>
+
+"Yes "Tina is not ftbji.""
+(restatement)
+<premises>
+  <premise>Tina is not ftbji.</premise>
+</premises>
+<conclusion>Tina is not ftbji.</conclusion>
+
+"So if Wendy xiofh, then Wendy pdazq."
+(forward step)
+<premises>
+  <premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+  <premise>Tina is not ftbji.</premise>
+  <premise>Wendy is xiofh.</premise>
+</premises>
+<conclusion>Wendy is pdazq.</conclusion>
+
+"Do we have Wendy xiofh?"
+(back step)
+<premises>
+  <premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+  <premise>Tina is not ftbji.</premise>
+  <premise>Wendy is xiofh.</premise>
+</premises>
+<conclusion>Wendy is pdazq.</conclusion>
+
+"There is rule: "If Tina is zmjut, then Wendy is xiofh.""
+(restatement)
+<premises>
+  <premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+</premises>
+<conclusion>If Tina is zmjut, then Wendy is xiofh.</conclusion>
+
+"So need Tina zmjut."
+(back step)
+<premises>
+  <premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+  <premise>Tina is zmjut.</premise>
+</premises>
+<conclusion>Wendy is xiofh.</conclusion>
+
+"How to get Tina zmjut?"
+(back step)
+<premises>
+  <premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+  <premise>Tina is zmjut.</premise>
+</premises>
+<conclusion>Wendy is xiofh.</conclusion>
+
+"Rule: "For any person X, if X is pdazq, then X is zmjut.""
+(restatement)
+<premises>
+  <premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+</premises>
+<conclusion>For any person X, if X is pdazq, then X is zmjut.</conclusion>
+
+"So need Tina pdazq."
+(back step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+  <premise>Tina is pdazq.</premise>
+</premises>
+<conclusion>Tina is zmjut.</conclusion>
+
+"Do we have rule for Tina pdazq?"
+(back step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+  <premise>Tina is pdazq.</premise>
+</premises>
+<conclusion>Tina is zmjut.</conclusion>
+
+"There is rule: "If Tina is xiofh and Tina is qterf, then Tina is pdazq.""
+(restatement)
+<premises>
+  <premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+</premises>
+<conclusion>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</conclusion>
+
+"Also rule: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz." Not for Tina."
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"Another: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz." Not relevant."
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"Also rule: "If Tina is fnrkq and Tina is hdyjo, then Wendy is fnrkq." Not about pdazq."
+(restatement)
+<premises>
+  <premise>If Tina is fnrkq and Tina is hdyjo, then Wendy is fnrkq.</premise>
+</premises>
+<conclusion>If Tina is fnrkq and Tina is hdyjo, then Wendy is fnrkq.</conclusion>
+
+"We have fact: "Tina is qterf.""
+(restatement)
+<premises>
+  <premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is qterf.</conclusion>
+
+"Yes at near bottom: "Tina is qterf.""
+(restatement)
+<premises>
+  <premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is qterf.</conclusion>
+
+"Also "Tina is xiofh"? Not as fact."
+(back step)
+<premises>
+  <premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+  <premise>Tina is xiofh.</premise>
+  <premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is pdazq.</conclusion>
+
+"But there is rule: "If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.""
+(restatement)
+<premises>
+  <premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+</premises>
+<conclusion>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+"We have Wendy not sfidp (fact: "Wendy is not sfidp.")"
+(restatement)
+<premises>
+  <premise>Wendy is not sfidp.</premise>
+</premises>
+<conclusion>Wendy is not sfidp.</conclusion>
+
+"And Tina not sfidp? Not directly."
+(back step)
+<premises>
+  <premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+  <premise>Wendy is not sfidp.</premise>
+  <premise>Tina is not sfidp.</premise>
+</premises>
+<conclusion>Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+"Do we have Tina not sfidp? Not given."
+(back step)
+<premises>
+  <premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+  <premise>Wendy is not sfidp.</premise>
+  <premise>Tina is not sfidp.</premise>
+</premises>
+<conclusion>Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+"There is rule: "If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.""
+(restatement)
+<premises>
+  <premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+</premises>
+<conclusion>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+"Since Wendy not sfidp true, but we need Tina not sfidp unknown. So can't apply."
+(restatement)
+<premises>
+  <premise>Wendy is not sfidp.</premise>
+</premises>
+<conclusion>Wendy is not sfidp.</conclusion>
+(back step)
+<premises>
+  <premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+  <premise>Wendy is not sfidp.</premise>
+  <premise>Tina is not sfidp.</premise>
+</premises>
+<conclusion>Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+"Another rule: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.""
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"Already have Wendy not ftbji, need Wendy qterf."
+(restatement)
+<premises>
+  <premise>Wendy is not ftbji.</premise>
+</premises>
+<conclusion>Wendy is not ftbji.</conclusion>
+(back step)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+  <premise>Wendy is not ftbji.</premise>
+  <premise>Wendy is qterf.</premise>
+</premises>
+<conclusion>Wendy is nppmz.</conclusion>
+
+"We can also get Wendy qterf perhaps via other rules: "If Wendy is zmjut, then Wendy is qterf.""
+(restatement)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+</premises>
+<conclusion>If Wendy is zmjut, then Wendy is qterf.</conclusion>
+
+"So need Wendy zmjut."
+(back step)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+  <premise>Wendy is zmjut.</premise>
+</premises>
+<conclusion>Wendy is qterf.</conclusion>
+
+"We could also get Wendy zmjut perhaps via rule: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz." That's circular."
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"Another rule: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz." Already."
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"We have rule: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.""
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"So we just need Wendy qterf."
+(back step)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+  <premise>Wendy is not ftbji.</premise>
+  <premise>Wendy is qterf.</premise>
+</premises>
+<conclusion>Wendy is nppmz.</conclusion>
+
+"Could we get Wendy qterf via rule: "If Wendy is not ftbji and Wendy is qterf" is same."
+(not parseable)
+
+"Other rule: "If Wendy is not ftbji and Wendy is qterf" is only way."
+(not parseable)
+
+"But maybe there is direct fact "Wendy is qterf"? Not present."
+(not parseable)
+
+"Let's search: earlier: "If Wendy is zmjut, then Wendy is qterf.""
+(restatement)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+</premises>
+<conclusion>If Wendy is zmjut, then Wendy is qterf.</conclusion>
+
+"Also "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.""
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"Also "If Wendy is not ftbji and Wendy is qterf" again."
+(not parseable)
+
+"There is rule: "If Wendy is not ftbji and Wendy is qterf" only."
+(not parseable)
+
+"Also there is rule: "If Wendy is not ftbji and Wendy is qterf" nothing else."
+(not parseable)
+
+"Thus we need to derive Wendy zmjut."
+(back step)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+  <premise>Wendy is zmjut.</premise>
+</premises>
+<conclusion>Wendy is qterf.</conclusion>
+
+"How to get Wendy zmjut?"
+(back step)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+  <premise>Wendy is zmjut.</premise>
+</premises>
+<conclusion>Wendy is qterf.</conclusion>
+
+"Could be from Wendy pdazq as said."
+(forward step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+  <premise>Wendy is pdazq.</premise>
+</premises>
+<conclusion>Wendy is zmjut.</conclusion>
+
+"How to get Wendy pdazq?"
+(back step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+  <premise>Wendy is pdazq.</premise>
+</premises>
+<conclusion>Wendy is zmjut.</conclusion>
+
+"Rule: "If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.""
+(restatement)
+<premises>
+  <premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+</premises>
+<conclusion>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</conclusion>
+
+"So need Wendy xiofh."
+(back step)
+<premises>
+  <premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+  <premise>Tina is not ftbji.</premise>
+  <premise>Wendy is xiofh.</premise>
+</premises>
+<conclusion>Wendy is pdazq.</conclusion>
+
+"Wendy xiofh can be derived from "If Tina is zmjut, then Wendy is xiofh.""
+(restatement)
+<premises>
+  <premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+</premises>
+<conclusion>If Tina is zmjut, then Wendy is xiofh.</conclusion>
+(forward step)
+<premises>
+  <premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+  <premise>Tina is zmjut.</premise>
+</premises>
+<conclusion>Wendy is xiofh.</conclusion>
+
+"So need Tina zmjut."
+(back step)
+<premises>
+  <premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+  <premise>Tina is zmjut.</premise>
+</premises>
+<conclusion>Wendy is xiofh.</conclusion>
+
+"How to get Tina zmjut?"
+(back step)
+<premises>
+  <premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+  <premise>Tina is zmjut.</premise>
+</premises>
+<conclusion>Wendy is xiofh.</conclusion>
+
+"Could be from Tina pdazq (via rule)."
+(forward step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+  <premise>Tina is pdazq.</premise>
+</premises>
+<conclusion>Tina is zmjut.</conclusion>
+
+"Tina pdazq could be from "If Tina is xiofh and Tina is qterf, then Tina is pdazq.""
+(restatement)
+<premises>
+  <premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+</premises>
+<conclusion>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</conclusion>
+(forward step)
+<premises>
+  <premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+  <premise>Tina is xiofh.</premise>
+  <premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is pdazq.</conclusion>
+
+"We have Tina qterf fact."
+(restatement)
+<premises>
+  <premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is qterf.</conclusion>
+
+"Need Tina xiofh."
+(back step)
+<premises>
+  <premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+  <premise>Tina is xiofh.</premise>
+  <premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is pdazq.</conclusion>
+
+"How to get Tina xiofh?"
+(back step)
+<premises>
+  <premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+  <premise>Tina is xiofh.</premise>
+  <premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is pdazq.</conclusion>
+
+"There is rule: "If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.""
+(restatement)
+<premises>
+  <premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+</premises>
+<conclusion>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+"Wendy not sfidp true."
+(restatement)
+<premises>
+  <premise>Wendy is not sfidp.</premise>
+</premises>
+<conclusion>Wendy is not sfidp.</conclusion>
+
+"Need Tina not sfidp. Not given."
+(back step)
+<premises>
+  <premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+  <premise>Wendy is not sfidp.</premise>
+  <premise>Tina is not sfidp.</premise>
+</premises>
+<conclusion>Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+"Another rule: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz." Not."
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"Rule: "If Tina is fnrkq and Tina is hdyjo, then Wendy is fnrkq." Not."
+(restatement)
+<premises>
+  <premise>If Tina is fnrkq and Tina is hdyjo, then Wendy is fnrkq.</premise>
+</premises>
+<conclusion>If Tina is fnrkq and Tina is hdyjo, then Wendy is fnrkq.</conclusion>
+
+"Rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Rule: "If Wendy is not ftbji and Wendy is qterf" repeated."
+(not parseable)
+
+"Also rule: "If Wendy is not ftbji and Wendy is qterf" done."
+(not parseable)
+
+"There is rule: "If Wendy is not ftbji and Wendy is qterf" only."
+(not parseable)
+
+"We might get Tina xiofh via other: "If Wendy is not ftbji and Wendy is qterf" no."
+(not parseable)
+
+"Also rule: "If Wendy is not ftbji and Wendy is qterf" no."
+(not parseable)
+
+"Check other rules: "If Wendy is not ftbji and Wendy is qterf" only."
+(not parseable)
+
+"There is rule: "If Wendy is not ftbji and Wendy is qterf" again."
+(not parseable)
+
+"Ok."
+(not parseable)
+
+"Other rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Thus seems tough."
+(not parseable)
+
+"But maybe there is another rule: "If Wendy is not ftbji and Wendy is qterf" is only for nppmz."
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"However we might have direct fact "Wendy is nppmz"?"
+(not parseable)
+
+"Wait there is a rule: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.""
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"Also earlier: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.""
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"Also we have "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.""
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"But there is also a rule: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz." That's the only source."
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"But also there is rule: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.""
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"So to prove nppmz we need qterf."
+(back step)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+  <premise>Wendy is not ftbji.</premise>
+  <premise>Wendy is qterf.</premise>
+</premises>
+<conclusion>Wendy is nppmz.</conclusion>
+
+"Maybe there is another rule: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz." No other."
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"Thus we need to derive Wendy qterf."
+(back step)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+  <premise>Wendy is not ftbji.</premise>
+  <premise>Wendy is qterf.</premise>
+</premises>
+<conclusion>Wendy is nppmz.</conclusion>
+
+"Check other rules: "If Wendy is zmjut, then Wendy is qterf.""
+(restatement)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+</premises>
+<conclusion>If Wendy is zmjut, then Wendy is qterf.</conclusion>
+
+"So need Wendy zmjut."
+(back step)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+  <premise>Wendy is zmjut.</premise>
+</premises>
+<conclusion>Wendy is qterf.</conclusion>
+
+"Wendy zmjut could be derived from rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Also there is rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Another rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Ok."
+(not parseable)
+
+"Also maybe Wendy qterf could be derived from "If Wendy is not ftbji and Wendy is qterf" circular."
+(not parseable)
+
+"So we need alternative: maybe Wendy qterf is a fact?"
+(not parseable)
+
+"Let's search: At top: "Wendy is not ftbji." "Wendy is hvofi." "Wendy is gnhva." "Wendy is spljd." "Wendy is not dctfu." "Wendy is not sfidp." "Wendy is not ftbji." "Wendy is tezzi." "Wendy is msvpn." "Wendy is frgbe." "Wendy is xwlta." "Wendy is not yqrah." "Wendy is kceny." "Wendy is ucxef." "Wendy is not fmjpc." "Wendy is not sgxhi." "Wendy is not bobbf." "Wendy is not wqqwv." "Wendy is not iwxej." "Wendy is not rtiyq." etc. No qterf fact."
+(list restatement, no conversion necessary)
+
+"Thus need derive."
+(not parseable)
+
+"Let's see other rules that produce qterf for Wendy: "If Wendy is zmjut, then Wendy is qterf.""
+(restatement)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+</premises>
+<conclusion>If Wendy is zmjut, then Wendy is qterf.</conclusion>
+
+"Also "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz." That's it."
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"Thus need Wendy zmjut."
+(back step)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+  <premise>Wendy is zmjut.</premise>
+</premises>
+<conclusion>Wendy is qterf.</conclusion>
+
+"How to get Wendy zmjut?"
+(back step)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+  <premise>Wendy is zmjut.</premise>
+</premises>
+<conclusion>Wendy is qterf.</conclusion>
+
+"Rule: "If Wendy is pdazq, then Wendy is zmjut.""
+(universal quantifier instantiation)
+<premises>
+  <premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+</premises>
+<conclusion>If Wendy is pdazq, then Wendy is zmjut.</conclusion>
+
+"Also "If Wendy is zmjut, then Wendy is qterf.""
+(restatement)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+</premises>
+<conclusion>If Wendy is zmjut, then Wendy is qterf.</conclusion>
+
+"So the only source is pdazq."
+(back step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+  <premise>Wendy is pdazq.</premise>
+</premises>
+<conclusion>Wendy is zmjut.</conclusion>
+
+"How to get Wendy pdazq?"
+(back step: universal quantifier)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+  <premise>Wendy is pdazq.</premise>
+</premises>
+<conclusion>Wendy is zmjut.</conclusion>
+
+"Rule: "If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.""
+(restatement)
+<premises>
+  <premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+</premises>
+<conclusion>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</conclusion>
+
+"So need Wendy xiofh."
+(back step)
+<premises>
+  <premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+  <premise>Tina is not ftbji.</premise>
+  <premise>Wendy is xiofh.</premise>
+</premises>
+<conclusion>Wendy is pdazq.</conclusion>
+
+"How to get Wendy xiofh?"
+(back step)
+<premises>
+  <premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+  <premise>Tina is not ftbji.</premise>
+  <premise>Wendy is xiofh.</premise>
+</premises>
+<conclusion>Wendy is pdazq.</conclusion>
+
+"Rule: "If Tina is zmjut, then Wendy is xiofh.""
+(restatement)
+<premises>
+  <premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+</premises>
+<conclusion>If Tina is zmjut, then Wendy is xiofh.</conclusion>
+
+"So need Tina zmjut."
+(back step)
+<premises>
+  <premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+  <premise>Tina is zmjut.</premise>
+</premises>
+<conclusion>Wendy is xiofh.</conclusion>
+
+"Thus chain: need Tina zmjut."
+(back step)
+<premises>
+  <premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+  <premise>Tina is zmjut.</premise>
+</premises>
+<conclusion>Wendy is xiofh.</conclusion>
+
+"How to get Tina zmjut?"
+(back step)
+<premises>
+  <premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+  <premise>Tina is zmjut.</premise>
+</premises>
+<conclusion>Wendy is xiofh.</conclusion>
+
+"Rule: "If Tina is pdazq, then Tina is zmjut.""
+(universal quantifier instantiation)
+<premises>
+  <premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+</premises>
+<conclusion>If Tina is pdazq, then Tina is zmjut.</conclusion>
+
+"So need Tina pdazq."
+(back step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+  <premise>Tina is pdazq.</premise>
+</premises>
+<conclusion>Tina is zmjut.</conclusion>
+
+"How to get Tina pdazq?"
+(back step: universal quantifier)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+  <premise>Tina is pdazq.</premise>
+</premises>
+<conclusion>Tina is zmjut.</conclusion>
+
+"Rule: "If Tina is xiofh and Tina is qterf, then Tina is pdazq.""
+(restatement)
+<premises>
+  <premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+</premises>
+<conclusion>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</conclusion>
+
+"We have Tina qterf fact."
+(restatement)
+<premises>
+  <premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is qterf.</conclusion>
+
+"Need Tina xiofh."
+(back step)
+<premises>
+  <premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+  <premise>Tina is xiofh.</premise>
+  <premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is pdazq.</conclusion>
+
+"How to get Tina xiofh?"
+(back step)
+<premises>
+  <premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+  <premise>Tina is xiofh.</premise>
+  <premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is pdazq.</conclusion>
+
+"Rule: "If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.""
+(restatement)
+<premises>
+  <premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+</premises>
+<conclusion>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+"Wendy not sfidp true."
+(restatement)
+<premises>
+  <premise>Wendy is not sfidp.</premise>
+</premises>
+<conclusion>Wendy is not sfidp.</conclusion>
+
+"Need Tina not sfidp. Is Tina not sfidp given? Not directly. Could be derived from other rules."
+(back step)
+<premises>
+  <premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+  <premise>Wendy is not sfidp.</premise>
+  <premise>Tina is not sfidp.</premise>
+</premises>
+<conclusion>Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+"Check rule: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz." Not."
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"Rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Other rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Maybe we can derive Tina not sfidp from other rules: There is rule: "If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi." That's the one."
+(restatement)
+<premises>
+  <premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+</premises>
+<conclusion>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+"Also rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"There is rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Another rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"We also have rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Ok."
+(not parseable)
+
+"Maybe we can get Tina not sfidp via other rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"There is rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Check rule: "If Wendy is not ftbji and Wendy is qterf" no."
+(not parseable)
+
+"Search other rules: "If Wendy is not ftbji and Wendy is qterf" only."
+(not parseable)
+
+"Also rule: "If Wendy is not ftbji and Wendy is qterf" repeated."
+(not parseable)
+
+"Thus we need a different path to get Wendy nppmz."
+(goal restatement, no conversion necessary)
+
+"Look at rule: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz." Already considered."
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"But maybe there is another rule that directly gives Wendy nppmz?"
+(goal restatement, no conversion necessary)
+
+"Let's scan: earlier: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.""
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"Also "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz." That's it. No other."
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"Thus to prove, we must derive Wendy qterf."
+(back step)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+  <premise>Wendy is not ftbji.</premise>
+  <premise>Wendy is qterf.</premise>
+</premises>
+<conclusion>Wendy is nppmz.</conclusion>
+
+"Alternative: maybe there is rule that Wendy qterf can be derived from Wendy being something else via other conditional like "If Wendy is not ftbji and Wendy is qterf" is not helpful."
+(not parseable)
+
+"Check rule: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz." So qterf appears only as antecedent."
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"Thus need to derive qterf."
+(back step)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+  <premise>Wendy is not ftbji.</premise>
+  <premise>Wendy is qterf.</premise>
+</premises>
+<conclusion>Wendy is nppmz.</conclusion>
+
+"Check rule: "If Wendy is zmjut, then Wendy is qterf.""
+(restatement)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+</premises>
+<conclusion>If Wendy is zmjut, then Wendy is qterf.</conclusion>
+
+"So need zmjut."
+(back step)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+  <premise>Wendy is zmjut.</premise>
+</premises>
+<conclusion>Wendy is qterf.</conclusion>
+
+"Check rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Thus need Wendy zmjut."
+(back step)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+  <premise>Wendy is zmjut.</premise>
+</premises>
+<conclusion>Wendy is qterf.</conclusion>
+
+"As above need Wendy pdazq."
+(back step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+  <premise>Wendy is pdazq.</premise>
+</premises>
+<conclusion>Wendy is zmjut.</conclusion>
+
+"Check rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Thus need Wendy pdazq."
+(back step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+  <premise>Wendy is pdazq.</premise>
+</premises>
+<conclusion>Wendy is zmjut.</conclusion>
+
+"As above need Wendy xiofh."
+(back step)
+<premises>
+  <premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+  <premise>Tina is not ftbji.</premise>
+  <premise>Wendy is xiofh.</premise>
+</premises>
+<conclusion>Wendy is pdazq.</conclusion>
+
+"Check rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Thus need Wendy xiofh."
+(back step)
+<premises>
+  <premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+  <premise>Tina is not ftbji.</premise>
+  <premise>Wendy is xiofh.</premise>
+</premises>
+<conclusion>Wendy is pdazq.</conclusion>
+
+"As above need Tina zmjut."
+(back step)
+<premises>
+  <premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+  <premise>Tina is zmjut.</premise>
+</premises>
+<conclusion>Wendy is xiofh.</conclusion>
+
+"Thus need Tina zmjut."
+(back step)
+<premises>
+  <premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+  <premise>Tina is zmjut.</premise>
+</premises>
+<conclusion>Wendy is xiofh.</conclusion>
+
+"Check rule: "If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq." Not."
+(restatement)
+<premises>
+  <premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+</premises>
+<conclusion>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</conclusion>
+
+"But maybe there is alternative route: maybe we can derive Wendy qterf via rule: "If Wendy is not ftbji and Wendy is qterf" no."
+(not parseable)
+
+"Thus seems we need chain that may be impossible because we cannot get Tina xiofh."
+(not parseable)
+
+"Check other rule that can give Tina xiofh: "If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi." That's only one."
+(restatement)
+<premises>
+  <premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+</premises>
+<conclusion>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+"We have Wendy not sfidp fact."
+(restatement)
+<premises>
+  <premise>Wendy is not sfidp.</premise>
+</premises>
+<conclusion>Wendy is not sfidp.</conclusion>
+
+"So need Tina not sfidp."
+(back step)
+<premises>
+  <premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+  <premise>Wendy is not sfidp.</premise>
+  <premise>Tina is not sfidp.</premise>
+</premises>
+<conclusion>Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+"Can we get Tina not sfidp?"
+(back step)
+<premises>
+  <premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+  <premise>Wendy is not sfidp.</premise>
+  <premise>Tina is not sfidp.</premise>
+</premises>
+<conclusion>Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+"There is rule: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz." Not."
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"Other rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Maybe there is rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"But maybe there is rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Thus we need to derive Tina not sfidp from other facts."
+(back step)
+<premises>
+  <premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+  <premise>Wendy is not sfidp.</premise>
+  <premise>Tina is not sfidp.</premise>
+</premises>
+<conclusion>Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+"Check rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Other rules: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Search for "sfidp" occurrences: We have facts: Wendy not sfidp, Wendy not sfidp (given)."
+(restatement)
+<premises>
+  <premise>Wendy is not sfidp.</premise>
+</premises>
+<conclusion>Wendy is not sfidp.</conclusion>
+(restatement)
+<premises>
+  <premise>Wendy is not sfidp.</premise>
+</premises>
+<conclusion>Wendy is not sfidp.</conclusion>
+
+"Also rule: "If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.""
+(restatement)
+<premises>
+  <premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+</premises>
+<conclusion>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+"Also "If Wendy is not sfidp and Tina is not sfidp" only."
+(not parseable)
+
+"Also rule: "If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi." Already."
+(restatement)
+<premises>
+  <premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+</premises>
+<conclusion>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+"Also rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Also rule: "If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.""
+(restatement)
+<premises>
+  <premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+</premises>
+<conclusion>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+"Also rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Thus to get Tina not sfidp we need some rule that produces not sfidp for Tina."
+(not parseable)
+
+"Search for rules with "not sfidp" in consequent: maybe "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Also "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"There is rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Check rule: "If Wendy is not ftbji and Wendy is qterf" again."
+(not parseable)
+
+"Maybe there is rule: "If Wendy is not ftbji and Wendy is qterf" again."
+(not parseable)
+
+"Thus none."
+(not parseable)
+
+"But maybe there is rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Thus likely we cannot derive Tina not sfidp."
+(not parseable)
+
+"Thus chain fails."
+(not parseable)
+
+"Maybe there is another route: Wendy qterf could be derived from some other rule not considered."
+(back step)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+  <premise>Wendy is not ftbji.</premise>
+  <premise>Wendy is qterf.</premise>
+</premises>
+<conclusion>Wendy is nppmz.</conclusion>
+
+"Let's search for any rule where consequent is "qterf"."
+(not parseable)
+
+"We have: "If Wendy is zmjut, then Wendy is qterf.""
+(restatement)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+</premises>
+<conclusion>If Wendy is zmjut, then Wendy is qterf.</conclusion>
+
+"Also "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Also "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Also maybe rule: "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Also rule: "If Wendy is not ftbji and Wendy is qterf" again."
+(not parseable)
+
+"Thus only source is zmjut."
+(back step)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+  <premise>Wendy is zmjut.</premise>
+</premises>
+<conclusion>Wendy is qterf.</conclusion>
+
+"Thus need zmjut."
+(back step)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+  <premise>Wendy is zmjut.</premise>
+</premises>
+<conclusion>Wendy is qterf.</conclusion>
+
+"Check any rule that directly asserts zmjut for Wendy: "If Wendy is pdazq, then Wendy is zmjut.""
+(universal quantifier instantiation)
+<premises>
+  <premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+</premises>
+<conclusion>If Wendy is pdazq, then Wendy is zmjut.</conclusion>
+
+"Also "If Wendy is zmjut, then Wendy is qterf.""
+(restatement)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+</premises>
+<conclusion>If Wendy is zmjut, then Wendy is qterf.</conclusion>
+
+"Also "If Wendy is zmjut, then Wendy is qterf." That's it."
+(restatement)
+<premises>
+  <premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+</premises>
+<conclusion>If Wendy is zmjut, then Wendy is qterf.</conclusion>
+
+"Thus need pdazq."
+(back step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+  <premise>Wendy is pdazq.</premise>
+</premises>
+<conclusion>Wendy is zmjut.</conclusion>
+
+"Check any rule that gives pdazq for Wendy besides the one with Tina not ftbji and Wendy xiofh."
+(not parseable)
+
+"Also maybe rule: "If Wendy is not ftbji and Wendy is qterf" not. No."
+(not parseable)
+
+"Thus need Wendy xiofh."
+(back step)
+<premises>
+  <premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+  <premise>Tina is not ftbji.</premise>
+  <premise>Wendy is xiofh.</premise>
+</premises>
+<conclusion>Wendy is pdazq.</conclusion>
+
+"Check any rule that gives Wendy xiofh besides "If Tina is zmjut, then Wendy is xiofh.""
+(restatement)
+<premises>
+  <premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+</premises>
+<conclusion>If Tina is zmjut, then Wendy is xiofh.</conclusion>
+
+"Also maybe "If Wendy is not ftbji and Wendy is qterf" not."
+(not parseable)
+
+"Thus need Tina zmjut."
+(back step)
+<premises>
+  <premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+  <premise>Tina is zmjut.</premise>
+</premises>
+<conclusion>Wendy is xiofh.</conclusion>
+
+"Thus we need Tina zmjut."
+(back step)
+<premises>
+  <premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+  <premise>Tina is zmjut.</premise>
+</premises>
+<conclusion>Wendy is xiofh.</conclusion>
+
+"Check any other rule that yields Tina zmjut besides pdazq."
+(not parseable)
+
+"There is rule: "If Tina is mdsfx, then Tina is not ctwvo." Not."
+(restatement)
+<premises>
+  <premise>If Tina is mdsfx, then Tina is not ctwvo.</premise>
+</premises>
+<conclusion>If Tina is mdsfx, then Tina is not ctwvo.</conclusion>
+
+"Also rule: "If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq." Not."
+(restatement)
+<premises>
+  <premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+</premises>
+<conclusion>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</conclusion>
+
+"Thus only via pdazq."
+(back step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+  <premise>Tina is pdazq.</premise>
+</premises>
+<conclusion>Tina is zmjut.</conclusion>
+
+"Thus need Tina pdazq."
+(back step: universal quantifier)
+<premises>
+  <premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+  <premise>Tina is pdazq.</premise>
+</premises>
+<conclusion>Tina is zmjut.</conclusion>
+
+"Check any other rule that yields Tina pdazq besides xiofh & qterf."
+(not parseable)
+
+"There is rule: "If Tina is xiofh and Tina is qterf, then Tina is pdazq." That's it."
+(restatement)
+<premises>
+  <premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+</premises>
+<conclusion>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</conclusion>
+
+"Thus need Tina xiofh."
+(back step)
+<premises>
+  <premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+  <premise>Tina is xiofh.</premise>
+  <premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is pdazq.</conclusion>
+
+"Thus we are stuck."
+(not parseable)
+
+"Thus maybe we cannot prove Wendy nppmz."
+(not parseable)
+
+"But maybe there is direct fact: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.""
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"Since we have Wendy not ftbji, we could try to see if Wendy qterf can be derived via rule: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz." That's circular."
+(restatement)
+<premises>
+  <premise>Wendy is not ftbji.</premise>
+</premises>
+<conclusion>Wendy is not ftbji.</conclusion>
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"Thus likely not provable."
+(not parseable)
+
+"Check for any rule that directly gives Wendy nppmz via other antecedents: At top: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.""
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"Also earlier: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz." Only."
+(restatement)
+<premises>
+  <premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+"Thus answer: no."
+(not parseable)
+
+"Thus candidate statement not provable."
+(not parseable)
+
+"Therefore output <answer>no</answer>."
+(not parseable)
