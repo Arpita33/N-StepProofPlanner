@@ -535,6 +535,14 @@ Therefore, the answer is yes.
 </premises>
 <conclusion>Zach is rkgyp.</conclusion>
 
+“**Sub-Goal:** Prove $A$ (Zach is axfux).”
+(back step)
+<premises>
+<premise>If Zach is axfux, then Zach is rkgyp.</premise>
+<premise>Zach is axfux.</premise>
+</premises>
+<conclusion>Zach is rkgyp.</conclusion>
+
 “Fact 56: "For any person X, if X is not gllem, then X is axfux or X is not cvmnr." ($\neg Gl \to (A \lor \neg C)$)”
 (restatement)
 <premises>
@@ -1652,6 +1660,15 @@ Therefore, the answer is yes.
 </premises>
 <conclusion>Yvonne is gwufh.</conclusion>
 
+“Do we know Zach is gwufh?”
+(back step)
+<premises>
+<premise>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</premise>
+<premise>Zach is gwufh.</premise>
+<premise>Yvonne is gwufh.</premise>
+</premises>
+<conclusion>Yvonne is nhbma.</conclusion>
+
 “Fact 7: "Zach is not lvwlm."”
 (restatement)
 <premises>
@@ -1925,6 +1942,14 @@ Therefore, the answer is yes.
 </premises>
 <conclusion>If Zach is not gllem, then Zach is axfux or Zach is not cvmnr.</conclusion>
 
+“Do I know $C_Z$ (Zach is cvmnr)?”
+(back step)
+<premises>
+<premise>Zach is axfux or Zach is not cvmnr.</premise>
+<premise>Zach is cvmnr.</premise>
+</premises>
+<conclusion>Zach is axfux.</conclusion>
+
 “Fact 5: "Yvonne is cvmnr."”
 (restatement)
 <premises>
@@ -1959,6 +1984,14 @@ Therefore, the answer is yes.
 <premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
 </premises>
 <conclusion>If Zach is not gllem, then Zach is axfux or Zach is not cvmnr.</conclusion>
+
+“If I can prove $C_Z$, then $A_Z$.”
+(back step)
+<premises>
+<premise>Zach is axfux or Zach is not cvmnr.</premise>
+<premise>Zach is cvmnr.</premise>
+</premises>
+<conclusion>Zach is axfux.</conclusion>
 
 “Fact 56: "If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl."”
 (restatement)
@@ -2018,6 +2051,14 @@ Therefore, the answer is yes.
 <premise>Yvonne is axfux.</premise>
 </premises>
 <conclusion>Zach is axfux or Zach is not gzrdl.</conclusion>
+
+“Do we know Zach is gzrdl?”
+(back step)
+<premises>
+<premise>Zach is axfux or Zach is not gzrdl.</premise>
+<premise>Zach is gzrdl.</premise>
+</premises>
+<conclusion>Zach is axfux.</conclusion>
 
 “Fact 96: "Zach is gzrdl." ($Gz_Z$).”
 (restatement)
@@ -2266,8 +2307,8 @@ Therefore, the answer is yes.
 (back step)
 <premises>
 <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
-<premise>Zach is nhbma.</premise>
 <premise>Yvonne is not gzrdl.</premise>
+<premise>Zach is nhbma.</premise>
 </premises>
 <conclusion>Yvonne is not gllem.</conclusion>
 

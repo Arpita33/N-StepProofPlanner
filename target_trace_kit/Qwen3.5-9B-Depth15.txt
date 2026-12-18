@@ -1,0 +1,3579 @@
+Entire reasoning trace:
+The user wants me to determine if the statement "Wendy is nppmz" is true based on a set of given facts and rules.
+
+**1. List the Facts:**
+I need to parse the text and extract all direct facts (statements of the form "X is Y" or "X is not Y").
+
+1.  Tina is fnrkq.
+2.  Tina is jrycg.
+3.  For any X, if X is not ctwvo, then X is lypmt. (Rule)
+4.  Tina is qzdnn.
+5.  Wendy is not nnxlv.
+6.  Tina is sbiid.
+7.  For any person X, if X is not pyfha, then X is sgxhi or X is not kacev. (Rule)
+8.  Wendy is djxwz.
+9.  Tina is msvpn.
+10. If Wendy is msvpn and Tina is not gqpjf, then Wendy is gebjy. (Rule)
+11. Tina is not naxof.
+12. If Wendy is hdyjo, then Wendy is not sbiid or Tina is not sbiid. (Rule)
+13. If Wendy is lswbu and Wendy is not yqrah, then Tina is not zvfro or Tina is lswbu. (Rule)
+14. Tina is not bobbf.
+15. If Tina is not nsbpv and Wendy is gnhva, then Wendy is jrycg or Tina is qillo. (Rule)
+16. If Tina is qillo and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo. (Rule)
+17. If Tina is xiofh and Tina is qterf, then Tina is pdazq. (Rule)
+18. If Tina is not xwlta and Wendy is not nsbpv, then Tina is not pyfha. (Rule)
+19. If Wendy is not fiupv, then Wendy is not mwnuy. (Rule)
+20. Tina is not rzpms.
+21. If Wendy is not jzdsz, then Wendy is not fiupv. (Rule)
+22. For any X, if Wendy is qzdnn, then X is not byvbm or X is vofjb. (Rule)
+23. For any person X, if X is not slbdq, then X is djxwz. (Rule)
+24. If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq. (Rule)
+25. If Tina is qzdnn and Wendy is lypmt, then Tina is not bnqjx. (Rule)
+26. Wendy is not qillo.
+27. If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz. (Rule)
+28. If Tina is not bnqjx, then Wendy is not ckzyq or Tina is not fmjpc. (Rule)
+29. If Tina is not bobbf, then Wendy is not bobbf. (Rule)
+30. If Wendy is not wqqwv and Wendy is hvofi, then Wendy is naxof. (Rule)
+31. If Tina is nnxlv, then Tina is not gqpjf. (Rule)
+32. Tina is byvbm.
+33. If Tina is not spljd and Tina is msvpn, then Tina is not slbdq or Wendy is dctfu. (Rule)
+34. If Wendy is not bnqjx and Wendy is not fmjpc, then Tina is not fvdzx. (Rule)
+35. Wendy is hvofi.
+36. Tina is not lswbu.
+37. Wendy is spljd.
+38. If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi. (Rule)
+39. Wendy is not dctfu.
+40. Wendy is gnhva.
+41. If Tina is fnrkq and Tina is hdyjo, then Wendy is fnrkq. (Rule)
+42. For any person X, if X is not fvdzx, then X is not byvbm or X is vofjb. (Rule)
+43. Wendy is not ftbji.
+44. If Wendy is not gqpjf, then Wendy is vilau. (Rule)
+45. Wendy is tezzi.
+46. Tina is not ftbji.
+47. If Wendy is not aebzz, then Wendy is not gqpjf or Wendy is nnxlv. (Rule)
+48. Wendy is msvpn.
+49. If Tina is vofjb, then Tina is kceny. (Rule)
+50. Wendy is not sfidp.
+51. If Wendy is vofjb, then Wendy is not mqgbj. (Rule)
+52. For any person X, if X is pdazq, then X is zmjut. (Rule)
+53. Wendy is xwlta.
+54. If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo. (Rule)
+55. Tina is gnhva.
+56. Wendy is frgbe.
+57. Tina is not fiupv.
+58. Tina is fmjpc.
+59. If Wendy is not dwzge and Wendy is mdsfx, then Wendy is not ctwvo. (Rule)
+60. For any person X, if X is not ckzyq, then X is yxcbs or X is not tezzi. (Rule)
+61. If Wendy is zmjut, then Wendy is qterf. (Rule)
+62. Tina is mdsfx.
+63. If Wendy is not rtiyq, then Tina is yhryc. (Rule)
+64. Wendy is mdsfx.
+65. If Wendy is naxof and Tina is not fiupv, then Tina is hdyjo or Tina is not naxof. (Rule)
+66. For any person X, if X is yhryc and X is not orxnk, then X is not spljd or X is not ouxvl. (Rule)
+67. If Tina is gnhva, then Tina is not nsbpv. (Rule)
+68. If Wendy is not bobbf, then Wendy is not iwxej. (Rule)
+69. Tina is not orxnk.
+70. Wendy is not yqrah.
+71. If Wendy is not byvbm, then Wendy is not mqgbj. (Rule)
+72. Tina is qterf.
+73. If Wendy is okqgb, then Wendy is lswbu. (Rule)
+74. For any person X, if X is not iwxej, then X is not rtiyq or X is not ucxef. (Rule)
+75. If Wendy is yxcbs, then Wendy is not bnqjx. (Rule)
+76. Tina is ouxvl.
+77. If Tina is okqgb, then Wendy is not wqqwv. (Rule)
+78. For any X, if X is gebjy, then X is bqnqf or X is not aebzz. (Rule)
+79. For any X, if Tina is not yqrah and X is frgbe, then X is okqgb. (Rule)
+80. For any person X, if X is not zvfro and X is not ihalf, then X is not jzdsz. (Rule)
+81. If Tina is lypmt, then Wendy is not dwzge. (Rule)
+82. Wendy is kceny.
+83. For any X, if X is not wwapu, then X is not ukdgp or X is jujow. (Rule)
+84. For any person X, if X is not rzpms and X is frgbe, then X is okqgb. (Rule)
+85. If Tina is mdsfx, then Tina is not ctwvo. (Rule)
+86. Tina is frgbe.
+87. If Wendy is fnrkq, then Wendy is hdyjo. (Rule)
+88. For any X, if X is wwapu, then X is not sfidp. (Rule)
+89. If Tina is sgxhi, then Tina is wwapu or Wendy is not xwlta. (Rule)
+90. Wendy is not fmjpc.
+91. If Tina is not jzdsz, then Wendy is not jzdsz. (Rule)
+92. Tina is kacev.
+93. Tina is not bqnqf.
+94. If Wendy is djxwz and Tina is djxwz, then Tina is gebjy or Wendy is not spljd. (Rule)
+95. If Tina is zmjut, then Wendy is xiofh. (Rule)
+96. Wendy is ucxef.
+97. For any X, if X is not tapgf, then X is not ihalf or X is not vofjb. (Rule)
+98. Tina is not xwlta.
+99. If Tina is not aebzz, then Tina is nnxlv. (Rule)
+100. If Wendy is not sbiid, then Wendy is not rzpms or Tina is not yqrah. (Rule)
+101. Wendy is not sgxhi.
+102. Tina is not ihalf.
+
+**2. Identify the Goal:**
+Prove "Wendy is nppmz" or determine if it's not provable.
+
+**3. Locate Relevant Rules:**
+I need to find rules that conclude "Wendy is nppmz".
+Scanning the list...
+Rule 27: **If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.**
+
+This looks like the key rule. To prove "Wendy is nppmz", I need to prove:
+1.  Wendy is not ftbji.
+2.  Wendy is qterf.
+
+**4. Check Facts for Conditions:**
+
+*   **Condition 1: Wendy is not ftbji.**
+    *   Scanning facts...
+    *   Fact 43: **Wendy is not ftbji.**
+    *   This condition is satisfied directly by a fact.
+
+*   **Condition 2: Wendy is qterf.**
+    *   Scanning facts...
+    *   Fact 72: **Tina is qterf.** (Note: This is Tina, not Wendy).
+    *   Scanning for "Wendy is qterf"...
+    *   I don't see a direct fact "Wendy is qterf".
+    *   I need to derive "Wendy is qterf" from other rules.
+    *   Let's look for rules concluding "Wendy is qterf".
+    *   Rule 61: **If Wendy is zmjut, then Wendy is qterf.**
+    *   So, I need to prove "Wendy is zmjut".
+
+*   **Sub-Goal: Prove Wendy is zmjut.**
+    *   Look for rules concluding "Wendy is zmjut".
+    *   Rule 52: **For any person X, if X is pdazq, then X is zmjut.**
+    *   So, I need to prove "Wendy is pdazq" (since X can be Wendy).
+
+*   **Sub-Goal: Prove Wendy is pdazq.**
+    *   Look for rules concluding "... is pdazq".
+    *   Rule 17: If Tina is xiofh and Tina is qterf, then Tina is pdazq. (Conclusion is Tina, not Wendy).
+    *   Rule 24: If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.
+    *   So, I need to prove:
+        1.  Tina is not ftbji.
+        2.  Wendy is xiofh.
+
+    *   **Check Condition 1: Tina is not ftbji.**
+        *   Fact 46: **Tina is not ftbji.**
+        *   Satisfied.
+
+    *   **Check Condition 2: Wendy is xiofh.**
+        *   Scanning facts...
+        *   Fact 53: **Wendy is xwlta.** (Different).
+        *   Fact 98: **Tina is not xwlta.**
+        *   I don't see a direct fact "Wendy is xiofh".
+        *   I need to derive "Wendy is xiofh".
+
+    *   **Sub-Goal: Prove Wendy is xiofh.**
+        *   Look for rules concluding "... is xiofh".
+        *   Rule 5: (Wait, Rule 5 is "Tina is qzdnn").
+        *   Rule 38: If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi. (Conclusion is disjunction).
+        *   Rule 95: If Tina is zmjut, then Wendy is xiofh.
+        *   So, I need to prove "Tina is zmjut".
+
+    *   **Sub-Goal: Prove Tina is zmjut.**
+        *   Look for rules concluding "... is zmjut".
+        *   Rule 52: For any person X, if X is pdazq, then X is zmjut. (This links pdazq -> zmjut).
+        *   Are there other rules?
+        *   Rule 17 concludes "Tina is pdazq".
+        *   Let's check Rule 17 again: "If Tina is xiofh and Tina is qterf, then Tina is pdazq."
+        *   So if I can prove "Tina is xiofh" and "Tina is qterf", I get "Tina is pdazq".
+        *   If I have "Tina is pdazq", Rule 52 gives "Tina is zmjut".
+        *   If I have "Tina is zmjut", Rule 95 gives "Wendy is xiofh".
+        *   If I have "Wendy is xiofh", combined with "Tina is not ftbji" (Fact 46), Rule 24 gives "Wendy is pdazq".
+        *   If I have "Wendy is pdazq", Rule 52 gives "Wendy is zmjut".
+        *   If I have "Wendy is zmjut", Rule 61 gives "Wendy is qterf".
+        *   Now I have "Wendy is qterf".
+        *   Combined with "Wendy is not ftbji" (Fact 43), Rule 27 gives "Wendy is nppmz".
+
+    *   **Wait, this is a circular dependency or a loop.**
+        *   Path:
+            1.  Need Wendy xiofh (for Rule 24).
+            2.  Rule 95 says: If Tina is zmjut -> Wendy is xiofh.
+            3.  Need Tina is zmjut.
+            4.  Rule 52 says: If X is pdazq -> X is zmjut. So Need Tina is pdazq.
+            5.  Rule 17 says: If Tina is xiofh and Tina is qterf -> Tina is pdazq.
+            6.  So to get Tina is pdazq, I need Tina is xiofh AND Tina is qterf.
+            7.  To get Tina is xiofh, I need Rule 38 (Wendy not sfidp & Tina not sfidp -> Tina xiofh or Wendy sgxhi) OR Rule 95 (Tina zmjut -> Wendy xiofh - wait, this is Wendy, not Tina).
+            8.  Let's re-read Rule 38: "If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi." This gives a disjunction.
+            9.  Let's check if there are other ways to get "Tina is xiofh".
+            10. Let's check facts for "Tina is xiofh".
+                *   Scanning facts... I don't see "Tina is xiofh".
+            11. Let's check if there are other ways to get "Tina is pdazq".
+                *   Only Rule 17 concludes "Tina is pdazq".
+            12. Let's check if there are other ways to get "Tina is zmjut".
+                *   Rule 52 concludes "X is zmjut" if "X is pdazq".
+                *   Is there any other rule?
+                *   Rule 17 concludes "Tina is pdazq".
+            13. Let's check if there are other ways to get "Wendy is xiofh".
+                *   Rule 95: If Tina is zmjut -> Wendy is xiofh.
+                *   Rule 38: If Wendy is not sfidp and Tina is not sfidp -> ... or Wendy is sgxhi. (Doesn't conclude xiofh).
+                *   Are there any other rules?
+                *   Scanning...
+                *   Rule 17: ... then Tina is pdazq.
+                *   Rule 24: ... then Wendy is pdazq.
+                *   Rule 52: ... then X is zmjut.
+                *   Rule 61: If Wendy is zmjut, then Wendy is qterf.
+                *   Rule 95: If Tina is zmjut, then Wendy is xiofh.
+                *   Rule 38: ... then Tina is xiofh or Wendy is sgxhi.
+
+    *   **Let's trace the dependencies carefully.**
+        To prove "Wendy is nppmz" (Goal):
+        Need: "Wendy is not ftbji" (Fact 43 - OK) AND "Wendy is qterf".
+        To prove "Wendy is qterf":
+        Rule 61: Need "Wendy is zmjut".
+        To prove "Wendy is zmjut":
+        Rule 52: Need "Wendy is pdazq".
+        To prove "Wendy is pdazq":
+        Rule 24: Need "Tina is not ftbji" (Fact 46 - OK) AND "Wendy is xiofh".
+        To prove "Wendy is xiofh":
+        Rule 95: Need "Tina is zmjut".
+        To prove "Tina is zmjut":
+        Rule 52: Need "Tina is pdazq".
+        To prove "Tina is pdazq":
+        Rule 17: Need "Tina is xiofh" AND "Tina is qterf".
+
+        So we have a cycle involving "Tina is xiofh" and "Wendy is xiofh" and "Tina is zmjut" and "Wendy is zmjut" and "Tina is pdazq" and "Wendy is pdazq".
+        Specifically:
+        1. Need Wendy xiofh.
+        2. Rule 95: Need Tina zmjut.
+        3. Rule 52: Need Tina pdazq.
+        4. Rule 17: Need Tina xiofh AND Tina qterf.
+        5. We need Tina xiofh.
+            *   Rule 38: If Wendy not sfidp and Tina not sfidp -> Tina xiofh OR Wendy sgxhi.
+            *   If we can prove "Wendy is not sgxhi" and "Tina is not sgxhi" (Wait, the rule is "Tina is xiofh OR Wendy is sgxhi").
+            *   Actually, if the consequent is a disjunction, I can't just assume one side unless I know the other is false.
+            *   However, if I can derive "Tina is xiofh" from somewhere else, I don't need Rule 38.
+            *   Is there another way to get "Tina is xiofh"?
+            *   Scanning rules again...
+            *   Rule 38 is the only one with "Tina is xiofh" in the consequent.
+            *   So I must satisfy the antecedent of Rule 38 and hope the disjunction resolves to "Tina is xiofh".
+            *   Antecedent of Rule 38: "Wendy is not sfidp" AND "Tina is not sfidp".
+            *   Fact 50: **Wendy is not sfidp.** (OK).
+            *   Fact 58: **Tina is fmjpc.** (Does not say Tina is not sfidp).
+            *   I need to check if "Tina is not sfidp" is true.
+            *   Scanning facts for "Tina is sfidp" or "Tina is not sfidp".
+            *   I see "Wendy is not sfidp" (Fact 50).
+            *   I see "Tina is fmjpc" (Fact 58).
+            *   I see "Tina is not spljd" (Rule 33 antecedent).
+            *   I don't see a direct fact "Tina is not sfidp".
+            *   Let's check if "Tina is sfidp" is false.
+            *   Is there a fact "Tina is sfidp"? No.
+            *   Is there a rule that proves "Tina is not sfidp"?
+            *   Or is there a rule that implies "Tina is sfidp"?
+            *   Wait, usually in these logic puzzles, if a fact isn't stated or derived, it's not necessarily true. But for "If P then Q or R", if I want to prove Q, I can't just assume R is false.
+            *   However, let's look at the structure.
+            *   If I can't prove "Tina is not sfidp", I can't trigger Rule 38 fully to guarantee "Tina is xiofh".
+            *   Unless... is there another way to get "Tina is xiofh"?
+            *   Let's check Fact 53: Wendy is xwlta.
+            *   Fact 98: Tina is not xwlta.
+            *   Let's check Fact 56: Wendy is frgbe.
+            *   Let's check Fact 86: Tina is frgbe.
+            *   Let's check Fact 79: For any X, if Tina is not yqrah and X is frgbe, then X is okqgb.
+                *   Fact 70: Wendy is not yqrah.
+                *   Fact 86: Tina is frgbe.
+                *   Wait, the rule is "If Tina is not yqrah and X is frgbe".
+                *   Let's apply this to X = Wendy.
+                *   Wendy is not yqrah (Fact 70).
+                *   Wendy is frgbe (Fact 56).
+                *   So Wendy is okqgb.
+            *   Let's apply to X = Tina.
+                *   Tina is not yqrah (Need to check).
+                *   Tina is frgbe (Fact 86).
+                *   Fact 100: If Wendy is not sbiid, then Wendy is not rzpms or Tina is not yqrah.
+                    *   Fact 6: Tina is sbiid.
+                    *   Fact 101: Wendy is not sgxhi.
+                    *   I don't see "Wendy is not sbiid".
+                    *   Wait, let's check facts for "Wendy is sbiid".
+                    *   Rule 12: If Wendy is hdyjo, then Wendy is not sbiid or Tina is not sbiid.
+                    *   Fact 1: Tina is fnrkq.
+                    *   Fact 6: Tina is sbiid.
+                    *   Fact 100: If Wendy is not sbiid...
+                    *   I don't see "Wendy is not sbiid" as a fact.
+                    *   Let's check if we can derive it.
+                    *   Rule 100: If Wendy is not sbiid -> ...
+                    *   Doesn't help prove "Wendy is not sbiid".
+                    *   Wait, Fact 6 says "Tina is sbiid".
+                    *   Rule 12: If Wendy is hdyjo -> Wendy is not sbiid OR Tina is not sbiid.
+                    *   Since Tina IS sbiid (Fact 6), "Tina is not sbiid" is False.
+                    *   So if Wendy is hdyjo, then "Wendy is not sbiid" must be True.
+                    *   Do we know Wendy is hdyjo?
+                    *   Rule 87: If Wendy is fnrkq, then Wendy is hdyjo.
+                    *   Fact 1: Tina is fnrkq.
+                    *   Rule 41: If Tina is fnrkq and Tina is hdyjo, then Wendy is fnrkq.
+                    *   Does "Tina is fnrkq" imply "Wendy is fnrkq"? No.
+                    *   Fact 1: Tina is fnrkq.
+                    *   Fact 101: Wendy is not sgxhi.
+                    *   Is there a fact "Wendy is fnrkq"? No.
+                    *   Is there a fact "Wendy is hdyjo"? No.
+            *   Let's go back to "Tina is not yqrah".
+                *   Rule 100: If Wendy is not sbiid -> ... or Tina is not yqrah.
+                *   Rule 70: Wendy is not yqrah.
+                *   Fact 70 says "Wendy is not yqrah".
+                *   Rule 79: For any X, if Tina is not yqrah and X is frgbe, then X is okqgb.
+                *   This requires "Tina is not yqrah". We don't know that yet.
+                *   Fact 70 is about Wendy.
+                *   Let's check Fact 100 again. "If Wendy is not sbiid, then Wendy is not rzpms or Tina is not yqrah."
+                *   We don't know "Wendy is not sbiid".
+                *   Let's check if "Tina is yqrah" is false.
+                *   Rule 100 is the only one mentioning "Tina is not yqrah" in the consequent.
+                *   Is there a rule that proves "Tina is not yqrah"?
+                *   Rule 79 requires it.
+                *   Wait, look at Fact 90: "Wendy is not fmjpc".
+                *   Fact 58: "Tina is fmjpc".
+                *   Fact 26: "Wendy is not qillo".
+                *   Fact 14: "Tina is not bobbf".
+                *   Fact 93: "Tina is not bqnqf".
+                *   Fact 102: "Tina is not ihalf".
+                *   Fact 69: "Tina is not orxnk".
+                *   Fact 57: "Tina is not fiupv".
+                *   Fact 11: "Tina is not naxof".
+                *   Fact 36: "Tina is not lswbu".
+                *   Fact 39: "Wendy is not dctfu".
+                *   Fact 3: Rule "If X is not ctwvo, then X is lypmt".
+                *   Fact 85: "If Tina is mdsfx, then Tina is not ctwvo."
+                *   Fact 62: "Tina is mdsfx."
+                *   So Tina is not ctwvo.
+                *   From Fact 3: Since Tina is not ctwvo, Tina is lypmt.
+                *   Fact 25: "If Tina is qzdnn and Wendy is lypmt, then Tina is not bnqjx."
+                *   Fact 4: "Tina is qzdnn."
+                *   We derived "Tina is lypmt".
+                *   So "Tina is not bnqjx" is True.
+                *   Fact 28: "If Tina is not bnqjx, then Wendy is not ckzyq or Tina is not fmjpc."
+                *   We have "Tina is not bnqjx".
+                *   So "Wendy is not ckzyq OR Tina is not fmjpc".
+                *   Fact 58 says "Tina is fmjpc". So "Tina is not fmjpc" is False.
+                *   Therefore, "Wendy is not ckzyq" must be True.
+                *   So **Wendy is not ckzyq**.
+                *   Rule 60: "For any person X, if X is not ckzyq, then X is yxcbs or X is not tezzi."
+                *   Apply to X = Wendy.
+                *   Wendy is not ckzyq.
+                *   So "Wendy is yxcbs OR Wendy is not tezzi".
+                *   Fact 45: "Wendy is tezzi."
+                *   So "Wendy is not tezzi" is False.
+                *   Therefore, **Wendy is yxcbs**.
+                *   Rule 75: "If Wendy is yxcbs, then Wendy is not bnqjx."
+                *   So **Wendy is not bnqjx**.
+                *   Rule 34: "If Wendy is not bnqjx and Wendy is not fmjpc, then Tina is not fvdzx."
+                *   We have "Wendy is not bnqjx".
+                *   Fact 90: "Wendy is not fmjpc".
+                *   So **Tina is not fvdzx**.
+                *   Rule 42: "For any person X, if X is not fvdzx, then X is not byvbm or X is vofjb."
+                *   Apply to X = Tina.
+                *   Tina is not fvdzx.
+                *   So "Tina is not byvbm OR Tina is vofjb".
+                *   Fact 32: "Tina is byvbm."
+                *   So "Tina is not byvbm" is False.
+                *   Therefore, **Tina is vofjb**.
+                *   Rule 49: "If Tina is vofjb, then Tina is kceny."
+                *   So **Tina is kceny**.
+                *   Fact 82: "Wendy is kceny." (Consistent).
+                *   Rule 22: "For any X, if Wendy is qzdnn, then X is not byvbm or X is vofjb."
+                *   We don't know if Wendy is qzdnn.
+                *   Fact 8: "Wendy is djxwz."
+                *   Fact 48: "Wendy is msvpn."
+                *   Fact 10: "If Wendy is msvpn and Tina is not gqpjf, then Wendy is gebjy."
+                *   Fact 48: "Wendy is msvpn."
+                *   Need "Tina is not gqpjf".
+                *   Fact 31: "If Tina is nnxlv, then Tina is not gqpjf."
+                *   Fact 5: "Wendy is not nnxlv."
+                *   Fact 99: "If Tina is not aebzz, then Tina is nnxlv."
+                *   Rule 47: "If Wendy is not aebzz, then Wendy is not gqpjf or Wendy is nnxlv."
+                *   Fact 44: "If Wendy is not gqpjf, then Wendy is vilau."
+                *   Fact 57: "Tina is not fiupv."
+                *   Fact 21: "If Wendy is not jzdsz, then Wendy is not fiupv."
+                *   Fact 100: "If Wendy is not sbiid, then Wendy is not rzpms or Tina is not yqrah."
+                *   Let's check "Tina is not gqpjf".
+                *   Is it a fact? No.
+                *   Is it derivable?
+                *   Rule 31: If Tina is nnxlv -> Tina is not gqpjf.
+                *   Rule 99: If Tina is not aebzz -> Tina is nnxlv.
+                *   So if Tina is not aebzz -> Tina is not gqpjf.
+                *   Is "Tina is not aebzz" true?
+                *   Fact 93: "Tina is not bqnqf."
+                *   Rule 78: "For any X, if X is gebjy, then X is bqnqf or X is not aebzz."
+                *   To use this, I need "X is gebjy".
+                *   Rule 10: "If Wendy is msvpn and Tina is not gqpjf, then Wendy is gebjy."
+                *   Fact 48: "Wendy is msvpn."
+                *   So if "Tina is not gqpjf", then "Wendy is gebjy".
+                *   If "Wendy is gebjy", then "Wendy is bqnqf or Wendy is not aebzz."
+                *   Fact 90: "Wendy is not fmjpc."
+                *   Fact 58: "Tina is fmjpc."
+                *   Fact 93: "Tina is not bqnqf."
+                *   Let's check Fact 29: "If Tina is not bobbf, then Wendy is not bobbf."
+                *   Fact 14: "Tina is not bobbf." -> "Wendy is not bobbf."
+                *   Fact 68: "If Wendy is not bobbf, then Wendy is not iwxej."
+                *   So "Wendy is not iwxej".
+                *   Rule 74: "For any person X, if X is not iwxej, then X is not rtiyq or X is not ucxef."
+                *   Fact 96: "Wendy is ucxef."
+                *   So "Wendy is not ucxef" is False.
+                *   Therefore, "Wendy is not rtiyq" must be True.
+                *   Rule 63: "If Wendy is not rtiyq, then Tina is yhryc."
+                *   So **Tina is yhryc**.
+                *   Rule 66: "For any person X, if X is yhryc and X is not orxnk, then X is not spljd or X is not ouxvl."
+                *   Fact 69: "Tina is not orxnk."
+                *   We have "Tina is yhryc".
+                *   So "Tina is not spljd OR Tina is not ouxvl."
+                *   Fact 76: "Tina is ouxvl."
+                *   So "Tina is not ouxvl" is False.
+                *   Therefore, **Tina is not spljd**.
+                *   Rule 33: "If Tina is not spljd and Tina is msvpn, then Tina is not slbdq or Wendy is dctfu."
+                *   We have "Tina is not spljd".
+                *   Fact 9: "Tina is msvpn."
+                *   So "Tina is not slbdq OR Wendy is dctfu."
+                *   Fact 39: "Wendy is not dctfu."
+                *   So **Tina is not slbdq**.
+                *   Rule 23: "For any person X, if X is not slbdq, then X is djxwz."
+                *   Apply to X = Tina.
+                *   Tina is not slbdq.
+                *   So **Tina is djxwz**.
+                *   Rule 94: "If Wendy is djxwz and Tina is djxwz, then Tina is gebjy or Wendy is not spljd."
+                *   Fact 8: "Wendy is djxwz."
+                *   We derived "Tina is djxwz".
+                *   So "Tina is gebjy OR Wendy is not spljd."
+                *   We don't know if Wendy is not spljd (Fact 37 says "Wendy is spljd").
+                *   So "Wendy is not spljd" is False.
+                *   Therefore, **Tina is gebjy**.
+                *   Rule 78: "For any X, if X is gebjy, then X is bqnqf or X is not aebzz."
+                *   Apply to X = Tina.
+                *   Tina is gebjy.
+                *   So "Tina is bqnqf OR Tina is not aebzz."
+                *   Fact 93: "Tina is not bqnqf."
+                *   Therefore, **Tina is not aebzz**.
+                *   Rule 99: "If Tina is not aebzz, then Tina is nnxlv."
+                *   So **Tina is nnxlv**.
+                *   Rule 31: "If Tina is nnxlv, then Tina is not gqpjf."
+                *   So **Tina is not gqpjf**.
+                *   Rule 10: "If Wendy is msvpn and Tina is not gqpjf, then Wendy is gebjy."
+                *   Fact 48: "Wendy is msvpn."
+                *   We derived "Tina is not gqpjf".
+                *   So **Wendy is gebjy**.
+                *   Rule 78 (again): "For any X, if X is gebjy, then X is bqnqf or X is not aebzz."
+                *   Apply to X = Wendy.
+                *   Wendy is gebjy.
+                *   So "Wendy is bqnqf OR Wendy is not aebzz."
+                *   We don't know about Wendy's bqnqf status.
+                *   Let's check Fact 47: "If Wendy is not aebzz, then Wendy is not gqpjf or Wendy is nnxlv."
+                *   We don't know if Wendy is not aebzz.
+                *   Wait, I have "Wendy is gebjy".
+                *   Is there a fact "Wendy is bqnqf"? No.
+                *   Is there a fact "Wendy is not bqnqf"?
+                *   Rule 75: "If Wendy is yxcbs, then Wendy is not bnqjx."
+                *   Fact 45: "Wendy is tezzi."
+                *   Rule 60: "If X is not ckzyq, then X is yxcbs or X is not tezzi."
+                *   We derived "Wendy is not ckzyq" earlier.
+                *   So "Wendy is yxcbs or Wendy is not tezzi."
+                *   Fact 45: "Wendy is tezzi."
+                *   So "Wendy is not tezzi" is False.
+                *   So **Wendy is yxcbs**.
+                *   Rule 75: "If Wendy is yxcbs, then Wendy is not bnqjx."
+                *   So **Wendy is not bnqjx**.
+                *   Rule 34: "If Wendy is not bnqjx and Wendy is not fmjpc, then Tina is not fvdzx."
+                *   Fact 90: "Wendy is not fmjpc."
+                *   So **Tina is not fvdzx**.
+                *   Rule 42: "If X is not fvdzx, then X is not byvbm or X is vofjb."
+                *   Fact 32: "Tina is byvbm."
+                *   So **Tina is vofjb**.
+                *   Rule 49: "If Tina is vofjb, then Tina is kceny."
+                *   So **Tina is kceny**.
+                *   Fact 82: "Wendy is kceny."
+                *   Rule 22: "For any X, if Wendy is qzdnn, then X is not byvbm or X is vofjb."
+                *   Do we know Wendy is qzdnn?
+                *   Fact 4: "Tina is qzdnn."
+                *   Fact 48: "Wendy is msvpn."
+                *   Fact 53: "Wendy is xwlta."
+                *   Fact 55: "Tina is gnhva."
+                *   Fact 40: "Wendy is gnhva."
+                *   Rule 15: "If Tina is not nsbpv and Wendy is gnhva, then Wendy is jrycg or Tina is qillo."
+                *   Fact 55: "Tina is gnhva."
+                *   Need "Tina is not nsbpv".
+                *   Rule 67: "If Tina is gnhva, then Tina is not nsbpv."
+                *   Fact 55: "Tina is gnhva."
+                *   So **Tina is not nsbpv**.
+                *   Back to Rule 15: "If Tina is not nsbpv and Wendy is gnhva, then Wendy is jrycg or Tina is qillo."
+                *   So "Wendy is jrycg OR Tina is qillo."
+                *   Fact 2: "Tina is jrycg."
+                *   Fact 16: "If Tina is qillo and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo."
+                *   Rule 54: "If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo."
+                *   We don't know if Wendy is jrycg.
+                *   We know "Wendy is jrycg OR Tina is qillo".
+                *   If Tina is qillo, then (from Rule 16) "Wendy is not nsbpv or Wendy is qillo".
+                *   If Wendy is jrycg, then (from Rule 54) "Wendy is not nsbpv or Wendy is qillo".
+                *   So in either case, "Wendy is not nsbpv or Wendy is qillo".
+                *   This doesn't help much yet.
+                *   Let's check Rule 15 again.
+                *   We know "Tina is not nsbpv" and "Wendy is gnhva".
+                *   So "Wendy is jrycg or Tina is qillo".
+                *   Let's check Rule 7: "For any person X, if X is not pyfha, then X is sgxhi or X is not kacev."
+                *   Fact 92: "Tina is kacev."
+                *   So "X is not kacev" is False for X=Tina.
+                *   So if "Tina is not pyfha", then "Tina is sgxhi".
+                *   Rule 18: "If Tina is not xwlta and Wendy is not nsbpv, then Tina is not pyfha."
+                *   Fact 98: "Tina is not xwlta."
+                *   So if "Wendy is not nsbpv", then "Tina is not pyfha".
+                *   If "Tina is not pyfha", then "Tina is sgxhi" (from Rule 7).
+                *   So if "Wendy is not nsbpv", then "Tina is sgxhi".
+                *   Rule 89: "If Tina is sgxhi, then Tina is wwapu or Wendy is not xwlta."
+                *   Fact 98: "Tina is not xwlta" is True.
+                *   Wait, "Wendy is not xwlta" is NOT a fact. Fact 53 is "Wendy is xwlta".
+                *   So "Wendy is not xwlta" is False.
+                *   So if "Tina is sgxhi", then "Tina is wwapu".
+                *   Rule 88: "For any X, if X is wwapu, then X is not sfidp."
+                *   So if "Tina is wwapu", then "Tina is not sfidp".
+                *   Rule 38: "If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi."
+                *   Fact 50: "Wendy is not sfidp."
+                *   So if "Tina is not sfidp", then "Tina is xiofh or Wendy is sgxhi".
+                *   Let's chain this:
+                    1.  Assume "Wendy is not nsbpv".
+                    2.  Implies "Tina is not pyfha" (Rule 18).
+                    3.  Implies "Tina is sgxhi" (Rule 7, since Tina is kacev).
+                    4.  Implies "Tina is wwapu" (Rule 89, since Wendy is xwlta).
+                    5.  Implies "Tina is not sfidp" (Rule 88).
+                    6.  Implies "Tina is xiofh or Wendy is sgxhi" (Rule 38).
+                *   Now, do we have "Wendy is not nsbpv"?
+                *   From Rule 15: "Wendy is jrycg OR Tina is qillo".
+                *   We have Fact 2: "Tina is jrycg".
+                *   Rule 54: "If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo."
+                *   If "Wendy is jrycg", then "Wendy is not nsbpv or Wendy is qillo".
+                *   If "Tina is qillo" (from Rule 15), then Rule 16: "Wendy is not nsbpv or Wendy is qillo".
+                *   So in both cases of Rule 15, we get "Wendy is not nsbpv or Wendy is qillo".
+                *   This doesn't confirm "Wendy is not nsbpv".
+                *   However, look at Rule 15 again: "If Tina is not nsbpv and Wendy is gnhva, then Wendy is jrycg or Tina is qillo."
+                *   We know "Tina is not nsbpv" (Rule 67 + Fact 55).
+                *   We know "Wendy is gnhva" (Fact 40).
+                *   So "Wendy is jrycg OR Tina is qillo".
+                *   Look at Rule 54: "If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo."
+                *   Fact 2: "Tina is jrycg".
+                *   So if "Wendy is jrycg", then "Wendy is not nsbpv or Wendy is qillo".
+                *   If "Tina is qillo", then Rule 16: "Wendy is not nsbpv or Wendy is qillo".
+                *   So we have "Wendy is jrycg or Tina is qillo".
+                *   This implies "Wendy is not nsbpv or Wendy is qillo".
+                *   Does this help with "Wendy is not nsbpv"?
+                *   We need "Wendy is not nsbpv" to prove "Tina is xiofh" (via the chain above).
+                *   If "Wendy is qillo" is True, then "Wendy is not nsbpv" might be False.
+                *   Fact 26: "Wendy is not qillo."
+                *   So "Wendy is qillo" is False.
+                *   So from "Wendy is not nsbpv or Wendy is qillo", since "Wendy is qillo" is False, we must have **Wendy is not nsbpv**.
+                *   So the condition "Wendy is not nsbpv" is TRUE.
+                *   This confirms the chain:
+                    1.  Wendy is not nsbpv.
+                    2.  Tina is not pyfha (Rule 18).
+                    3.  Tina is sgxhi (Rule 7).
+                    4.  Tina is wwapu (Rule 89).
+                    5.  Tina is not sfidp (Rule 88).
+                    6.  Tina is xiofh or Wendy is sgxhi (Rule 38).
+                *   Now we need "Tina is xiofh".
+                *   We have "Tina is xiofh OR Wendy is sgxhi".
+                *   Is "Wendy is sgxhi" False?
+                *   Fact 101: "Wendy is not sgxhi."
+                *   So "Wendy is sgxhi" is False.
+                *   Therefore, **Tina is xiofh**.
+
+            *   **Back to the main goal:**
+                *   We needed "Tina is xiofh" to prove "Tina is pdazq" (Rule 17).
+                *   We have "Tina is xiofh".
+                *   We need "Tina is qterf".
+                *   Fact 72: **Tina is qterf.**
+                *   So both conditions for Rule 17 are met.
+                *   Therefore, **Tina is pdazq**.
+                *   Rule 52: "For any person X, if X is pdazq, then X is zmjut."
+                *   Apply to X = Tina.
+                *   Therefore, **Tina is zmjut**.
+                *   Rule 95: "If Tina is zmjut, then Wendy is xiofh."
+                *   Therefore, **Wendy is xiofh**.
+                *   Rule 24: "If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq."
+                *   Fact 46: "Tina is not ftbji."
+                *   We derived "Wendy is xiofh".
+                *   Therefore, **Wendy is pdazq**.
+                *   Rule 52 (again): "For any person X, if X is pdazq, then X is zmjut."
+                *   Apply to X = Wendy.
+                *   Therefore, **Wendy is zmjut**.
+                *   Rule 61: "If Wendy is zmjut, then Wendy is qterf."
+                *   Therefore, **Wendy is qterf**.
+                *   Rule 27: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz."
+                *   Fact 43: "Wendy is not ftbji."
+                *   We derived "Wendy is qterf".
+                *   Therefore, **Wendy is nppmz**.
+
+**5. Verification:**
+Let's double check the critical steps.
+1.  **Tina is not nsbpv**:
+    *   Fact 55: Tina is gnhva.
+    *   Rule 67: If Tina is gnhva -> Tina is not nsbpv.
+    *   **Tina is not nsbpv**. (Confirmed).
+2.  **Wendy is gnhva**:
+    *   Fact 40: Wendy is gnhva. (Confirmed).
+3.  **Wendy is jrycg or Tina is qillo**:
+    *   Rule 15: If Tina is not nsbpv and Wendy is gnhva -> Wendy is jrycg or Tina is qillo.
+    *   (Confirmed).
+4.  **Wendy is not qillo**:
+    *   Fact 26: Wendy is not qillo. (Confirmed).
+5.  **Wendy is not nsbpv**:
+    *   From (3) and (4), "Wendy is jrycg or False" -> "Wendy is jrycg".
+    *   Wait, Rule 15 gives "Wendy is jrycg or Tina is qillo".
+    *   We derived "Wendy is not nsbpv or Wendy is qillo" from Rule 54 and Rule 16.
+    *   Wait, I used Rule 15 to get "Wendy is jrycg or Tina is qillo".
+    *   I need "Wendy is not nsbpv".
+    *   Let's check the derivation again.
+    *   I used Rule 54: "If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo."
+    *   If "Wendy is jrycg", then "Wendy is not nsbpv or Wendy is qillo".
+    *   If "Tina is qillo" (from Rule 15), then Rule 16: "If Tina is qillo and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo."
+    *   So in both branches of Rule 15's consequent, we get "Wendy is not nsbpv or Wendy is qillo".
+    *   So we have "Wendy is not nsbpv or Wendy is qillo".
+    *   Fact 26: "Wendy is not qillo".
+    *   So **Wendy is not nsbpv**. (Confirmed).
+6.  **Tina is not pyfha**:
+    *   Rule 18: If Tina is not xwlta and Wendy is not nsbpv -> Tina is not pyfha.
+    *   Fact 98: Tina is not xwlta.
+    *   Derived: Wendy is not nsbpv.
+    *   **Tina is not pyfha**. (Confirmed).
+7.  **Tina is sgxhi**:
+    *   Rule 7: If X is not pyfha -> X is sgxhi or X is not kacev.
+    *   Apply to X = Tina.
+    *   Tina is not pyfha.
+    *   Fact 92: Tina is kacev. So "Tina is not kacev" is False.
+    *   So **Tina is sgxhi**. (Confirmed).
+8.  **Tina is wwapu**:
+    *   Rule 89: If Tina is sgxhi -> Tina is wwapu or Wendy is not xwlta.
+    *   Fact 53: Wendy is xwlta. So "Wendy is not xwlta" is False.
+    *   So **Tina is wwapu**. (Confirmed).
+9.  **Tina is not sfidp**:
+    *   Rule 88: If X is wwapu -> X is not sfidp.
+    *   Apply to X = Tina.
+    *   **Tina is not sfidp**. (Confirmed).
+10. **Tina is xiofh**:
+    *   Rule 38: If Wendy is not sfidp and Tina is not sfidp -> Tina is xiofh or Wendy is sgxhi.
+    *   Fact 50: Wendy is not sfidp.
+    *   Derived: Tina is not sfidp.
+    *   Fact 101: Wendy is not sgxhi.
+    *   So "Wendy is sgxhi" is False.
+    *   So **Tina is xiofh**. (Confirmed).
+11. **Tina is pdazq**:
+    *   Rule 17: If Tina is xiofh and Tina is qterf -> Tina is pdazq.
+    *   Derived: Tina is xiofh.
+    *   Fact 72: Tina is qterf.
+    *   **Tina is pdazq**. (Confirmed).
+12. **Tina is zmjut**:
+    *   Rule 52: If X is pdazq -> X is zmjut.
+    *   Apply to X = Tina.
+    *   **Tina is zmjut**. (Confirmed).
+13. **Wendy is xiofh**:
+    *   Rule 95: If Tina is zmjut -> Wendy is xiofh.
+    *   Derived: Tina is zmjut.
+    *   **Wendy is xiofh**. (Confirmed).
+14. **Wendy is pdazq**:
+    *   Rule 24: If Tina is not ftbji and Wendy is xiofh -> Wendy is pdazq.
+    *   Fact 46: Tina is not ftbji.
+    *   Derived: Wendy is xiofh.
+    *   **Wendy is pdazq**. (Confirmed).
+15. **Wendy is zmjut**:
+    *   Rule 52: If X is pdazq -> X is zmjut.
+    *   Apply to X = Wendy.
+    *   **Wendy is zmjut**. (Confirmed).
+16. **Wendy is qterf**:
+    *   Rule 61: If Wendy is zmjut -> Wendy is qterf.
+    *   Derived: Wendy is zmjut.
+    *   **Wendy is qterf**. (Confirmed).
+17. **Wendy is nppmz**:
+    *   Rule 27: If Wendy is not ftbji and Wendy is qterf -> Wendy is nppmz.
+    *   Fact 43: Wendy is not ftbji.
+    *   Derived: Wendy is qterf.
+    *   **Wendy is nppmz**. (Confirmed).
+
+The logic holds up. The statement is provable.
+
+
+“Rule 27: **If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.**”
+(restatement)
+<premises>
+<premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+“To prove "Wendy is nppmz", I need to prove:”
+(back step)
+<premises>
+<premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+<premise>Wendy is not ftbji.</premise>
+<premise>Wendy is qterf.</premise>
+</premises>
+<conclusion>Wendy is nppmz.</conclusion>
+
+“Fact 43: **Wendy is not ftbji.**”
+(restatement)
+<premises>
+<premise>Wendy is not ftbji.</premise>
+</premises>
+<conclusion>Wendy is not ftbji.</conclusion>
+
+“Fact 72: **Tina is qterf.** (Note: This is Tina, not Wendy).”
+(restatement)
+<premises>
+<premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is qterf.</conclusion>
+
+“I need to derive "Wendy is qterf" from other rules.”
+(back step)
+<premises>
+<premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+<premise>Wendy is not ftbji.</premise>
+<premise>Wendy is qterf.</premise>
+</premises>
+<conclusion>Wendy is nppmz.</conclusion>
+
+“Rule 61: **If Wendy is zmjut, then Wendy is qterf.**”
+(restatement)
+<premises>
+<premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+</premises>
+<conclusion>If Wendy is zmjut, then Wendy is qterf.</conclusion>
+
+“So, I need to prove "Wendy is zmjut".”
+(back step)
+<premises>
+<premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+<premise>Wendy is zmjut.</premise>
+</premises>
+<conclusion>Wendy is qterf.</conclusion>
+
+“**Sub-Goal: Prove Wendy is zmjut.**”
+(back step)
+<premises>
+<premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+<premise>Wendy is zmjut.</premise>
+</premises>
+<conclusion>Wendy is qterf.</conclusion>
+
+“Rule 52: **For any person X, if X is pdazq, then X is zmjut.**”
+(restatement)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+</premises>
+<conclusion>For any person X, if X is pdazq, then X is zmjut.</conclusion>
+
+“So, I need to prove "Wendy is pdazq" (since X can be Wendy).”
+(back step)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+<premise>Wendy is pdazq.</premise>
+</premises>
+<conclusion>Wendy is zmjut.</conclusion>
+
+“**Sub-Goal: Prove Wendy is pdazq.**”
+(back step)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+<premise>Wendy is pdazq.</premise>
+</premises>
+<conclusion>Wendy is zmjut.</conclusion>
+
+“Rule 17: If Tina is xiofh and Tina is qterf, then Tina is pdazq. (Conclusion is Tina, not Wendy).”
+(restatement)
+<premises>
+<premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+</premises>
+<conclusion>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</conclusion>
+
+“Rule 24: If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.”
+(restatement)
+<premises>
+<premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+</premises>
+<conclusion>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</conclusion>
+
+“So, I need to prove:”
+(back step)
+<premises>
+<premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+<premise>Tina is not ftbji.</premise>
+<premise>Wendy is xiofh.</premise>
+</premises>
+<conclusion>Wendy is pdazq.</conclusion>
+
+“Fact 46: **Tina is not ftbji.**”
+(restatement)
+<premises>
+<premise>Tina is not ftbji.</premise>
+</premises>
+<conclusion>Tina is not ftbji.</conclusion>
+
+“Fact 53: **Wendy is xwlta.** (Different).”
+(restatement)
+<premises>
+<premise>Wendy is xwlta.</premise>
+</premises>
+<conclusion>Wendy is xwlta.</conclusion>
+
+“Fact 98: **Tina is not xwlta.**”
+(restatement)
+<premises>
+<premise>Tina is not xwlta.</premise>
+</premises>
+<conclusion>Tina is not xwlta.</conclusion>
+
+“I need to derive "Wendy is xiofh".”
+(back step)
+<premises>
+<premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+<premise>Tina is not ftbji.</premise>
+<premise>Wendy is xiofh.</premise>
+</premises>
+<conclusion>Wendy is pdazq.</conclusion>
+
+“**Sub-Goal: Prove Wendy is xiofh.**”
+(back step)
+<premises>
+<premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+<premise>Tina is not ftbji.</premise>
+<premise>Wendy is xiofh.</premise>
+</premises>
+<conclusion>Wendy is pdazq.</conclusion>
+
+“Rule 5 is "Tina is qzdnn"”
+(restatement)
+<premises>
+<premise>Tina is qzdnn.</premise>
+</premises>
+<conclusion>Tina is qzdnn.</conclusion>
+
+“Rule 38: If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi. (Conclusion is disjunction).”
+(restatement)
+<premises>
+<premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+</premises>
+<conclusion>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+“Rule 95: If Tina is zmjut, then Wendy is xiofh.”
+(restatement)
+<premises>
+<premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+</premises>
+<conclusion>If Tina is zmjut, then Wendy is xiofh.</conclusion>
+
+“So, I need to prove "Tina is zmjut".”
+(back step)
+<premises>
+<premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+<premise>Tina is zmjut.</premise>
+</premises>
+<conclusion>Wendy is xiofh.</conclusion>
+
+“**Sub-Goal: Prove Tina is zmjut.**”
+(back step)
+<premises>
+<premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+<premise>Tina is zmjut.</premise>
+</premises>
+<conclusion>Wendy is xiofh.</conclusion>
+
+“Rule 52: For any person X, if X is pdazq, then X is zmjut. (This links pdazq -> zmjut).”
+(restatement)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+</premises>
+<conclusion>For any person X, if X is pdazq, then X is zmjut.</conclusion>
+
+“Let's check Rule 17 again: "If Tina is xiofh and Tina is qterf, then Tina is pdazq."”
+(restatement)
+<premises>
+<premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+</premises>
+<conclusion>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</conclusion>
+
+“So if I can prove "Tina is xiofh" and "Tina is qterf", I get "Tina is pdazq".”
+(back step)
+<premises>
+<premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+<premise>Tina is xiofh.</premise>
+<premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is pdazq.</conclusion>
+
+“If I have "Tina is pdazq", Rule 52 gives "Tina is zmjut".”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+<premise>Tina is pdazq.</premise>
+</premises>
+<conclusion>Tina is zmjut.</conclusion>
+
+“If I have "Tina is zmjut", Rule 95 gives "Wendy is xiofh".”
+(forward - rule application)
+<premises>
+<premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+<premise>Tina is zmjut.</premise>
+</premises>
+<conclusion>Wendy is xiofh.</conclusion>
+
+“"Tina is not ftbji" (Fact 46)”
+(restatement)
+<premises>
+<premise>Tina is not ftbji.</premise>
+</premises>
+<conclusion>Tina is not ftbji.</conclusion>
+
+“If I have "Wendy is xiofh", combined with "Tina is not ftbji" (Fact 46), Rule 24 gives "Wendy is pdazq".”
+(forward - rule application)
+<premises>
+<premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+<premise>Tina is not ftbji.</premise>
+<premise>Wendy is xiofh.</premise>
+</premises>
+<conclusion>Wendy is pdazq.</conclusion>
+
+“If I have "Wendy is pdazq", Rule 52 gives "Wendy is zmjut".”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+<premise>Wendy is pdazq.</premise>
+</premises>
+<conclusion>Wendy is zmjut.</conclusion>
+
+“If I have "Wendy is zmjut", Rule 61 gives "Wendy is qterf".”
+(forward - rule application)
+<premises>
+<premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+<premise>Wendy is zmjut.</premise>
+</premises>
+<conclusion>Wendy is qterf.</conclusion>
+
+“"Wendy is not ftbji" (Fact 43)”
+(restatement)
+<premises>
+<premise>Wendy is not ftbji.</premise>
+</premises>
+<conclusion>Wendy is not ftbji.</conclusion>
+
+“Combined with "Wendy is not ftbji" (Fact 43), Rule 27 gives "Wendy is nppmz".”
+(forward - rule application)
+<premises>
+<premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+<premise>Wendy is not ftbji.</premise>
+<premise>Wendy is qterf.</premise>
+</premises>
+<conclusion>Wendy is nppmz.</conclusion>
+
+“Need Wendy xiofh (for Rule 24).”
+(back step)
+<premises>
+<premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+<premise>Tina is not ftbji.</premise>
+<premise>Wendy is xiofh.</premise>
+</premises>
+<conclusion>Wendy is pdazq.</conclusion>
+
+“Rule 95 says: If Tina is zmjut -> Wendy is xiofh.”
+(restatement)
+<premises>
+<premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+</premises>
+<conclusion>If Tina is zmjut, then Wendy is xiofh.</conclusion>
+
+“Need Tina is zmjut.”
+(back step)
+<premises>
+<premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+<premise>Tina is zmjut.</premise>
+</premises>
+<conclusion>Wendy is xiofh.</conclusion>
+
+“Rule 52 says: If X is pdazq -> X is zmjut.”
+(restatement)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+</premises>
+<conclusion>For any person X, if X is pdazq, then X is zmjut.</conclusion>
+
+“So Need Tina is pdazq.”
+(back step)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+<premise>Tina is pdazq.</premise>
+</premises>
+<conclusion>Tina is zmjut.</conclusion>
+
+“Rule 17 says: If Tina is xiofh and Tina is qterf -> Tina is pdazq.”
+(restatement)
+<premises>
+<premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+</premises>
+<conclusion>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</conclusion>
+
+“So to get Tina is pdazq, I need Tina is xiofh AND Tina is qterf.”
+(back step)
+<premises>
+<premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+<premise>Tina is xiofh.</premise>
+<premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is pdazq.</conclusion>
+
+“Rule 38 (Wendy not sfidp & Tina not sfidp -> Tina xiofh or Wendy sgxhi)”
+(restatement)
+<premises>
+<premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+</premises>
+<conclusion>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+“Rule 95 (Tina zmjut -> Wendy xiofh”
+(restatement)
+<premises>
+<premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+</premises>
+<conclusion>If Tina is zmjut, then Wendy is xiofh.</conclusion>
+
+“Let's re-read Rule 38: "If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi." This gives a disjunction.”
+(restatement)
+<premises>
+<premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+</premises>
+<conclusion>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+“Rule 52 concludes "X is zmjut" if "X is pdazq".”
+(restatement)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+</premises>
+<conclusion>For any person X, if X is pdazq, then X is zmjut.</conclusion>
+
+“Rule 95: If Tina is zmjut -> Wendy is xiofh.”
+(restatement)
+<premises>
+<premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+</premises>
+<conclusion>If Tina is zmjut, then Wendy is xiofh.</conclusion>
+
+“Rule 61: If Wendy is zmjut, then Wendy is qterf.”
+(restatement)
+<premises>
+<premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+</premises>
+<conclusion>If Wendy is zmjut, then Wendy is qterf.</conclusion>
+
+“Rule 95: If Tina is zmjut, then Wendy is xiofh.”
+(restatement)
+<premises>
+<premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+</premises>
+<conclusion>If Tina is zmjut, then Wendy is xiofh.</conclusion>
+
+“"Wendy is not ftbji" (Fact 43 - OK)”
+(restatement)
+<premises>
+<premise>Wendy is not ftbji.</premise>
+</premises>
+<conclusion>Wendy is not ftbji.</conclusion>
+
+“Need: "Wendy is not ftbji" (Fact 43 - OK) AND "Wendy is qterf".”
+(back step)
+<premises>
+<premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+<premise>Wendy is not ftbji.</premise>
+<premise>Wendy is qterf.</premise>
+</premises>
+<conclusion>Wendy is nppmz.</conclusion>
+
+“Rule 61: Need "Wendy is zmjut".”
+(back step)
+<premises>
+<premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+<premise>Wendy is zmjut.</premise>
+</premises>
+<conclusion>Wendy is qterf.</conclusion>
+
+“Rule 52: Need "Wendy is pdazq".”
+(back step)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+<premise>Wendy is pdazq.</premise>
+</premises>
+<conclusion>Wendy is zmjut.</conclusion>
+
+“"Tina is not ftbji" (Fact 46 - OK)”
+(restatement)
+<premises>
+<premise>Tina is not ftbji.</premise>
+</premises>
+<conclusion>Tina is not ftbji.</conclusion>
+
+“Rule 24: Need "Tina is not ftbji" (Fact 46 - OK) AND "Wendy is xiofh".”
+(back step)
+<premises>
+<premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+<premise>Tina is not ftbji.</premise>
+<premise>Wendy is xiofh.</premise>
+</premises>
+<conclusion>Wendy is pdazq.</conclusion>
+
+“Rule 95: Need "Tina is zmjut".”
+(back step)
+<premises>
+<premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+<premise>Tina is zmjut.</premise>
+</premises>
+<conclusion>Wendy is xiofh.</conclusion>
+
+“Rule 52: Need "Tina is pdazq".”
+(back step)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+<premise>Tina is pdazq.</premise>
+</premises>
+<conclusion>Tina is zmjut.</conclusion>
+
+“Rule 17: Need "Tina is xiofh" AND "Tina is qterf".”
+(back step)
+<premises>
+<premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+<premise>Tina is xiofh.</premise>
+<premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is pdazq.</conclusion>
+
+“Need Wendy xiofh.”
+(back step)
+<premises>
+<premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+<premise>Tina is not ftbji.</premise>
+<premise>Wendy is xiofh.</premise>
+</premises>
+<conclusion>Wendy is pdazq.</conclusion>
+
+“Rule 95: Need Tina zmjut.”
+(back step)
+<premises>
+<premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+<premise>Tina is zmjut.</premise>
+</premises>
+<conclusion>Wendy is xiofh.</conclusion>
+
+“Rule 52: Need Tina pdazq.”
+(back step)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+<premise>Tina is pdazq.</premise>
+</premises>
+<conclusion>Tina is zmjut.</conclusion>
+
+“Rule 17: Need Tina xiofh AND Tina qterf.”
+(back step)
+<premises>
+<premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+<premise>Tina is xiofh.</premise>
+<premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is pdazq.</conclusion>
+
+“We need Tina xiofh.”
+(back step)
+<premises>
+<premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+<premise>Tina is xiofh.</premise>
+<premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is pdazq.</conclusion>
+
+“Rule 38: If Wendy not sfidp and Tina not sfidp -> Tina xiofh OR Wendy sgxhi.”
+(restatement)
+<premises>
+<premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+</premises>
+<conclusion>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+“Fact 50: **Wendy is not sfidp.** (OK).”
+(restatement)
+<premises>
+<premise>Wendy is not sfidp.</premise>
+</premises>
+<conclusion>Wendy is not sfidp.</conclusion>
+
+“Fact 58: **Tina is fmjpc.** (Does not say Tina is not sfidp).”
+(restatement)
+<premises>
+<premise>Tina is fmjpc.</premise>
+</premises>
+<conclusion>Tina is fmjpc.</conclusion>
+
+“I see "Wendy is not sfidp" (Fact 50).”
+(restatement)
+<premises>
+<premise>Wendy is not sfidp.</premise>
+</premises>
+<conclusion>Wendy is not sfidp.</conclusion>
+
+“I see "Tina is fmjpc" (Fact 58).”
+(restatement)
+<premises>
+<premise>Tina is fmjpc.</premise>
+</premises>
+<conclusion>Tina is fmjpc.</conclusion>
+
+“Let's check Fact 53: Wendy is xwlta.”
+(restatement)
+<premises>
+<premise>Wendy is xwlta.</premise>
+</premises>
+<conclusion>Wendy is xwlta.</conclusion>
+
+“Fact 98: Tina is not xwlta.”
+(restatement)
+<premises>
+<premise>Tina is not xwlta.</premise>
+</premises>
+<conclusion>Tina is not xwlta.</conclusion>
+
+“Let's check Fact 56: Wendy is frgbe.”
+(restatement)
+<premises>
+<premise>Wendy is frgbe.</premise>
+</premises>
+<conclusion>Wendy is frgbe.</conclusion>
+
+“Let's check Fact 86: Tina is frgbe.”
+(restatement)
+<premises>
+<premise>Tina is frgbe.</premise>
+</premises>
+<conclusion>Tina is frgbe.</conclusion>
+
+“Let's check Fact 79: For any X, if Tina is not yqrah and X is frgbe, then X is okqgb.”
+(restatement)
+<premises>
+<premise>For any X, if Tina is not yqrah and X is frgbe, then X is okqgb.</premise>
+</premises>
+<conclusion>For any X, if Tina is not yqrah and X is frgbe, then X is okqgb.</conclusion>
+
+“Fact 70: Wendy is not yqrah.”
+(restatement)
+<premises>
+<premise>Wendy is not yqrah.</premise>
+</premises>
+<conclusion>Wendy is not yqrah.</conclusion>
+
+“Fact 86: Tina is frgbe.”
+(restatement)
+<premises>
+<premise>Tina is frgbe.</premise>
+</premises>
+<conclusion>Tina is frgbe.</conclusion>
+
+“Wendy is not yqrah (Fact 70).”
+(restatement)
+<premises>
+<premise>Wendy is not yqrah.</premise>
+</premises>
+<conclusion>Wendy is not yqrah.</conclusion>
+
+“Wendy is frgbe (Fact 56).”
+(restatement)
+<premises>
+<premise>Wendy is frgbe.</premise>
+</premises>
+<conclusion>Wendy is frgbe.</conclusion>
+
+“So Wendy is okqgb.”
+(forward - rule application)
+<premises>
+<premise>For any X, if Tina is not yqrah and X is frgbe, then X is okqgb.</premise>
+<premise>Tina is not yqrah.</premise>
+<premise>Wendy is frgbe.</premise>
+</premises>
+<conclusion>Wendy is okqgb.</conclusion>
+
+“Tina is not yqrah (Need to check).”
+(back step)
+<premises>
+<premise>For any X, if Tina is not yqrah and X is frgbe, then X is okqgb.</premise>
+<premise>Tina is not yqrah.</premise>
+<premise>Tina is frgbe.</premise>
+</premises>
+<conclusion>Tina is okqgb.</conclusion>
+
+“Tina is frgbe (Fact 86).”
+(restatement)
+<premises>
+<premise>Tina is frgbe.</premise>
+</premises>
+<conclusion>Tina is frgbe.</conclusion>
+
+“Fact 100: If Wendy is not sbiid, then Wendy is not rzpms or Tina is not yqrah.”
+(restatement)
+<premises>
+<premise>If Wendy is not sbiid, then Wendy is not rzpms or Tina is not yqrah.</premise>
+</premises>
+<conclusion>If Wendy is not sbiid, then Wendy is not rzpms or Tina is not yqrah.</conclusion>
+
+“Fact 6: Tina is sbiid.”
+(restatement)
+<premises>
+<premise>Tina is sbiid.</premise>
+</premises>
+<conclusion>Tina is sbiid.</conclusion>
+
+“Fact 101: Wendy is not sgxhi.”
+(restatement)
+<premises>
+<premise>Wendy is not sgxhi.</premise>
+</premises>
+<conclusion>Wendy is not sgxhi.</conclusion>
+
+“Rule 12: If Wendy is hdyjo, then Wendy is not sbiid or Tina is not sbiid.”
+(restatement)
+<premises>
+<premise>If Wendy is hdyjo, then Wendy is not sbiid or Tina is not sbiid.</premise>
+</premises>
+<conclusion>If Wendy is hdyjo, then Wendy is not sbiid or Tina is not sbiid.</conclusion>
+
+“Fact 1: Tina is fnrkq.”
+(restatement)
+<premises>
+<premise>Tina is fnrkq.</premise>
+</premises>
+<conclusion>Tina is fnrkq.</conclusion>
+
+“Fact 6: Tina is sbiid.”
+(restatement)
+<premises>
+<premise>Tina is sbiid.</premise>
+</premises>
+<conclusion>Tina is sbiid.</conclusion>
+
+“Wait, Fact 6 says "Tina is sbiid".”
+(restatement)
+<premises>
+<premise>Tina is sbiid.</premise>
+</premises>
+<conclusion>Tina is sbiid.</conclusion>
+
+“Rule 12: If Wendy is hdyjo -> Wendy is not sbiid OR Tina is not sbiid.”
+(restatement)
+<premises>
+<premise>If Wendy is hdyjo, then Wendy is not sbiid or Tina is not sbiid.</premise>
+</premises>
+<conclusion>If Wendy is hdyjo, then Wendy is not sbiid or Tina is not sbiid.</conclusion>
+
+“Since Tina IS sbiid (Fact 6), "Tina is not sbiid" is False.”
+(restatement)
+<premises>
+<premise>Tina is sbiid.</premise>
+</premises>
+<conclusion>Tina is sbiid.</conclusion>
+
+“So if Wendy is hdyjo, then "Wendy is not sbiid" must be True.”
+(back step)
+<premises>
+<premise>If Wendy is hdyjo, then Wendy is not sbiid or Tina is not sbiid.</premise>
+<premise>Wendy is hdyjo.</premise>
+</premises>
+<conclusion>Wendy is not sbiid or Tina is not sbiid.</conclusion>
+
+“So if Wendy is hdyjo, then "Wendy is not sbiid" must be True.”
+(back step)
+<premises>
+<premise>Wendy is not sbiid or Tina is not sbiid.</premise>
+<premise>Tina is sbiid.</premise>
+</premises>
+<conclusion>Wendy is not sbiid.</conclusion>
+
+“Do we know Wendy is hdyjo?”
+(back step)
+<premises>
+<premise>If Wendy is hdyjo, then Wendy is not sbiid or Tina is not sbiid.</premise>
+<premise>Wendy is hdyjo.</premise>
+</premises>
+<conclusion>Wendy is not sbiid or Tina is not sbiid.</conclusion>
+
+“Rule 87: If Wendy is fnrkq, then Wendy is hdyjo.”
+(restatement)
+<premises>
+<premise>If Wendy is fnrkq, then Wendy is hdyjo.</premise>
+</premises>
+<conclusion>If Wendy is fnrkq, then Wendy is hdyjo.</conclusion>
+
+“Fact 1: Tina is fnrkq.”
+(restatement)
+<premises>
+<premise>Tina is fnrkq.</premise>
+</premises>
+<conclusion>Tina is fnrkq.</conclusion>
+
+“Rule 41: If Tina is fnrkq and Tina is hdyjo, then Wendy is fnrkq.”
+(back step — implicit dependency)
+<premises>
+<premise>If Wendy is fnrkq, then Wendy is hdyjo.</premise>
+<premise>Wendy is fnrkq.</premise>
+</premises>
+<conclusion>Wendy is hdyjo.</conclusion>
+
+“Rule 41: If Tina is fnrkq and Tina is hdyjo, then Wendy is fnrkq.”
+(restatement)
+<premises>
+<premise>If Tina is fnrkq and Tina is hdyjo, then Wendy is fnrkq.</premise>
+</premises>
+<conclusion>If Tina is fnrkq and Tina is hdyjo, then Wendy is fnrkq.</conclusion>
+
+“Fact 1: Tina is fnrkq.”
+(restatement)
+<premises>
+<premise>Tina is fnrkq.</premise>
+</premises>
+<conclusion>Tina is fnrkq.</conclusion>
+
+“Fact 101: Wendy is not sgxhi.”
+(restatement)
+<premises>
+<premise>Wendy is not sgxhi.</premise>
+</premises>
+<conclusion>Wendy is not sgxhi.</conclusion>
+
+“Rule 70: Wendy is not yqrah.”
+(restatement)
+<premises>
+<premise>Wendy is not yqrah.</premise>
+</premises>
+<conclusion>Wendy is not yqrah.</conclusion>
+
+“Fact 70 says "Wendy is not yqrah".”
+(restatement)
+<premises>
+<premise>Wendy is not yqrah.</premise>
+</premises>
+<conclusion>Wendy is not yqrah.</conclusion>
+
+“Rule 79: For any X, if Tina is not yqrah and X is frgbe, then X is okqgb.”
+(restatement)
+<premises>
+<premise>For any X, if Tina is not yqrah and X is frgbe, then X is okqgb.</premise>
+</premises>
+<conclusion>For any X, if Tina is not yqrah and X is frgbe, then X is okqgb.</conclusion>
+
+“This requires "Tina is not yqrah".”
+(back step)
+<premises>
+<premise>For any X, if Tina is not yqrah and X is frgbe, then X is okqgb.</premise>
+<premise>Tina is not yqrah.</premise>
+<premise>Tina is frgbe.</premise>
+</premises>
+<conclusion>Tina is okqgb.</conclusion>
+
+“Let's check Fact 100 again. "If Wendy is not sbiid, then Wendy is not rzpms or Tina is not yqrah."”
+(restatement)
+<premises>
+<premise>If Wendy is not sbiid, then Wendy is not rzpms or Tina is not yqrah.</premise>
+</premises>
+<conclusion>If Wendy is not sbiid, then Wendy is not rzpms or Tina is not yqrah.</conclusion>
+
+“Rule 79 requires it.”
+(back step)
+<premises>
+<premise>For any X, if Tina is not yqrah and X is frgbe, then X is okqgb.</premise>
+<premise>Tina is not yqrah.</premise>
+<premise>Tina is frgbe.</premise>
+</premises>
+<conclusion>Tina is okqgb.</conclusion>
+
+“Wait, look at Fact 90: "Wendy is not fmjpc".”
+(restatement)
+<premises>
+<premise>Wendy is not fmjpc.</premise>
+</premises>
+<conclusion>Wendy is not fmjpc.</conclusion>
+
+“Fact 58: "Tina is fmjpc".”
+(restatement)
+<premises>
+<premise>Tina is fmjpc.</premise>
+</premises>
+<conclusion>Tina is fmjpc.</conclusion>
+
+“Fact 26: "Wendy is not qillo".”
+(restatement)
+<premises>
+<premise>Wendy is not qillo.</premise>
+</premises>
+<conclusion>Wendy is not qillo.</conclusion>
+
+“Fact 14: "Tina is not bobbf".”
+(restatement)
+<premises>
+<premise>Tina is not bobbf.</premise>
+</premises>
+<conclusion>Tina is not bobbf.</conclusion>
+
+“Fact 93: "Tina is not bqnqf".”
+(restatement)
+<premises>
+<premise>Tina is not bqnqf.</premise>
+</premises>
+<conclusion>Tina is not bqnqf.</conclusion>
+
+“Fact 102: "Tina is not ihalf".”
+(restatement)
+<premises>
+<premise>Tina is not ihalf.</premise>
+</premises>
+<conclusion>Tina is not ihalf.</conclusion>
+
+“Fact 69: "Tina is not orxnk".”
+(restatement)
+<premises>
+<premise>Tina is not orxnk.</premise>
+</premises>
+<conclusion>Tina is not orxnk.</conclusion>
+
+“Fact 57: "Tina is not fiupv".”
+(restatement)
+<premises>
+<premise>Tina is not fiupv.</premise>
+</premises>
+<conclusion>Tina is not fiupv.</conclusion>
+
+“Fact 11: "Tina is not naxof".”
+(restatement)
+<premises>
+<premise>Tina is not naxof.</premise>
+</premises>
+<conclusion>Tina is not naxof.</conclusion>
+
+“Fact 36: "Tina is not lswbu".”
+(restatement)
+<premises>
+<premise>Tina is not lswbu.</premise>
+</premises>
+<conclusion>Tina is not lswbu.</conclusion>
+
+“Fact 39: "Wendy is not dctfu".”
+(restatement)
+<premises>
+<premise>Wendy is not dctfu.</premise>
+</premises>
+<conclusion>Wendy is not dctfu.</conclusion>
+
+“Fact 3: Rule "If X is not ctwvo, then X is lypmt".”
+(restatement)
+<premises>
+<premise>For any X, if X is not ctwvo, then X is lypmt.</premise>
+</premises>
+<conclusion>For any X, if X is not ctwvo, then X is lypmt.</conclusion>
+
+“Fact 85: "If Tina is mdsfx, then Tina is not ctwvo."”
+(restatement)
+<premises>
+<premise>If Tina is mdsfx, then Tina is not ctwvo.</premise>
+</premises>
+<conclusion>If Tina is mdsfx, then Tina is not ctwvo.</conclusion>
+
+“Fact 62: "Tina is mdsfx."”
+(restatement)
+<premises>
+<premise>Tina is mdsfx.</premise>
+</premises>
+<conclusion>Tina is mdsfx.</conclusion>
+
+“So Tina is not ctwvo.”
+(forward - rule application)
+<premises>
+<premise>If Tina is mdsfx, then Tina is not ctwvo.</premise>
+<premise>Tina is mdsfx.</premise>
+</premises>
+<conclusion>Tina is not ctwvo.</conclusion>
+
+“From Fact 3: Since Tina is not ctwvo, Tina is lypmt.”
+(forward - rule application)
+<premises>
+<premise>For any X, if X is not ctwvo, then X is lypmt.</premise>
+<premise>Tina is not ctwvo.</premise>
+</premises>
+<conclusion>Tina is lypmt.</conclusion>
+
+“Fact 25: "If Tina is qzdnn and Wendy is lypmt, then Tina is not bnqjx."”
+(restatement)
+<premises>
+<premise>If Tina is qzdnn and Wendy is lypmt, then Tina is not bnqjx.</premise>
+</premises>
+<conclusion>If Tina is qzdnn and Wendy is lypmt, then Tina is not bnqjx.</conclusion>
+
+“Fact 4: "Tina is qzdnn."”
+(restatement)
+<premises>
+<premise>Tina is qzdnn.</premise>
+</premises>
+<conclusion>Tina is qzdnn.</conclusion>
+
+“So "Tina is not bnqjx" is True.”
+(forward - rule application)
+<premises>
+<premise>If Tina is qzdnn and Wendy is lypmt, then Tina is not bnqjx.</premise>
+<premise>Tina is qzdnn.</premise>
+<premise>Wendy is lypmt.</premise>
+</premises>
+<conclusion>Tina is not bnqjx.</conclusion>
+
+“Fact 28: "If Tina is not bnqjx, then Wendy is not ckzyq or Tina is not fmjpc."”
+(restatement)
+<premises>
+<premise>If Tina is not bnqjx, then Wendy is not ckzyq or Tina is not fmjpc.</premise>
+</premises>
+<conclusion>If Tina is not bnqjx, then Wendy is not ckzyq or Tina is not fmjpc.</conclusion>
+
+“So "Wendy is not ckzyq OR Tina is not fmjpc".”
+(forward - rule application)
+<premises>
+<premise>If Tina is not bnqjx, then Wendy is not ckzyq or Tina is not fmjpc.</premise>
+<premise>Tina is not bnqjx.</premise>
+</premises>
+<conclusion>Wendy is not ckzyq or Tina is not fmjpc.</conclusion>
+
+“Fact 58 says "Tina is fmjpc".”
+(restatement)
+<premises>
+<premise>Tina is fmjpc.</premise>
+</premises>
+<conclusion>Tina is fmjpc.</conclusion>
+
+“Therefore, "Wendy is not ckzyq" must be True.”
+(disjunctive syllogism)
+<premises>
+<premise>Wendy is not ckzyq or Tina is not fmjpc.</premise>
+<premise>Tina is fmjpc.</premise>
+</premises>
+<conclusion>Wendy is not ckzyq.</conclusion>
+
+“So **Wendy is not ckzyq**.”
+(disjunctive syllogism)
+<premises>
+<premise>Wendy is not ckzyq or Tina is not fmjpc.</premise>
+<premise>Tina is fmjpc.</premise>
+</premises>
+<conclusion>Wendy is not ckzyq.</conclusion>
+
+“Rule 60: "For any person X, if X is not ckzyq, then X is yxcbs or X is not tezzi."”
+(restatement)
+<premises>
+<premise>For any person X, if X is not ckzyq, then X is yxcbs or X is not tezzi.</premise>
+</premises>
+<conclusion>For any person X, if X is not ckzyq, then X is yxcbs or X is not tezzi.</conclusion>
+
+“So "Wendy is yxcbs OR Wendy is not tezzi".”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is not ckzyq, then X is yxcbs or X is not tezzi.</premise>
+<premise>Wendy is not ckzyq.</premise>
+</premises>
+<conclusion>Wendy is yxcbs or Wendy is not tezzi.</conclusion>
+
+“Fact 45: "Wendy is tezzi."”
+(restatement)
+<premises>
+<premise>Wendy is tezzi.</premise>
+</premises>
+<conclusion>Wendy is tezzi.</conclusion>
+
+“Therefore, **Wendy is yxcbs**.”
+(disjunctive syllogism)
+<premises>
+<premise>Wendy is yxcbs or Wendy is not tezzi.</premise>
+<premise>Wendy is tezzi.</premise>
+</premises>
+<conclusion>Wendy is yxcbs.</conclusion>
+
+“Rule 75: "If Wendy is yxcbs, then Wendy is not bnqjx."”
+(restatement)
+<premises>
+<premise>If Wendy is yxcbs, then Wendy is not bnqjx.</premise>
+</premises>
+<conclusion>If Wendy is yxcbs, then Wendy is not bnqjx.</conclusion>
+
+“So **Wendy is not bnqjx**.”
+(forward - rule application)
+<premises>
+<premise>If Wendy is yxcbs, then Wendy is not bnqjx.</premise>
+<premise>Wendy is yxcbs.</premise>
+</premises>
+<conclusion>Wendy is not bnqjx.</conclusion>
+
+“Rule 34: "If Wendy is not bnqjx and Wendy is not fmjpc, then Tina is not fvdzx."”
+(restatement)
+<premises>
+<premise>If Wendy is not bnqjx and Wendy is not fmjpc, then Tina is not fvdzx.</premise>
+</premises>
+<conclusion>If Wendy is not bnqjx and Wendy is not fmjpc, then Tina is not fvdzx.</conclusion>
+
+“Fact 90: "Wendy is not fmjpc".”
+(restatement)
+<premises>
+<premise>Wendy is not fmjpc.</premise>
+</premises>
+<conclusion>Wendy is not fmjpc.</conclusion>
+
+“So **Tina is not fvdzx**.”
+(forward - rule application)
+<premises>
+<premise>If Wendy is not bnqjx and Wendy is not fmjpc, then Tina is not fvdzx.</premise>
+<premise>Wendy is not bnqjx.</premise>
+<premise>Wendy is not fmjpc.</premise>
+</premises>
+<conclusion>Tina is not fvdzx.</conclusion>
+
+“Rule 42: "For any person X, if X is not fvdzx, then X is not byvbm or X is vofjb."”
+(restatement)
+<premises>
+<premise>For any person X, if X is not fvdzx, then X is not byvbm or X is vofjb.</premise>
+</premises>
+<conclusion>For any person X, if X is not fvdzx, then X is not byvbm or X is vofjb.</conclusion>
+
+“So "Tina is not byvbm OR Tina is vofjb".”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is not fvdzx, then X is not byvbm or X is vofjb.</premise>
+<premise>Tina is not fvdzx.</premise>
+</premises>
+<conclusion>Tina is not byvbm or Tina is vofjb.</conclusion>
+
+“Fact 32: "Tina is byvbm."”
+(restatement)
+<premises>
+<premise>Tina is byvbm.</premise>
+</premises>
+<conclusion>Tina is byvbm.</conclusion>
+
+“Therefore, **Tina is vofjb**.”
+(disjunctive syllogism)
+<premises>
+<premise>Tina is not byvbm or Tina is vofjb.</premise>
+<premise>Tina is byvbm.</premise>
+</premises>
+<conclusion>Tina is vofjb.</conclusion>
+
+“Rule 49: "If Tina is vofjb, then Tina is kceny."”
+(restatement)
+<premises>
+<premise>If Tina is vofjb, then Tina is kceny.</premise>
+</premises>
+<conclusion>If Tina is vofjb, then Tina is kceny.</conclusion>
+
+“So **Tina is kceny**.”
+(forward - rule application)
+<premises>
+<premise>If Tina is vofjb, then Tina is kceny.</premise>
+<premise>Tina is vofjb.</premise>
+</premises>
+<conclusion>Tina is kceny.</conclusion>
+
+“Fact 82: "Wendy is kceny." (Consistent).”
+(restatement)
+<premises>
+<premise>Wendy is kceny.</premise>
+</premises>
+<conclusion>Wendy is kceny.</conclusion>
+
+“Rule 22: "For any X, if Wendy is qzdnn, then X is not byvbm or X is vofjb."”
+(restatement)
+<premises>
+<premise>For any X, if Wendy is qzdnn, then X is not byvbm or X is vofjb.</premise>
+</premises>
+<conclusion>For any X, if Wendy is qzdnn, then X is not byvbm or X is vofjb.</conclusion>
+
+“Fact 8: "Wendy is djxwz."”
+(restatement)
+<premises>
+<premise>Wendy is djxwz.</premise>
+</premises>
+<conclusion>Wendy is djxwz.</conclusion>
+
+“Fact 48: "Wendy is msvpn."”
+(restatement)
+<premises>
+<premise>Wendy is msvpn.</premise>
+</premises>
+<conclusion>Wendy is msvpn.</conclusion>
+
+“Fact 10: "If Wendy is msvpn and Tina is not gqpjf, then Wendy is gebjy."”
+(restatement)
+<premises>
+<premise>If Wendy is msvpn and Tina is not gqpjf, then Wendy is gebjy.</premise>
+</premises>
+<conclusion>If Wendy is msvpn and Tina is not gqpjf, then Wendy is gebjy.</conclusion>
+
+“Fact 48: "Wendy is msvpn."”
+(restatement)
+<premises>
+<premise>Wendy is msvpn.</premise>
+</premises>
+<conclusion>Wendy is msvpn.</conclusion>
+
+“Need "Tina is not gqpjf".”
+(back step)
+<premises>
+<premise>If Wendy is msvpn and Tina is not gqpjf, then Wendy is gebjy.</premise>
+<premise>Wendy is msvpn.</premise>
+<premise>Tina is not gqpjf.</premise>
+</premises>
+<conclusion>Wendy is gebjy.</conclusion>
+
+“Fact 31: "If Tina is nnxlv, then Tina is not gqpjf."”
+(restatement)
+<premises>
+<premise>If Tina is nnxlv, then Tina is not gqpjf.</premise>
+</premises>
+<conclusion>If Tina is nnxlv, then Tina is not gqpjf.</conclusion>
+
+“Fact 5: "Wendy is not nnxlv."”
+(restatement)
+<premises>
+<premise>Wendy is not nnxlv.</premise>
+</premises>
+<conclusion>Wendy is not nnxlv.</conclusion>
+
+“Fact 99: "If Tina is not aebzz, then Tina is nnxlv."”
+(restatement)
+<premises>
+<premise>If Tina is not aebzz, then Tina is nnxlv.</premise>
+</premises>
+<conclusion>If Tina is not aebzz, then Tina is nnxlv.</conclusion>
+
+“Rule 47: "If Wendy is not aebzz, then Wendy is not gqpjf or Wendy is nnxlv."”
+(restatement)
+<premises>
+<premise>If Wendy is not aebzz, then Wendy is not gqpjf or Wendy is nnxlv.</premise>
+</premises>
+<conclusion>If Wendy is not aebzz, then Wendy is not gqpjf or Wendy is nnxlv.</conclusion>
+
+“Fact 44: "If Wendy is not gqpjf, then Wendy is vilau."”
+(restatement)
+<premises>
+<premise>If Wendy is not gqpjf, then Wendy is vilau.</premise>
+</premises>
+<conclusion>If Wendy is not gqpjf, then Wendy is vilau.</conclusion>
+
+“Fact 57: "Tina is not fiupv."”
+(restatement)
+<premises>
+<premise>Tina is not fiupv.</premise>
+</premises>
+<conclusion>Tina is not fiupv.</conclusion>
+
+“Fact 21: "If Wendy is not jzdsz, then Wendy is not fiupv."”
+(restatement)
+<premises>
+<premise>If Wendy is not jzdsz, then Wendy is not fiupv.</premise>
+</premises>
+<conclusion>If Wendy is not jzdsz, then Wendy is not fiupv.</conclusion>
+
+“Fact 100: "If Wendy is not sbiid, then Wendy is not rzpms or Tina is not yqrah."”
+(restatement)
+<premises>
+<premise>If Wendy is not sbiid, then Wendy is not rzpms or Tina is not yqrah.</premise>
+</premises>
+<conclusion>If Wendy is not sbiid, then Wendy is not rzpms or Tina is not yqrah.</conclusion>
+
+“Rule 31: If Tina is nnxlv -> Tina is not gqpjf.”
+(restatement)
+<premises>
+<premise>If Tina is nnxlv, then Tina is not gqpjf.</premise>
+</premises>
+<conclusion>If Tina is nnxlv, then Tina is not gqpjf.</conclusion>
+
+“Rule 99: If Tina is not aebzz -> Tina is nnxlv.”
+(back step — implicit dependency)
+<premises>
+<premise>If Tina is nnxlv, then Tina is not gqpjf.</premise>
+<premise>Tina is nnxlv.</premise>
+</premises>
+<conclusion>Tina is not gqpjf.</conclusion>
+
+“Rule 99: If Tina is not aebzz -> Tina is nnxlv.”
+(restatement)
+<premises>
+<premise>If Tina is not aebzz, then Tina is nnxlv.</premise>
+</premises>
+<conclusion>If Tina is not aebzz, then Tina is nnxlv.</conclusion>
+
+“So if Tina is not aebzz -> Tina is not gqpjf.”
+(back step)
+<premises>
+<premise>If Tina is not aebzz, then Tina is nnxlv.</premise>
+<premise>Tina is not aebzz.</premise>
+</premises>
+<conclusion>Tina is nnxlv.</conclusion>
+
+“So if Tina is not aebzz -> Tina is not gqpjf.”
+(back step)
+<premises>
+<premise>If Tina is nnxlv, then Tina is not gqpjf.</premise>
+<premise>Tina is nnxlv.</premise>
+</premises>
+<conclusion>Tina is not gqpjf.</conclusion>
+
+“Fact 93: "Tina is not bqnqf."”
+(restatement)
+<premises>
+<premise>Tina is not bqnqf.</premise>
+</premises>
+<conclusion>Tina is not bqnqf.</conclusion>
+
+“Rule 78: "For any X, if X is gebjy, then X is bqnqf or X is not aebzz."”
+(restatement)
+<premises>
+<premise>For any X, if X is gebjy, then X is bqnqf or X is not aebzz.</premise>
+</premises>
+<conclusion>For any X, if X is gebjy, then X is bqnqf or X is not aebzz.</conclusion>
+
+“Rule 10: "If Wendy is msvpn and Tina is not gqpjf, then Wendy is gebjy."”
+(restatement)
+<premises>
+<premise>If Wendy is msvpn and Tina is not gqpjf, then Wendy is gebjy.</premise>
+</premises>
+<conclusion>If Wendy is msvpn and Tina is not gqpjf, then Wendy is gebjy.</conclusion>
+
+“Fact 48: "Wendy is msvpn."”
+(restatement)
+<premises>
+<premise>Wendy is msvpn.</premise>
+</premises>
+<conclusion>Wendy is msvpn.</conclusion>
+
+“So if "Tina is not gqpjf", then "Wendy is gebjy".”
+(back step)
+<premises>
+<premise>If Wendy is msvpn and Tina is not gqpjf, then Wendy is gebjy.</premise>
+<premise>Wendy is msvpn.</premise>
+<premise>Tina is not gqpjf.</premise>
+</premises>
+<conclusion>Wendy is gebjy.</conclusion>
+
+“If "Wendy is gebjy", then "Wendy is bqnqf or Wendy is not aebzz."”
+(universal quantifier instantiation)
+<premises>
+<premise>For any X, if X is gebjy, then X is bqnqf or X is not aebzz.</premise>
+</premises>
+<conclusion>If Wendy is gebjy, then Wendy is bqnqf or Wendy is not aebzz.</conclusion>
+
+“Fact 90: "Wendy is not fmjpc."”
+(restatement)
+<premises>
+<premise>Wendy is not fmjpc.</premise>
+</premises>
+<conclusion>Wendy is not fmjpc.</conclusion>
+
+“Fact 58: "Tina is fmjpc."”
+(restatement)
+<premises>
+<premise>Tina is fmjpc.</premise>
+</premises>
+<conclusion>Tina is fmjpc.</conclusion>
+
+“Fact 93: "Tina is not bqnqf."”
+(restatement)
+<premises>
+<premise>Tina is not bqnqf.</premise>
+</premises>
+<conclusion>Tina is not bqnqf.</conclusion>
+
+“Let's check Fact 29: "If Tina is not bobbf, then Wendy is not bobbf."”
+(restatement)
+<premises>
+<premise>If Tina is not bobbf, then Wendy is not bobbf.</premise>
+</premises>
+<conclusion>If Tina is not bobbf, then Wendy is not bobbf.</conclusion>
+
+“Fact 14: "Tina is not bobbf."”
+(restatement)
+<premises>
+<premise>Tina is not bobbf.</premise>
+</premises>
+<conclusion>Tina is not bobbf.</conclusion>
+
+“-> "Wendy is not bobbf."”
+(forward - rule application)
+<premises>
+<premise>If Tina is not bobbf, then Wendy is not bobbf.</premise>
+<premise>Tina is not bobbf.</premise>
+</premises>
+<conclusion>Wendy is not bobbf.</conclusion>
+
+“Fact 68: "If Wendy is not bobbf, then Wendy is not iwxej."”
+(restatement)
+<premises>
+<premise>If Wendy is not bobbf, then Wendy is not iwxej.</premise>
+</premises>
+<conclusion>If Wendy is not bobbf, then Wendy is not iwxej.</conclusion>
+
+“So "Wendy is not iwxej".”
+(forward - rule application)
+<premises>
+<premise>If Wendy is not bobbf, then Wendy is not iwxej.</premise>
+<premise>Wendy is not bobbf.</premise>
+</premises>
+<conclusion>Wendy is not iwxej.</conclusion>
+
+“Rule 74: "For any person X, if X is not iwxej, then X is not rtiyq or X is not ucxef."”
+(restatement)
+<premises>
+<premise>For any person X, if X is not iwxej, then X is not rtiyq or X is not ucxef.</premise>
+</premises>
+<conclusion>For any person X, if X is not iwxej, then X is not rtiyq or X is not ucxef.</conclusion>
+
+“Fact 96: "Wendy is ucxef."”
+(restatement)
+<premises>
+<premise>Wendy is ucxef.</premise>
+</premises>
+<conclusion>Wendy is ucxef.</conclusion>
+
+“Therefore, "Wendy is not rtiyq" must be True.”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is not iwxej, then X is not rtiyq or X is not ucxef.</premise>
+<premise>Wendy is not iwxej.</premise>
+</premises>
+<conclusion>Wendy is not rtiyq or Wendy is not ucxef.</conclusion>
+
+“Therefore, "Wendy is not rtiyq" must be True.”
+(disjunctive syllogism)
+<premises>
+<premise>Wendy is not rtiyq or Wendy is not ucxef.</premise>
+<premise>Wendy is ucxef.</premise>
+</premises>
+<conclusion>Wendy is not rtiyq.</conclusion>
+
+“Rule 63: "If Wendy is not rtiyq, then Tina is yhryc."”
+(restatement)
+<premises>
+<premise>If Wendy is not rtiyq, then Tina is yhryc.</premise>
+</premises>
+<conclusion>If Wendy is not rtiyq, then Tina is yhryc.</conclusion>
+
+“So **Tina is yhryc**.”
+(forward - rule application)
+<premises>
+<premise>If Wendy is not rtiyq, then Tina is yhryc.</premise>
+<premise>Wendy is not rtiyq.</premise>
+</premises>
+<conclusion>Tina is yhryc.</conclusion>
+
+“Rule 66: "For any person X, if X is yhryc and X is not orxnk, then X is not spljd or X is not ouxvl."”
+(restatement)
+<premises>
+<premise>For any person X, if X is yhryc and X is not orxnk, then X is not spljd or X is not ouxvl.</premise>
+</premises>
+<conclusion>For any person X, if X is yhryc and X is not orxnk, then X is not spljd or X is not ouxvl.</conclusion>
+
+“Fact 69: "Tina is not orxnk."”
+(restatement)
+<premises>
+<premise>Tina is not orxnk.</premise>
+</premises>
+<conclusion>Tina is not orxnk.</conclusion>
+
+“So "Tina is not spljd OR Tina is not ouxvl."”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is yhryc and X is not orxnk, then X is not spljd or X is not ouxvl.</premise>
+<premise>Tina is yhryc.</premise>
+<premise>Tina is not orxnk.</premise>
+</premises>
+<conclusion>Tina is not spljd or Tina is not ouxvl.</conclusion>
+
+“Fact 76: "Tina is ouxvl."”
+(restatement)
+<premises>
+<premise>Tina is ouxvl.</premise>
+</premises>
+<conclusion>Tina is ouxvl.</conclusion>
+
+“Therefore, **Tina is not spljd**.”
+(disjunctive syllogism)
+<premises>
+<premise>Tina is not spljd or Tina is not ouxvl.</premise>
+<premise>Tina is ouxvl.</premise>
+</premises>
+<conclusion>Tina is not spljd.</conclusion>
+
+“Rule 33: "If Tina is not spljd and Tina is msvpn, then Tina is not slbdq or Wendy is dctfu."”
+(restatement)
+<premises>
+<premise>If Tina is not spljd and Tina is msvpn, then Tina is not slbdq or Wendy is dctfu.</premise>
+</premises>
+<conclusion>If Tina is not spljd and Tina is msvpn, then Tina is not slbdq or Wendy is dctfu.</conclusion>
+
+“Fact 9: "Tina is msvpn."”
+(restatement)
+<premises>
+<premise>Tina is msvpn.</premise>
+</premises>
+<conclusion>Tina is msvpn.</conclusion>
+
+“So "Tina is not slbdq OR Wendy is dctfu."”
+(forward - rule application)
+<premises>
+<premise>If Tina is not spljd and Tina is msvpn, then Tina is not slbdq or Wendy is dctfu.</premise>
+<premise>Tina is not spljd.</premise>
+<premise>Tina is msvpn.</premise>
+</premises>
+<conclusion>Tina is not slbdq or Wendy is dctfu.</conclusion>
+
+“Fact 39: "Wendy is not dctfu."”
+(restatement)
+<premises>
+<premise>Wendy is not dctfu.</premise>
+</premises>
+<conclusion>Wendy is not dctfu.</conclusion>
+
+“So **Tina is not slbdq**.”
+(disjunctive syllogism)
+<premises>
+<premise>Tina is not slbdq or Wendy is dctfu.</premise>
+<premise>Wendy is not dctfu.</premise>
+</premises>
+<conclusion>Tina is not slbdq.</conclusion>
+
+“Rule 23: "For any person X, if X is not slbdq, then X is djxwz."”
+(restatement)
+<premises>
+<premise>For any person X, if X is not slbdq, then X is djxwz.</premise>
+</premises>
+<conclusion>For any person X, if X is not slbdq, then X is djxwz.</conclusion>
+
+“So **Tina is djxwz**.”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is not slbdq, then X is djxwz.</premise>
+<premise>Tina is not slbdq.</premise>
+</premises>
+<conclusion>Tina is djxwz.</conclusion>
+
+“Rule 94: "If Wendy is djxwz and Tina is djxwz, then Tina is gebjy or Wendy is not spljd."”
+(restatement)
+<premises>
+<premise>If Wendy is djxwz and Tina is djxwz, then Tina is gebjy or Wendy is not spljd.</premise>
+</premises>
+<conclusion>If Wendy is djxwz and Tina is djxwz, then Tina is gebjy or Wendy is not spljd.</conclusion>
+
+“Fact 8: "Wendy is djxwz."”
+(restatement)
+<premises>
+<premise>Wendy is djxwz.</premise>
+</premises>
+<conclusion>Wendy is djxwz.</conclusion>
+
+“So "Tina is gebjy OR Wendy is not spljd."”
+(forward - rule application)
+<premises>
+<premise>If Wendy is djxwz and Tina is djxwz, then Tina is gebjy or Wendy is not spljd.</premise>
+<premise>Wendy is djxwz.</premise>
+<premise>Tina is djxwz.</premise>
+</premises>
+<conclusion>Tina is gebjy or Wendy is not spljd.</conclusion>
+
+“Fact 37 says "Wendy is spljd"”
+(restatement)
+<premises>
+<premise>Wendy is spljd.</premise>
+</premises>
+<conclusion>Wendy is spljd.</conclusion>
+
+“Therefore, **Tina is gebjy**.”
+(disjunctive syllogism)
+<premises>
+<premise>Tina is gebjy or Wendy is not spljd.</premise>
+<premise>Wendy is spljd.</premise>
+</premises>
+<conclusion>Tina is gebjy.</conclusion>
+
+“Rule 78: "For any X, if X is gebjy, then X is bqnqf or X is not aebzz."”
+(restatement)
+<premises>
+<premise>For any X, if X is gebjy, then X is bqnqf or X is not aebzz.</premise>
+</premises>
+<conclusion>For any X, if X is gebjy, then X is bqnqf or X is not aebzz.</conclusion>
+
+“So "Tina is bqnqf OR Tina is not aebzz."”
+(forward - rule application)
+<premises>
+<premise>For any X, if X is gebjy, then X is bqnqf or X is not aebzz.</premise>
+<premise>Tina is gebjy.</premise>
+</premises>
+<conclusion>Tina is bqnqf or Tina is not aebzz.</conclusion>
+
+“Fact 93: "Tina is not bqnqf."”
+(restatement)
+<premises>
+<premise>Tina is not bqnqf.</premise>
+</premises>
+<conclusion>Tina is not bqnqf.</conclusion>
+
+“Therefore, **Tina is not aebzz**.”
+(disjunctive syllogism)
+<premises>
+<premise>Tina is bqnqf or Tina is not aebzz.</premise>
+<premise>Tina is not bqnqf.</premise>
+</premises>
+<conclusion>Tina is not aebzz.</conclusion>
+
+“Rule 99: "If Tina is not aebzz, then Tina is nnxlv."”
+(restatement)
+<premises>
+<premise>If Tina is not aebzz, then Tina is nnxlv.</premise>
+</premises>
+<conclusion>If Tina is not aebzz, then Tina is nnxlv.</conclusion>
+
+“So **Tina is nnxlv**.”
+(forward - rule application)
+<premises>
+<premise>If Tina is not aebzz, then Tina is nnxlv.</premise>
+<premise>Tina is not aebzz.</premise>
+</premises>
+<conclusion>Tina is nnxlv.</conclusion>
+
+“Rule 31: "If Tina is nnxlv, then Tina is not gqpjf."”
+(restatement)
+<premises>
+<premise>If Tina is nnxlv, then Tina is not gqpjf.</premise>
+</premises>
+<conclusion>If Tina is nnxlv, then Tina is not gqpjf.</conclusion>
+
+“So **Tina is not gqpjf**.”
+(forward - rule application)
+<premises>
+<premise>If Tina is nnxlv, then Tina is not gqpjf.</premise>
+<premise>Tina is nnxlv.</premise>
+</premises>
+<conclusion>Tina is not gqpjf.</conclusion>
+
+“Rule 10: "If Wendy is msvpn and Tina is not gqpjf, then Wendy is gebjy."”
+(restatement)
+<premises>
+<premise>If Wendy is msvpn and Tina is not gqpjf, then Wendy is gebjy.</premise>
+</premises>
+<conclusion>If Wendy is msvpn and Tina is not gqpjf, then Wendy is gebjy.</conclusion>
+
+“Fact 48: "Wendy is msvpn."”
+(restatement)
+<premises>
+<premise>Wendy is msvpn.</premise>
+</premises>
+<conclusion>Wendy is msvpn.</conclusion>
+
+“So **Wendy is gebjy**.”
+(forward - rule application)
+<premises>
+<premise>If Wendy is msvpn and Tina is not gqpjf, then Wendy is gebjy.</premise>
+<premise>Wendy is msvpn.</premise>
+<premise>Tina is not gqpjf.</premise>
+</premises>
+<conclusion>Wendy is gebjy.</conclusion>
+
+“Rule 78 (again): "For any X, if X is gebjy, then X is bqnqf or X is not aebzz."”
+(restatement)
+<premises>
+<premise>For any X, if X is gebjy, then X is bqnqf or X is not aebzz.</premise>
+</premises>
+<conclusion>For any X, if X is gebjy, then X is bqnqf or X is not aebzz.</conclusion>
+
+“So "Wendy is bqnqf OR Wendy is not aebzz."”
+(forward - rule application)
+<premises>
+<premise>For any X, if X is gebjy, then X is bqnqf or X is not aebzz.</premise>
+<premise>Wendy is gebjy.</premise>
+</premises>
+<conclusion>Wendy is bqnqf or Wendy is not aebzz.</conclusion>
+
+“Let's check Fact 47: "If Wendy is not aebzz, then Wendy is not gqpjf or Wendy is nnxlv."”
+(restatement)
+<premises>
+<premise>If Wendy is not aebzz, then Wendy is not gqpjf or Wendy is nnxlv.</premise>
+</premises>
+<conclusion>If Wendy is not aebzz, then Wendy is not gqpjf or Wendy is nnxlv.</conclusion>
+
+“Rule 75: "If Wendy is yxcbs, then Wendy is not bnqjx."”
+(restatement)
+<premises>
+<premise>If Wendy is yxcbs, then Wendy is not bnqjx.</premise>
+</premises>
+<conclusion>If Wendy is yxcbs, then Wendy is not bnqjx.</conclusion>
+
+“Fact 45: "Wendy is tezzi."”
+(restatement)
+<premises>
+<premise>Wendy is tezzi.</premise>
+</premises>
+<conclusion>Wendy is tezzi.</conclusion>
+
+“Rule 60: "If X is not ckzyq, then X is yxcbs or X is not tezzi."”
+(restatement)
+<premises>
+<premise>For any person X, if X is not ckzyq, then X is yxcbs or X is not tezzi.</premise>
+</premises>
+<conclusion>For any person X, if X is not ckzyq, then X is yxcbs or X is not tezzi.</conclusion>
+
+“So "Wendy is yxcbs or Wendy is not tezzi."”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is not ckzyq, then X is yxcbs or X is not tezzi.</premise>
+<premise>Wendy is not ckzyq.</premise>
+</premises>
+<conclusion>Wendy is yxcbs or Wendy is not tezzi.</conclusion>
+
+“Fact 45: "Wendy is tezzi."”
+(restatement)
+<premises>
+<premise>Wendy is tezzi.</premise>
+</premises>
+<conclusion>Wendy is tezzi.</conclusion>
+
+“So **Wendy is yxcbs**.”
+(disjunctive syllogism)
+<premises>
+<premise>Wendy is yxcbs or Wendy is not tezzi.</premise>
+<premise>Wendy is tezzi.</premise>
+</premises>
+<conclusion>Wendy is yxcbs.</conclusion>
+
+“Rule 75: "If Wendy is yxcbs, then Wendy is not bnqjx."”
+(restatement)
+<premises>
+<premise>If Wendy is yxcbs, then Wendy is not bnqjx.</premise>
+</premises>
+<conclusion>If Wendy is yxcbs, then Wendy is not bnqjx.</conclusion>
+
+“So **Wendy is not bnqjx**.”
+(forward - rule application)
+<premises>
+<premise>If Wendy is yxcbs, then Wendy is not bnqjx.</premise>
+<premise>Wendy is yxcbs.</premise>
+</premises>
+<conclusion>Wendy is not bnqjx.</conclusion>
+
+“Rule 34: "If Wendy is not bnqjx and Wendy is not fmjpc, then Tina is not fvdzx."”
+(restatement)
+<premises>
+<premise>If Wendy is not bnqjx and Wendy is not fmjpc, then Tina is not fvdzx.</premise>
+</premises>
+<conclusion>If Wendy is not bnqjx and Wendy is not fmjpc, then Tina is not fvdzx.</conclusion>
+
+“Fact 90: "Wendy is not fmjpc."”
+(restatement)
+<premises>
+<premise>Wendy is not fmjpc.</premise>
+</premises>
+<conclusion>Wendy is not fmjpc.</conclusion>
+
+“So **Tina is not fvdzx**.”
+(forward - rule application)
+<premises>
+<premise>If Wendy is not bnqjx and Wendy is not fmjpc, then Tina is not fvdzx.</premise>
+<premise>Wendy is not bnqjx.</premise>
+<premise>Wendy is not fmjpc.</premise>
+</premises>
+<conclusion>Tina is not fvdzx.</conclusion>
+
+“Rule 42: "If X is not fvdzx, then X is not byvbm or X is vofjb."”
+(restatement)
+<premises>
+<premise>For any person X, if X is not fvdzx, then X is not byvbm or X is vofjb.</premise>
+</premises>
+<conclusion>For any person X, if X is not fvdzx, then X is not byvbm or X is vofjb.</conclusion>
+
+“Fact 32: "Tina is byvbm."”
+(restatement)
+<premises>
+<premise>Tina is byvbm.</premise>
+</premises>
+<conclusion>Tina is byvbm.</conclusion>
+
+“So **Tina is vofjb**.”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is not fvdzx, then X is not byvbm or X is vofjb.</premise>
+<premise>Tina is not fvdzx.</premise>
+</premises>
+<conclusion>Tina is not byvbm or Tina is vofjb.</conclusion>
+
+“So **Tina is vofjb**.”
+(disjunctive syllogism)
+<premises>
+<premise>Tina is not byvbm or Tina is vofjb.</premise>
+<premise>Tina is byvbm.</premise>
+</premises>
+<conclusion>Tina is vofjb.</conclusion>
+
+“Rule 49: "If Tina is vofjb, then Tina is kceny."”
+(restatement)
+<premises>
+<premise>If Tina is vofjb, then Tina is kceny.</premise>
+</premises>
+<conclusion>If Tina is vofjb, then Tina is kceny.</conclusion>
+
+“So **Tina is kceny**.”
+(forward - rule application)
+<premises>
+<premise>If Tina is vofjb, then Tina is kceny.</premise>
+<premise>Tina is vofjb.</premise>
+</premises>
+<conclusion>Tina is kceny.</conclusion>
+
+“Fact 82: "Wendy is kceny."”
+(restatement)
+<premises>
+<premise>Wendy is kceny.</premise>
+</premises>
+<conclusion>Wendy is kceny.</conclusion>
+
+“Rule 22: "For any X, if Wendy is qzdnn, then X is not byvbm or X is vofjb."”
+(restatement)
+<premises>
+<premise>For any X, if Wendy is qzdnn, then X is not byvbm or X is vofjb.</premise>
+</premises>
+<conclusion>For any X, if Wendy is qzdnn, then X is not byvbm or X is vofjb.</conclusion>
+
+“Fact 4: "Tina is qzdnn."”
+(restatement)
+<premises>
+<premise>Tina is qzdnn.</premise>
+</premises>
+<conclusion>Tina is qzdnn.</conclusion>
+
+“Fact 48: "Wendy is msvpn."”
+(restatement)
+<premises>
+<premise>Wendy is msvpn.</premise>
+</premises>
+<conclusion>Wendy is msvpn.</conclusion>
+
+“Fact 53: "Wendy is xwlta."”
+(restatement)
+<premises>
+<premise>Wendy is xwlta.</premise>
+</premises>
+<conclusion>Wendy is xwlta.</conclusion>
+
+“Fact 55: "Tina is gnhva."”
+(restatement)
+<premises>
+<premise>Tina is gnhva.</premise>
+</premises>
+<conclusion>Tina is gnhva.</conclusion>
+
+“Fact 40: "Wendy is gnhva."”
+(restatement)
+<premises>
+<premise>Wendy is gnhva.</premise>
+</premises>
+<conclusion>Wendy is gnhva.</conclusion>
+
+“Rule 15: "If Tina is not nsbpv and Wendy is gnhva, then Wendy is jrycg or Tina is qillo."”
+(restatement)
+<premises>
+<premise>If Tina is not nsbpv and Wendy is gnhva, then Wendy is jrycg or Tina is qillo.</premise>
+</premises>
+<conclusion>If Tina is not nsbpv and Wendy is gnhva, then Wendy is jrycg or Tina is qillo.</conclusion>
+
+“Fact 55: "Tina is gnhva."”
+(restatement)
+<premises>
+<premise>Tina is gnhva.</premise>
+</premises>
+<conclusion>Tina is gnhva.</conclusion>
+
+“Need "Tina is not nsbpv".”
+(back step)
+<premises>
+<premise>If Tina is not nsbpv and Wendy is gnhva, then Wendy is jrycg or Tina is qillo.</premise>
+<premise>Tina is not nsbpv.</premise>
+<premise>Wendy is gnhva.</premise>
+</premises>
+<conclusion>Wendy is jrycg or Tina is qillo.</conclusion>
+
+“Rule 67: "If Tina is gnhva, then Tina is not nsbpv."”
+(restatement)
+<premises>
+<premise>If Tina is gnhva, then Tina is not nsbpv.</premise>
+</premises>
+<conclusion>If Tina is gnhva, then Tina is not nsbpv.</conclusion>
+
+“Fact 55: "Tina is gnhva."”
+(restatement)
+<premises>
+<premise>Tina is gnhva.</premise>
+</premises>
+<conclusion>Tina is gnhva.</conclusion>
+
+“So **Tina is not nsbpv**.”
+(forward - rule application)
+<premises>
+<premise>If Tina is gnhva, then Tina is not nsbpv.</premise>
+<premise>Tina is gnhva.</premise>
+</premises>
+<conclusion>Tina is not nsbpv.</conclusion>
+
+“Back to Rule 15: "If Tina is not nsbpv and Wendy is gnhva, then Wendy is jrycg or Tina is qillo."”
+(restatement)
+<premises>
+<premise>If Tina is not nsbpv and Wendy is gnhva, then Wendy is jrycg or Tina is qillo.</premise>
+</premises>
+<conclusion>If Tina is not nsbpv and Wendy is gnhva, then Wendy is jrycg or Tina is qillo.</conclusion>
+
+“So "Wendy is jrycg OR Tina is qillo."”
+(forward - rule application)
+<premises>
+<premise>If Tina is not nsbpv and Wendy is gnhva, then Wendy is jrycg or Tina is qillo.</premise>
+<premise>Tina is not nsbpv.</premise>
+<premise>Wendy is gnhva.</premise>
+</premises>
+<conclusion>Wendy is jrycg or Tina is qillo.</conclusion>
+
+“Fact 2: "Tina is jrycg."”
+(restatement)
+<premises>
+<premise>Tina is jrycg.</premise>
+</premises>
+<conclusion>Tina is jrycg.</conclusion>
+
+“Fact 16: "If Tina is qillo and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo."”
+(restatement)
+<premises>
+<premise>If Tina is qillo and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</premise>
+</premises>
+<conclusion>If Tina is qillo and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</conclusion>
+
+“Rule 54: "If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo."”
+(restatement)
+<premises>
+<premise>If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</premise>
+</premises>
+<conclusion>If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</conclusion>
+
+“If Tina is qillo, then (from Rule 16) "Wendy is not nsbpv or Wendy is qillo".”
+(forward - rule application)
+<premises>
+<premise>If Tina is qillo and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</premise>
+<premise>Tina is qillo.</premise>
+<premise>Tina is jrycg.</premise>
+</premises>
+<conclusion>Wendy is not nsbpv or Wendy is qillo.</conclusion>
+
+“If Wendy is jrycg, then (from Rule 54) "Wendy is not nsbpv or Wendy is qillo".”
+(forward - rule application)
+<premises>
+<premise>If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</premise>
+<premise>Wendy is jrycg.</premise>
+<premise>Tina is jrycg.</premise>
+</premises>
+<conclusion>Wendy is not nsbpv or Wendy is qillo.</conclusion>
+
+“So in either case, "Wendy is not nsbpv or Wendy is qillo".”
+(reasoning by cases)
+<premises>
+<premise>Wendy is jrycg or Tina is qillo.</premise>
+<premise>If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</premise>
+<premise>If Tina is qillo and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</premise>
+</premises>
+<conclusion>Wendy is not nsbpv or Wendy is qillo.</conclusion>
+
+“We know "Tina is not nsbpv" and "Wendy is gnhva".”
+(restatement)
+<premises>
+<premise>Wendy is gnhva.</premise>
+</premises>
+<conclusion>Wendy is gnhva.</conclusion>
+
+“So "Wendy is jrycg or Tina is qillo".”
+(forward - rule application)
+<premises>
+<premise>If Tina is not nsbpv and Wendy is gnhva, then Wendy is jrycg or Tina is qillo.</premise>
+<premise>Tina is not nsbpv.</premise>
+<premise>Wendy is gnhva.</premise>
+</premises>
+<conclusion>Wendy is jrycg or Tina is qillo.</conclusion>
+
+“Let's check Rule 7: "For any person X, if X is not pyfha, then X is sgxhi or X is not kacev."”
+(restatement)
+<premises>
+<premise>For any person X, if X is not pyfha, then X is sgxhi or X is not kacev.</premise>
+</premises>
+<conclusion>For any person X, if X is not pyfha, then X is sgxhi or X is not kacev.</conclusion>
+
+“Fact 92: "Tina is kacev."”
+(restatement)
+<premises>
+<premise>Tina is kacev.</premise>
+</premises>
+<conclusion>Tina is kacev.</conclusion>
+
+“So if "Tina is not pyfha", then "Tina is sgxhi".”
+(back step)
+<premises>
+<premise>For any person X, if X is not pyfha, then X is sgxhi or X is not kacev.</premise>
+<premise>Tina is not pyfha.</premise>
+</premises>
+<conclusion>Tina is sgxhi or Tina is not kacev.</conclusion>
+
+“So if "Tina is not pyfha", then "Tina is sgxhi".”
+(back step)
+<premises>
+<premise>Tina is sgxhi or Tina is not kacev.</premise>
+<premise>Tina is kacev.</premise>
+</premises>
+<conclusion>Tina is sgxhi.</conclusion>
+
+“Rule 18: "If Tina is not xwlta and Wendy is not nsbpv, then Tina is not pyfha."”
+(restatement)
+<premises>
+<premise>If Tina is not xwlta and Wendy is not nsbpv, then Tina is not pyfha.</premise>
+</premises>
+<conclusion>If Tina is not xwlta and Wendy is not nsbpv, then Tina is not pyfha.</conclusion>
+
+“Fact 98: "Tina is not xwlta."”
+(restatement)
+<premises>
+<premise>Tina is not xwlta.</premise>
+</premises>
+<conclusion>Tina is not xwlta.</conclusion>
+
+“So if "Wendy is not nsbpv", then "Tina is not pyfha".”
+(back step)
+<premises>
+<premise>If Tina is not xwlta and Wendy is not nsbpv, then Tina is not pyfha.</premise>
+<premise>Tina is not xwlta.</premise>
+<premise>Wendy is not nsbpv.</premise>
+</premises>
+<conclusion>Tina is not pyfha.</conclusion>
+
+“If "Tina is not pyfha", then "Tina is sgxhi" (from Rule 7).”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is not pyfha, then X is sgxhi or X is not kacev.</premise>
+<premise>Tina is not pyfha.</premise>
+</premises>
+<conclusion>Tina is sgxhi or Tina is not kacev.</conclusion>
+
+“If "Tina is not pyfha", then "Tina is sgxhi" (from Rule 7).”
+(disjunctive syllogism)
+<premises>
+<premise>Tina is sgxhi or Tina is not kacev.</premise>
+<premise>Tina is kacev.</premise>
+</premises>
+<conclusion>Tina is sgxhi.</conclusion>
+
+“So if "Wendy is not nsbpv", then "Tina is sgxhi".”
+(back step)
+<premises>
+<premise>If Tina is not xwlta and Wendy is not nsbpv, then Tina is not pyfha.</premise>
+<premise>Tina is not xwlta.</premise>
+<premise>Wendy is not nsbpv.</premise>
+</premises>
+<conclusion>Tina is not pyfha.</conclusion>
+
+“So if "Wendy is not nsbpv", then "Tina is sgxhi".”
+(back step)
+<premises>
+<premise>For any person X, if X is not pyfha, then X is sgxhi or X is not kacev.</premise>
+<premise>Tina is not pyfha.</premise>
+</premises>
+<conclusion>Tina is sgxhi or Tina is not kacev.</conclusion>
+
+“So if "Wendy is not nsbpv", then "Tina is sgxhi".”
+(back step)
+<premises>
+<premise>Tina is sgxhi or Tina is not kacev.</premise>
+<premise>Tina is kacev.</premise>
+</premises>
+<conclusion>Tina is sgxhi.</conclusion>
+
+“Rule 89: "If Tina is sgxhi, then Tina is wwapu or Wendy is not xwlta."”
+(restatement)
+<premises>
+<premise>If Tina is sgxhi, then Tina is wwapu or Wendy is not xwlta.</premise>
+</premises>
+<conclusion>If Tina is sgxhi, then Tina is wwapu or Wendy is not xwlta.</conclusion>
+
+“Fact 98: "Tina is not xwlta" is True.”
+(restatement)
+<premises>
+<premise>Tina is not xwlta.</premise>
+</premises>
+<conclusion>Tina is not xwlta.</conclusion>
+
+“Fact 53 is "Wendy is xwlta".”
+(restatement)
+<premises>
+<premise>Wendy is xwlta.</premise>
+</premises>
+<conclusion>Wendy is xwlta.</conclusion>
+
+“So if "Tina is sgxhi", then "Tina is wwapu".”
+(back step)
+<premises>
+<premise>If Tina is sgxhi, then Tina is wwapu or Wendy is not xwlta.</premise>
+<premise>Tina is sgxhi.</premise>
+</premises>
+<conclusion>Tina is wwapu or Wendy is not xwlta.</conclusion>
+
+“So if "Tina is sgxhi", then "Tina is wwapu".”
+(back step)
+<premises>
+<premise>Tina is wwapu or Wendy is not xwlta.</premise>
+<premise>Wendy is xwlta.</premise>
+</premises>
+<conclusion>Tina is wwapu.</conclusion>
+
+“Rule 88: "For any X, if X is wwapu, then X is not sfidp."”
+(restatement)
+<premises>
+<premise>For any X, if X is wwapu, then X is not sfidp.</premise>
+</premises>
+<conclusion>For any X, if X is wwapu, then X is not sfidp.</conclusion>
+
+“So if "Tina is wwapu", then "Tina is not sfidp".”
+(back step)
+<premises>
+<premise>For any X, if X is wwapu, then X is not sfidp.</premise>
+<premise>Tina is wwapu.</premise>
+</premises>
+<conclusion>Tina is not sfidp.</conclusion>
+
+“Rule 38: "If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi."”
+(restatement)
+<premises>
+<premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+</premises>
+<conclusion>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+“Fact 50: "Wendy is not sfidp."”
+(restatement)
+<premises>
+<premise>Wendy is not sfidp.</premise>
+</premises>
+<conclusion>Wendy is not sfidp.</conclusion>
+
+“So if "Tina is not sfidp", then "Tina is xiofh or Wendy is sgxhi".”
+(back step)
+<premises>
+<premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+<premise>Wendy is not sfidp.</premise>
+<premise>Tina is not sfidp.</premise>
+</premises>
+<conclusion>Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+“Implies "Tina is not pyfha" (Rule 18).”
+(forward - rule application)
+<premises>
+<premise>If Tina is not xwlta and Wendy is not nsbpv, then Tina is not pyfha.</premise>
+<premise>Tina is not xwlta.</premise>
+<premise>Wendy is not nsbpv.</premise>
+</premises>
+<conclusion>Tina is not pyfha.</conclusion>
+
+“Implies "Tina is sgxhi" (Rule 7, since Tina is kacev).”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is not pyfha, then X is sgxhi or X is not kacev.</premise>
+<premise>Tina is not pyfha.</premise>
+</premises>
+<conclusion>Tina is sgxhi or Tina is not kacev.</conclusion>
+
+“Implies "Tina is sgxhi" (Rule 7, since Tina is kacev).”
+(disjunctive syllogism)
+<premises>
+<premise>Tina is sgxhi or Tina is not kacev.</premise>
+<premise>Tina is kacev.</premise>
+</premises>
+<conclusion>Tina is sgxhi.</conclusion>
+
+“Implies "Tina is wwapu" (Rule 89, since Wendy is xwlta).”
+(forward - rule application)
+<premises>
+<premise>If Tina is sgxhi, then Tina is wwapu or Wendy is not xwlta.</premise>
+<premise>Tina is sgxhi.</premise>
+</premises>
+<conclusion>Tina is wwapu or Wendy is not xwlta.</conclusion>
+
+“Implies "Tina is wwapu" (Rule 89, since Wendy is xwlta).”
+(disjunctive syllogism)
+<premises>
+<premise>Tina is wwapu or Wendy is not xwlta.</premise>
+<premise>Wendy is xwlta.</premise>
+</premises>
+<conclusion>Tina is wwapu.</conclusion>
+
+“Implies "Tina is not sfidp" (Rule 88).”
+(forward - rule application)
+<premises>
+<premise>For any X, if X is wwapu, then X is not sfidp.</premise>
+<premise>Tina is wwapu.</premise>
+</premises>
+<conclusion>Tina is not sfidp.</conclusion>
+
+“Implies "Tina is xiofh or Wendy is sgxhi" (Rule 38).”
+(forward - rule application)
+<premises>
+<premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+<premise>Wendy is not sfidp.</premise>
+<premise>Tina is not sfidp.</premise>
+</premises>
+<conclusion>Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+“Now, do we have "Wendy is not nsbpv"?”
+(back step)
+<premises>
+<premise>If Tina is not xwlta and Wendy is not nsbpv, then Tina is not pyfha.</premise>
+<premise>Tina is not xwlta.</premise>
+<premise>Wendy is not nsbpv.</premise>
+</premises>
+<conclusion>Tina is not pyfha.</conclusion>
+
+“From Rule 15: "Wendy is jrycg OR Tina is qillo".”
+(forward - rule application)
+<premises>
+<premise>If Tina is not nsbpv and Wendy is gnhva, then Wendy is jrycg or Tina is qillo.</premise>
+<premise>Tina is not nsbpv.</premise>
+<premise>Wendy is gnhva.</premise>
+</premises>
+<conclusion>Wendy is jrycg or Tina is qillo.</conclusion>
+
+“We have Fact 2: "Tina is jrycg".”
+(restatement)
+<premises>
+<premise>Tina is jrycg.</premise>
+</premises>
+<conclusion>Tina is jrycg.</conclusion>
+
+“Rule 54: "If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo."”
+(restatement)
+<premises>
+<premise>If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</premise>
+</premises>
+<conclusion>If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</conclusion>
+
+“If "Wendy is jrycg", then "Wendy is not nsbpv or Wendy is qillo".”
+(forward - rule application)
+<premises>
+<premise>If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</premise>
+<premise>Wendy is jrycg.</premise>
+<premise>Tina is jrycg.</premise>
+</premises>
+<conclusion>Wendy is not nsbpv or Wendy is qillo.</conclusion>
+
+“If "Tina is qillo" (from Rule 15), then Rule 16: "Wendy is not nsbpv or Wendy is qillo".”
+(forward - rule application)
+<premises>
+<premise>If Tina is qillo and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</premise>
+<premise>Tina is qillo.</premise>
+<premise>Tina is jrycg.</premise>
+</premises>
+<conclusion>Wendy is not nsbpv or Wendy is qillo.</conclusion>
+
+“So in both cases of Rule 15, we get "Wendy is not nsbpv or Wendy is qillo".”
+(reasoning by cases)
+<premises>
+<premise>Wendy is jrycg or Tina is qillo.</premise>
+<premise>If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</premise>
+<premise>If Tina is qillo and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</premise>
+</premises>
+<conclusion>Wendy is not nsbpv or Wendy is qillo.</conclusion>
+
+“However, look at Rule 15 again: "If Tina is not nsbpv and Wendy is gnhva, then Wendy is jrycg or Tina is qillo."”
+(restatement)
+<premises>
+<premise>If Tina is not nsbpv and Wendy is gnhva, then Wendy is jrycg or Tina is qillo.</premise>
+</premises>
+<conclusion>If Tina is not nsbpv and Wendy is gnhva, then Wendy is jrycg or Tina is qillo.</conclusion>
+
+“We know "Wendy is gnhva" (Fact 40).”
+(restatement)
+<premises>
+<premise>Wendy is gnhva.</premise>
+</premises>
+<conclusion>Wendy is gnhva.</conclusion>
+
+“So "Wendy is jrycg OR Tina is qillo".”
+(forward - rule application)
+<premises>
+<premise>If Tina is not nsbpv and Wendy is gnhva, then Wendy is jrycg or Tina is qillo.</premise>
+<premise>Tina is not nsbpv.</premise>
+<premise>Wendy is gnhva.</premise>
+</premises>
+<conclusion>Wendy is jrycg or Tina is qillo.</conclusion>
+
+“Look at Rule 54: "If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo."”
+(restatement)
+<premises>
+<premise>If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</premise>
+</premises>
+<conclusion>If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</conclusion>
+
+“Fact 2: "Tina is jrycg".”
+(restatement)
+<premises>
+<premise>Tina is jrycg.</premise>
+</premises>
+<conclusion>Tina is jrycg.</conclusion>
+
+“So if "Wendy is jrycg", then "Wendy is not nsbpv or Wendy is qillo".”
+(forward - rule application)
+<premises>
+<premise>If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</premise>
+<premise>Wendy is jrycg.</premise>
+<premise>Tina is jrycg.</premise>
+</premises>
+<conclusion>Wendy is not nsbpv or Wendy is qillo.</conclusion>
+
+“If "Tina is qillo", then Rule 16: "Wendy is not nsbpv or Wendy is qillo".”
+(forward - rule application)
+<premises>
+<premise>If Tina is qillo and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</premise>
+<premise>Tina is qillo.</premise>
+<premise>Tina is jrycg.</premise>
+</premises>
+<conclusion>Wendy is not nsbpv or Wendy is qillo.</conclusion>
+
+“This implies "Wendy is not nsbpv or Wendy is qillo".”
+(reasoning by cases)
+<premises>
+<premise>Wendy is jrycg or Tina is qillo.</premise>
+<premise>If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</premise>
+<premise>If Tina is qillo and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</premise>
+</premises>
+<conclusion>Wendy is not nsbpv or Wendy is qillo.</conclusion>
+
+“We need "Wendy is not nsbpv" to prove "Tina is xiofh" (via the chain above).”
+(back step)
+<premises>
+<premise>If Tina is not xwlta and Wendy is not nsbpv, then Tina is not pyfha.</premise>
+<premise>Tina is not xwlta.</premise>
+<premise>Wendy is not nsbpv.</premise>
+</premises>
+<conclusion>Tina is not pyfha.</conclusion>
+
+“Fact 26: "Wendy is not qillo."”
+(restatement)
+<premises>
+<premise>Wendy is not qillo.</premise>
+</premises>
+<conclusion>Wendy is not qillo.</conclusion>
+
+“So from "Wendy is not nsbpv or Wendy is qillo", since "Wendy is qillo" is False, we must have **Wendy is not nsbpv**.”
+(disjunctive syllogism)
+<premises>
+<premise>Wendy is not nsbpv or Wendy is qillo.</premise>
+<premise>Wendy is not qillo.</premise>
+</premises>
+<conclusion>Wendy is not nsbpv.</conclusion>
+
+“So the condition "Wendy is not nsbpv" is TRUE.”
+(disjunctive syllogism)
+<premises>
+<premise>Wendy is not nsbpv or Wendy is qillo.</premise>
+<premise>Wendy is not qillo.</premise>
+</premises>
+<conclusion>Wendy is not nsbpv.</conclusion>
+
+“Tina is not pyfha (Rule 18).”
+(forward - rule application)
+<premises>
+<premise>If Tina is not xwlta and Wendy is not nsbpv, then Tina is not pyfha.</premise>
+<premise>Tina is not xwlta.</premise>
+<premise>Wendy is not nsbpv.</premise>
+</premises>
+<conclusion>Tina is not pyfha.</conclusion>
+
+“Tina is sgxhi (Rule 7).”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is not pyfha, then X is sgxhi or X is not kacev.</premise>
+<premise>Tina is not pyfha.</premise>
+</premises>
+<conclusion>Tina is sgxhi or Tina is not kacev.</conclusion>
+
+“Tina is sgxhi (Rule 7).”
+(disjunctive syllogism)
+<premises>
+<premise>Tina is sgxhi or Tina is not kacev.</premise>
+<premise>Tina is kacev.</premise>
+</premises>
+<conclusion>Tina is sgxhi.</conclusion>
+
+“Tina is wwapu (Rule 89).”
+(forward - rule application)
+<premises>
+<premise>If Tina is sgxhi, then Tina is wwapu or Wendy is not xwlta.</premise>
+<premise>Tina is sgxhi.</premise>
+</premises>
+<conclusion>Tina is wwapu or Wendy is not xwlta.</conclusion>
+
+“Tina is wwapu (Rule 89).”
+(disjunctive syllogism)
+<premises>
+<premise>Tina is wwapu or Wendy is not xwlta.</premise>
+<premise>Wendy is xwlta.</premise>
+</premises>
+<conclusion>Tina is wwapu.</conclusion>
+
+“Tina is not sfidp (Rule 88).”
+(forward - rule application)
+<premises>
+<premise>For any X, if X is wwapu, then X is not sfidp.</premise>
+<premise>Tina is wwapu.</premise>
+</premises>
+<conclusion>Tina is not sfidp.</conclusion>
+
+“Tina is xiofh or Wendy is sgxhi (Rule 38).”
+(forward - rule application)
+<premises>
+<premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+<premise>Wendy is not sfidp.</premise>
+<premise>Tina is not sfidp.</premise>
+</premises>
+<conclusion>Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+“Now we need "Tina is xiofh".”
+(back step)
+<premises>
+<premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+<premise>Tina is xiofh.</premise>
+<premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is pdazq.</conclusion>
+
+“Fact 101: "Wendy is not sgxhi."”
+(restatement)
+<premises>
+<premise>Wendy is not sgxhi.</premise>
+</premises>
+<conclusion>Wendy is not sgxhi.</conclusion>
+
+“Therefore, **Tina is xiofh**.”
+(disjunctive syllogism)
+<premises>
+<premise>Tina is xiofh or Wendy is sgxhi.</premise>
+<premise>Wendy is not sgxhi.</premise>
+</premises>
+<conclusion>Tina is xiofh.</conclusion>
+
+“We needed "Tina is xiofh" to prove "Tina is pdazq" (Rule 17).”
+(back step)
+<premises>
+<premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+<premise>Tina is xiofh.</premise>
+<premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is pdazq.</conclusion>
+
+“We need "Tina is qterf".”
+(back step)
+<premises>
+<premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+<premise>Tina is xiofh.</premise>
+<premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is pdazq.</conclusion>
+
+“Fact 72: **Tina is qterf.**”
+(restatement)
+<premises>
+<premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is qterf.</conclusion>
+
+“Therefore, **Tina is pdazq**.”
+(forward - rule application)
+<premises>
+<premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+<premise>Tina is xiofh.</premise>
+<premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is pdazq.</conclusion>
+
+“Rule 52: "For any person X, if X is pdazq, then X is zmjut."”
+(restatement)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+</premises>
+<conclusion>For any person X, if X is pdazq, then X is zmjut.</conclusion>
+
+“Therefore, **Tina is zmjut**.”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+<premise>Tina is pdazq.</premise>
+</premises>
+<conclusion>Tina is zmjut.</conclusion>
+
+“Rule 95: "If Tina is zmjut, then Wendy is xiofh."”
+(restatement)
+<premises>
+<premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+</premises>
+<conclusion>If Tina is zmjut, then Wendy is xiofh.</conclusion>
+
+“Therefore, **Wendy is xiofh**.”
+(forward - rule application)
+<premises>
+<premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+<premise>Tina is zmjut.</premise>
+</premises>
+<conclusion>Wendy is xiofh.</conclusion>
+
+“Rule 24: "If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq."”
+(restatement)
+<premises>
+<premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+</premises>
+<conclusion>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</conclusion>
+
+“Fact 46: "Tina is not ftbji."”
+(restatement)
+<premises>
+<premise>Tina is not ftbji.</premise>
+</premises>
+<conclusion>Tina is not ftbji.</conclusion>
+
+“Therefore, **Wendy is pdazq**.”
+(forward - rule application)
+<premises>
+<premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+<premise>Tina is not ftbji.</premise>
+<premise>Wendy is xiofh.</premise>
+</premises>
+<conclusion>Wendy is pdazq.</conclusion>
+
+“Rule 52 (again): "For any person X, if X is pdazq, then X is zmjut."”
+(restatement)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+</premises>
+<conclusion>For any person X, if X is pdazq, then X is zmjut.</conclusion>
+
+“Therefore, **Wendy is zmjut**.”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+<premise>Wendy is pdazq.</premise>
+</premises>
+<conclusion>Wendy is zmjut.</conclusion>
+
+“Rule 61: "If Wendy is zmjut, then Wendy is qterf."”
+(restatement)
+<premises>
+<premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+</premises>
+<conclusion>If Wendy is zmjut, then Wendy is qterf.</conclusion>
+
+“Therefore, **Wendy is qterf**.”
+(forward - rule application)
+<premises>
+<premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+<premise>Wendy is zmjut.</premise>
+</premises>
+<conclusion>Wendy is qterf.</conclusion>
+
+“Rule 27: "If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz."”
+(restatement)
+<premises>
+<premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+“Fact 43: "Wendy is not ftbji."”
+(restatement)
+<premises>
+<premise>Wendy is not ftbji.</premise>
+</premises>
+<conclusion>Wendy is not ftbji.</conclusion>
+
+“Therefore, **Wendy is nppmz**.”
+(forward - rule application)
+<premises>
+<premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+<premise>Wendy is not ftbji.</premise>
+<premise>Wendy is qterf.</premise>
+</premises>
+<conclusion>Wendy is nppmz.</conclusion>
+
+“Fact 55: Tina is gnhva.”
+(restatement)
+<premises>
+<premise>Tina is gnhva.</premise>
+</premises>
+<conclusion>Tina is gnhva.</conclusion>
+
+“Rule 67: If Tina is gnhva -> Tina is not nsbpv.”
+(restatement)
+<premises>
+<premise>If Tina is gnhva, then Tina is not nsbpv.</premise>
+</premises>
+<conclusion>If Tina is gnhva, then Tina is not nsbpv.</conclusion>
+
+“**Tina is not nsbpv**. (Confirmed).”
+(forward - rule application)
+<premises>
+<premise>If Tina is gnhva, then Tina is not nsbpv.</premise>
+<premise>Tina is gnhva.</premise>
+</premises>
+<conclusion>Tina is not nsbpv.</conclusion>
+
+“Fact 40: Wendy is gnhva. (Confirmed).”
+(restatement)
+<premises>
+<premise>Wendy is gnhva.</premise>
+</premises>
+<conclusion>Wendy is gnhva.</conclusion>
+
+“Rule 15: If Tina is not nsbpv and Wendy is gnhva -> Wendy is jrycg or Tina is qillo.”
+(restatement)
+<premises>
+<premise>If Tina is not nsbpv and Wendy is gnhva, then Wendy is jrycg or Tina is qillo.</premise>
+</premises>
+<conclusion>If Tina is not nsbpv and Wendy is gnhva, then Wendy is jrycg or Tina is qillo.</conclusion>
+
+“Fact 26: Wendy is not qillo. (Confirmed).”
+(restatement)
+<premises>
+<premise>Wendy is not qillo.</premise>
+</premises>
+<conclusion>Wendy is not qillo.</conclusion>
+
+“From (3) and (4), "Wendy is jrycg or False" -> "Wendy is jrycg".”
+(disjunctive syllogism)
+<premises>
+<premise>Wendy is jrycg or Tina is qillo.</premise>
+<premise>Wendy is not qillo.</premise>
+</premises>
+<conclusion>Wendy is jrycg.</conclusion>
+
+“Wait, Rule 15 gives "Wendy is jrycg or Tina is qillo".”
+(forward - rule application)
+<premises>
+<premise>If Tina is not nsbpv and Wendy is gnhva, then Wendy is jrycg or Tina is qillo.</premise>
+<premise>Tina is not nsbpv.</premise>
+<premise>Wendy is gnhva.</premise>
+</premises>
+<conclusion>Wendy is jrycg or Tina is qillo.</conclusion>
+
+“I need "Wendy is not nsbpv".”
+(back step)
+<premises>
+<premise>If Tina is not xwlta and Wendy is not nsbpv, then Tina is not pyfha.</premise>
+<premise>Tina is not xwlta.</premise>
+<premise>Wendy is not nsbpv.</premise>
+</premises>
+<conclusion>Tina is not pyfha.</conclusion>
+
+“I used Rule 54: "If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo."”
+(restatement)
+<premises>
+<premise>If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</premise>
+</premises>
+<conclusion>If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</conclusion>
+
+“If "Wendy is jrycg", then "Wendy is not nsbpv or Wendy is qillo".”
+(forward - rule application)
+<premises>
+<premise>If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</premise>
+<premise>Wendy is jrycg.</premise>
+<premise>Tina is jrycg.</premise>
+</premises>
+<conclusion>Wendy is not nsbpv or Wendy is qillo.</conclusion>
+
+“If "Tina is qillo" (from Rule 15), then Rule 16: "If Tina is qillo and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo."”
+(restatement)
+<premises>
+<premise>If Tina is qillo and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</premise>
+</premises>
+<conclusion>If Tina is qillo and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</conclusion>
+
+“If "Tina is qillo" (from Rule 15), then Rule 16: "If Tina is qillo and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo."”
+(forward - rule application)
+<premises>
+<premise>If Tina is qillo and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</premise>
+<premise>Tina is qillo.</premise>
+<premise>Tina is jrycg.</premise>
+</premises>
+<conclusion>Wendy is not nsbpv or Wendy is qillo.</conclusion>
+
+“So in both branches of Rule 15's consequent, we get "Wendy is not nsbpv or Wendy is qillo".”
+(reasoning by cases)
+<premises>
+<premise>Wendy is jrycg or Tina is qillo.</premise>
+<premise>If Wendy is jrycg and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</premise>
+<premise>If Tina is qillo and Tina is jrycg, then Wendy is not nsbpv or Wendy is qillo.</premise>
+</premises>
+<conclusion>Wendy is not nsbpv or Wendy is qillo.</conclusion>
+
+“Fact 26: "Wendy is not qillo".”
+(restatement)
+<premises>
+<premise>Wendy is not qillo.</premise>
+</premises>
+<conclusion>Wendy is not qillo.</conclusion>
+
+“So **Wendy is not nsbpv**. (Confirmed).”
+(disjunctive syllogism)
+<premises>
+<premise>Wendy is not nsbpv or Wendy is qillo.</premise>
+<premise>Wendy is not qillo.</premise>
+</premises>
+<conclusion>Wendy is not nsbpv.</conclusion>
+
+“Rule 18: If Tina is not xwlta and Wendy is not nsbpv -> Tina is not pyfha.”
+(restatement)
+<premises>
+<premise>If Tina is not xwlta and Wendy is not nsbpv, then Tina is not pyfha.</premise>
+</premises>
+<conclusion>If Tina is not xwlta and Wendy is not nsbpv, then Tina is not pyfha.</conclusion>
+
+“Fact 98: Tina is not xwlta.”
+(restatement)
+<premises>
+<premise>Tina is not xwlta.</premise>
+</premises>
+<conclusion>Tina is not xwlta.</conclusion>
+
+“**Tina is not pyfha**. (Confirmed).”
+(forward - rule application)
+<premises>
+<premise>If Tina is not xwlta and Wendy is not nsbpv, then Tina is not pyfha.</premise>
+<premise>Tina is not xwlta.</premise>
+<premise>Wendy is not nsbpv.</premise>
+</premises>
+<conclusion>Tina is not pyfha.</conclusion>
+
+“Rule 7: If X is not pyfha -> X is sgxhi or X is not kacev.”
+(restatement)
+<premises>
+<premise>For any person X, if X is not pyfha, then X is sgxhi or X is not kacev.</premise>
+</premises>
+<conclusion>For any person X, if X is not pyfha, then X is sgxhi or X is not kacev.</conclusion>
+
+“Fact 92: Tina is kacev.”
+(restatement)
+<premises>
+<premise>Tina is kacev.</premise>
+</premises>
+<conclusion>Tina is kacev.</conclusion>
+
+“So **Tina is sgxhi**. (Confirmed).”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is not pyfha, then X is sgxhi or X is not kacev.</premise>
+<premise>Tina is not pyfha.</premise>
+</premises>
+<conclusion>Tina is sgxhi or Tina is not kacev.</conclusion>
+
+“So **Tina is sgxhi**. (Confirmed).”
+(disjunctive syllogism)
+<premises>
+<premise>Tina is sgxhi or Tina is not kacev.</premise>
+<premise>Tina is kacev.</premise>
+</premises>
+<conclusion>Tina is sgxhi.</conclusion>
+
+“Rule 89: If Tina is sgxhi -> Tina is wwapu or Wendy is not xwlta.”
+(restatement)
+<premises>
+<premise>If Tina is sgxhi, then Tina is wwapu or Wendy is not xwlta.</premise>
+</premises>
+<conclusion>If Tina is sgxhi, then Tina is wwapu or Wendy is not xwlta.</conclusion>
+
+“Fact 53: Wendy is xwlta.”
+(restatement)
+<premises>
+<premise>Wendy is xwlta.</premise>
+</premises>
+<conclusion>Wendy is xwlta.</conclusion>
+
+“So **Tina is wwapu**. (Confirmed).”
+(forward - rule application)
+<premises>
+<premise>If Tina is sgxhi, then Tina is wwapu or Wendy is not xwlta.</premise>
+<premise>Tina is sgxhi.</premise>
+</premises>
+<conclusion>Tina is wwapu or Wendy is not xwlta.</conclusion>
+
+“So **Tina is wwapu**. (Confirmed).”
+(disjunctive syllogism)
+<premises>
+<premise>Tina is wwapu or Wendy is not xwlta.</premise>
+<premise>Wendy is xwlta.</premise>
+</premises>
+<conclusion>Tina is wwapu.</conclusion>
+
+“Rule 88: If X is wwapu -> X is not sfidp.”
+(restatement)
+<premises>
+<premise>For any X, if X is wwapu, then X is not sfidp.</premise>
+</premises>
+<conclusion>For any X, if X is wwapu, then X is not sfidp.</conclusion>
+
+“**Tina is not sfidp**. (Confirmed).”
+(forward - rule application)
+<premises>
+<premise>For any X, if X is wwapu, then X is not sfidp.</premise>
+<premise>Tina is wwapu.</premise>
+</premises>
+<conclusion>Tina is not sfidp.</conclusion>
+
+“Rule 38: If Wendy is not sfidp and Tina is not sfidp -> Tina is xiofh or Wendy is sgxhi.”
+(restatement)
+<premises>
+<premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+</premises>
+<conclusion>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+“Fact 50: Wendy is not sfidp.”
+(restatement)
+<premises>
+<premise>Wendy is not sfidp.</premise>
+</premises>
+<conclusion>Wendy is not sfidp.</conclusion>
+
+“Fact 101: Wendy is not sgxhi.”
+(restatement)
+<premises>
+<premise>Wendy is not sgxhi.</premise>
+</premises>
+<conclusion>Wendy is not sgxhi.</conclusion>
+
+“So **Tina is xiofh**. (Confirmed).”
+(forward - rule application)
+<premises>
+<premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+<premise>Wendy is not sfidp.</premise>
+<premise>Tina is not sfidp.</premise>
+</premises>
+<conclusion>Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+“So **Tina is xiofh**. (Confirmed).”
+(disjunctive syllogism)
+<premises>
+<premise>Tina is xiofh or Wendy is sgxhi.</premise>
+<premise>Wendy is not sgxhi.</premise>
+</premises>
+<conclusion>Tina is xiofh.</conclusion>
+
+“Rule 17: If Tina is xiofh and Tina is qterf -> Tina is pdazq.”
+(restatement)
+<premises>
+<premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+</premises>
+<conclusion>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</conclusion>
+
+“Fact 72: Tina is qterf.”
+(restatement)
+<premises>
+<premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is qterf.</conclusion>
+
+“**Tina is pdazq**. (Confirmed).”
+(forward - rule application)
+<premises>
+<premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+<premise>Tina is xiofh.</premise>
+<premise>Tina is qterf.</premise>
+</premises>
+<conclusion>Tina is pdazq.</conclusion>
+
+“Rule 52: If X is pdazq -> X is zmjut.”
+(restatement)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+</premises>
+<conclusion>For any person X, if X is pdazq, then X is zmjut.</conclusion>
+
+“**Tina is zmjut**. (Confirmed).”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+<premise>Tina is pdazq.</premise>
+</premises>
+<conclusion>Tina is zmjut.</conclusion>
+
+“Rule 95: If Tina is zmjut -> Wendy is xiofh.”
+(restatement)
+<premises>
+<premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+</premises>
+<conclusion>If Tina is zmjut, then Wendy is xiofh.</conclusion>
+
+“**Wendy is xiofh**. (Confirmed).”
+(forward - rule application)
+<premises>
+<premise>If Tina is zmjut, then Wendy is xiofh.</premise>
+<premise>Tina is zmjut.</premise>
+</premises>
+<conclusion>Wendy is xiofh.</conclusion>
+
+“Rule 24: If Tina is not ftbji and Wendy is xiofh -> Wendy is pdazq.”
+(restatement)
+<premises>
+<premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+</premises>
+<conclusion>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</conclusion>
+
+“Fact 46: Tina is not ftbji.”
+(restatement)
+<premises>
+<premise>Tina is not ftbji.</premise>
+</premises>
+<conclusion>Tina is not ftbji.</conclusion>
+
+“**Wendy is pdazq**. (Confirmed).”
+(forward - rule application)
+<premises>
+<premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+<premise>Tina is not ftbji.</premise>
+<premise>Wendy is xiofh.</premise>
+</premises>
+<conclusion>Wendy is pdazq.</conclusion>
+
+“Rule 52: If X is pdazq -> X is zmjut.”
+(restatement)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+</premises>
+<conclusion>For any person X, if X is pdazq, then X is zmjut.</conclusion>
+
+“**Wendy is zmjut**. (Confirmed).”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+<premise>Wendy is pdazq.</premise>
+</premises>
+<conclusion>Wendy is zmjut.</conclusion>
+
+“Rule 61: If Wendy is zmjut -> Wendy is qterf.”
+(restatement)
+<premises>
+<premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+</premises>
+<conclusion>If Wendy is zmjut, then Wendy is qterf.</conclusion>
+
+“**Wendy is qterf**. (Confirmed).”
+(forward - rule application)
+<premises>
+<premise>If Wendy is zmjut, then Wendy is qterf.</premise>
+<premise>Wendy is zmjut.</premise>
+</premises>
+<conclusion>Wendy is qterf.</conclusion>
+
+“Rule 27: If Wendy is not ftbji and Wendy is qterf -> Wendy is nppmz.”
+(restatement)
+<premises>
+<premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+</premises>
+<conclusion>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</conclusion>
+
+“Fact 43: Wendy is not ftbji.”
+(restatement)
+<premises>
+<premise>Wendy is not ftbji.</premise>
+</premises>
+<conclusion>Wendy is not ftbji.</conclusion>
+
+“**Wendy is nppmz**. (Confirmed).”
+(forward - rule application)
+<premises>
+<premise>If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.</premise>
+<premise>Wendy is not ftbji.</premise>
+<premise>Wendy is qterf.</premise>
+</premises>
+<conclusion>Wendy is nppmz.</conclusion>

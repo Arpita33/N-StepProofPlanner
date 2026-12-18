@@ -1,0 +1,1965 @@
+Entire reasoning trace:
+The user wants to determine if the statement "Jack is not cazor" is true based on a set of provided facts and rules.
+
+1.  **Analyze the Request:**
+    *   Input: A list of logical facts and implications involving names (Jack, Ulysses) and predicates (e.g., `xbrse`, `dqmtp`, `cazor`, etc.).
+    *   Target Statement: "Jack is not cazor".
+    *   Task: Determine if the target statement is logically derivable from the input. Output "yes" or "no".
+
+2.  **Scan the Input for Relevant Information:**
+    *   I need to look for rules that conclude `Jack is not cazor` or rules that lead to `Jack is cazor` (to negate it).
+    *   I need to check the current truth values of predicates related to Jack.
+
+    Let's extract the relevant facts and rules concerning `cazor`.
+
+    *   **Fact:** `If Jack is hhgsa, then Jack is not cazor.`
+    *   **Goal:** Prove `Jack is hhgsa` or find another path to `Jack is not cazor`.
+
+    Let's search for facts about `hhgsa`.
+    *   **Fact:** `If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`
+    *   **Fact:** `If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.` (Not directly about Jack being hhgsa).
+    *   **Fact:** `For any person X, if X is sqtkp and X is not quqfa, then X is hhgsa.` (This applies to Ulysses if Ulysses is sqtkp).
+
+    Let's check the status of `Jack is hhgsa`.
+    To prove `Jack is not cazor`, we need to prove `Jack is hhgsa`.
+    To prove `Jack is hhgsa`, we can use the rule: `If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`
+    This rule gives a disjunction: `(Jack is hhgsa) OR (Ulysses is not kntmy)`.
+    This is not sufficient to prove `Jack is hhgsa` directly unless we know `Ulysses is kntmy`.
+
+    Let's look for other ways to derive `Jack is hhgsa`.
+    There is a rule: `If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`
+    Is there a way to force `Jack is hhgsa`?
+    Maybe `Ulysses is kntmy` is true?
+    Let's check facts about `Ulysses is kntmy`.
+    *   **Fact:** `Ulysses is kntmy.` (Found near the end of the text).
+
+    Okay, let's trace this logic chain.
+    1.  **Fact:** `Ulysses is kntmy.`
+    2.  **Rule:** `If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`
+    3.  Since `Ulysses is kntmy` is true, `Ulysses is not kntmy` is false.
+    4.  Therefore, for the implication `If (Jack is not cmsvq and Jack is not kntmy) -> (Jack is hhgsa or False)` to hold, if the antecedent is true, the consequent must be true.
+        Actually, logic works differently.
+        Premise: `A -> (B or C)`.
+        We know `C` is false (because `Ulysses is kntmy`).
+        So `A -> B`.
+        So, if we can prove `A` (Jack is not cmsvq AND Jack is not kntmy), then we can prove `B` (Jack is hhgsa).
+    
+    Let's check `A`:
+    *   `Jack is not cmsvq`:
+        *   **Fact:** `Jack is not cmsvq.` (Found in the text).
+    *   `Jack is not kntmy`:
+        *   **Fact:** `For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.` (Irrelevant).
+        *   **Fact:** `Ulysses is kntmy.` (Already used).
+        *   **Fact:** `Jack is not kntmy.`? I need to check if this is explicitly stated or derivable.
+        *   Scanning for `Jack is not kntmy`.
+        *   There is no explicit fact "Jack is not kntmy".
+        *   There is a rule: `If Jack is not krfmk and Jack is lfbrn, then Jack is fyywl or Jack is ugztk.`
+        *   There is a rule: `If Jack is not ayvho and Jack is kmyjr, then Ulysses is not cgzpu or Ulysses is kmyjr.`
+        *   Let's check if `Jack is kntmy` is true or false.
+        *   **Fact:** `If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`
+        *   **Fact:** `Ulysses is kntmy.`
+        *   **Fact:** `Jack is not cmsvq.`
+        *   This doesn't prove `Jack is not kntmy`.
+        *   Is there a rule that proves `Jack is kntmy`?
+        *   Is there a rule that proves `Jack is not kntmy`?
+        *   Let's check the rule: `For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.`
+        *   Let's check the rule: `If Ulysses is not pagyq and Ulysses is eumbm, then Ulysses is mkntx.`
+        *   Let's search for `kntmy`.
+        *   `Ulysses is kntmy.` is a fact.
+        *   `If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`
+        *   If `Jack is kntmy` were true, the antecedent `Jack is not cmsvq and Jack is not kntmy` would be false, so the rule wouldn't trigger.
+        *   If `Jack is not kntmy` is true, and `Jack is not cmsvq` is true, then `Jack is hhgsa` must be true (since `Ulysses is not kntmy` is false).
+        *   If we can prove `Jack is hhgsa` another way, or if we can prove `Jack is not kntmy`...
+        *   Wait, I need to check if `Jack is not kntmy` is derivable.
+        *   Let's check the rule: `If Jack is not ayvho and Jack is kmyjr, then Ulysses is not cgzpu or Ulysses is kmyjr.`
+        *   Let's check the rule: `For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.`
+            *   Do we know `Jack is not fuhfb`?
+            *   Rule: `If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.`
+            *   Rule: `If Ulysses is not pivfr and Jack is eswqh, then Jack is lfbrn or Ulysses is vwide.`
+            *   Rule: `For any person X, if X is vsezf and X is ykcct, then X is not pagyq or X is not fynfv.`
+            *   Rule: `For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.`
+            *   Rule: `If Jack is not fduaa, then Jack is dcuop.`
+            *   Rule: `Jack is not fduaa.` (Found near end: `If Ulysses is not fduaa, then Jack is not fduaa.` ... `Ulysses is not fduaa`? Let's check).
+                *   Fact: `If Jack is umvwy, then Ulysses is not fduaa.`
+                *   Fact: `If Ulysses is not fduaa, then Jack is not fduaa.`
+                *   Fact: `Jack is umvwy.` (Found near end).
+                *   So `Ulysses is not fduaa`.
+                *   So `Jack is not fduaa`.
+                *   `If Jack is not fduaa, then Jack is dcuop.` -> `Jack is dcuop`.
+                *   `For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.` -> `Jack is not mbmpi or Jack is rnyce`.
+            *   Back to `Jack is not fuhfb`.
+                *   Is there a rule `If ... then Jack is not fuhfb`?
+                *   `If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.`
+                *   `If Ulysses is not pivfr and Jack is eswqh, then Jack is lfbrn or Ulysses is vwide.`
+                *   `If Ulysses is not pivfr and Jack is eswqh, then Jack is lfbrn or Ulysses is vwide.`
+                *   `If Jack is not pivfr, then Ulysses is fysgu or Jack is not xbrse.`
+                *   `Jack is not pivfr`?
+                    *   `If Ulysses is eswqh and Jack is fpsst, then Ulysses is not pivfr or Jack is uusap.`
+                    *   `Ulysses is eswqh.` (Found near end).
+                    *   `Jack is fpsst.` (Found near end).
+                    *   So `Ulysses is not pivfr or Jack is uusap`.
+                    *   `Jack is not uusap.` (Found near end).
+                    *   So `Ulysses is not pivfr`.
+                *   `Jack is eswqh.` (Found near end).
+                *   So `If Ulysses is not pivfr and Jack is eswqh` is True.
+                *   So `Jack is lfbrn or Ulysses is vwide`.
+                *   `Ulysses is vwide.` (Found near end).
+                *   So the disjunction is satisfied.
+                *   Does this help with `Jack is not fuhfb`? No.
+
+    Let's go back to `Jack is hhgsa`.
+    We have `If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`
+    We know `Ulysses is kntmy` (Fact). So `Ulysses is not kntmy` is False.
+    So if `Jack is not cmsvq` and `Jack is not kntmy` are both true, then `Jack is hhgsa` must be true.
+    We know `Jack is not cmsvq` (Fact).
+    We need `Jack is not kntmy`.
+    Is there any fact or rule that establishes `Jack is not kntmy`?
+    Scanning for `Jack is kntmy`.
+    *   `If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`
+    *   `Ulysses is kntmy.`
+    *   `For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.`
+    *   `If Jack is not krfmk and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.` (Wait, I saw this rule earlier, checking if it's exact).
+        *   Text: `If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`
+    *   Is there a rule `If Jack is ... then Jack is not kntmy`?
+    *   Is there a fact `Jack is not kntmy`?
+    *   Scanning the text for "Jack is not kntmy".
+    *   I don't see an explicit fact "Jack is not kntmy".
+    *   I don't see an explicit fact "Jack is kntmy".
+    *   However, `Ulysses is kntmy` is a fact.
+    
+    Let's check if `Jack is hhgsa` can be derived directly.
+    *   `If Jack is hhgsa, then Jack is not cazor.`
+    *   So if we prove `Jack is hhgsa`, we are done.
+    
+    Is there another path to `Jack is hhgsa`?
+    *   `For any person X, if X is sqtkp and X is not quqfa, then X is hhgsa.`
+        *   If `Jack is sqtkp` and `Jack is not quqfa`, then `Jack is hhgsa`.
+        *   Do we know `Jack is sqtkp`?
+            *   `If Ulysses is fyuxj and Jack is not mbmpi, then Ulysses is sqtkp.` (Gives Ulysses).
+            *   `If Ulysses is not mbmpi, then Jack is gmnff.`
+            *   `If Jack is gmnff, then Ulysses is umvwy or Jack is sdtfw.`
+            *   `Jack is sdtfw`? No, `Jack is not sdtfw`.
+            *   `Ulysses is umvwy`?
+                *   `If Jack is not uzduh and Jack is not kpfjq, then X is bjlym.`
+                *   `For any person X, if X is not uzduh and X is not kpfjq, then X is bjlym.`
+                *   `If Jack is bjlym, then Jack is umvwy.`
+                *   `Jack is not uzduh.` (Found near end).
+                *   `Jack is not kpfjq`?
+                    *   `If Ulysses is umvwy, then Jack is not kpfjq.`
+                    *   Do we know `Ulysses is umvwy`?
+                    *   `If Jack is gmnff, then Ulysses is umvwy or Jack is sdtfw.`
+                    *   `If Ulysses is not mbmpi, then Jack is gmnff.`
+                    *   `Ulysses is not mbmpi`?
+                        *   `If Ulysses is fvwide...`
+                        *   `If Jack is atxva and Ulysses is sdtfw, then Ulysses is dcuop or Ulysses is atxva.`
+                        *   `If Ulysses is not fduaa, then Jack is not fduaa.`
+                        *   `If Ulysses is not mbmpi, then Jack is gmnff.`
+                        *   `For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.`
+                        *   `Jack is dcuop` (Derived earlier).
+                        *   So `Jack is not mbmpi or Jack is rnyce`.
+                        *   `Jack is not rnyce.` (Found near end).
+                        *   So `Jack is not mbmpi`.
+                        *   `If Ulysses is not mbmpi, then Jack is gmnff.` -> `Jack is gmnff`.
+                        *   `If Jack is gmnff, then Ulysses is umvwy or Jack is sdtfw.`
+                        *   `Jack is not sdtfw.` (Fact).
+                        *   So `Ulysses is umvwy`.
+                        *   `If Ulysses is umvwy, then Jack is not kpfjq.` -> `Jack is not kpfjq`.
+                        *   `Jack is not uzduh.` (Fact).
+                        *   `For any person X, if X is not uzduh and X is not kpfjq, then X is bjlym.` -> `Jack is bjlym`.
+                        *   `If Jack is bjlym, then Jack is umvwy.` -> `Jack is umvwy`.
+                        *   `If Jack is umvwy, then Ulysses is not fduaa.` -> `Ulysses is not fduaa`.
+                        *   `If Ulysses is not fduaa, then Jack is not fduaa.` -> `Jack is not fduaa`.
+                        *   `If Jack is not fduaa, then Jack is dcuop.` -> `Jack is dcuop`.
+                        *   `For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.` -> `Jack is not mbmpi or Jack is rnyce`.
+                        *   `Jack is not rnyce.` (Fact).
+                        *   So `Jack is not mbmpi`. (Consistent).
+                        *   `If Ulysses is not mbmpi, then Jack is gmnff.` (Consistent).
+    
+    Back to `Jack is hhgsa`.
+    Is `Jack is sqtkp` true?
+    *   `If Ulysses is fyuxj and Jack is not mbmpi, then Ulysses is sqtkp.`
+    *   `Ulysses is fyuxj.` (Fact).
+    *   `Jack is not mbmpi.` (Derived above).
+    *   So `Ulysses is sqtkp`.
+    *   Does this make `Jack is sqtkp`? No, it makes `Ulysses is sqtkp`.
+    *   Rule: `For any person X, if X is sqtkp and X is not quqfa, then X is hhgsa.`
+        *   If `Ulysses is sqtkp` and `Ulysses is not quqfa`, then `Ulysses is hhgsa`.
+        *   `Ulysses is not quqfa.` (Fact).
+        *   So `Ulysses is hhgsa`.
+        *   We need `Jack is hhgsa`.
+    
+    Is there a rule linking `Ulysses is hhgsa` to `Jack is hhgsa`?
+    *   `If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.`
+    *   This doesn't give `Jack is hhgsa`.
+    
+    Let's look for `Jack is hhgsa` again.
+    *   `If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`
+    *   We know `Ulysses is kntmy`. So `Ulysses is not kntmy` is False.
+    *   So `(Jack is not cmsvq and Jack is not kntmy) -> Jack is hhgsa`.
+    *   We know `Jack is not cmsvq`.
+    *   We need `Jack is not kntmy`.
+    
+    Is `Jack is kntmy` derivable?
+    *   `For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.`
+    *   `If Jack is not fuhfb`, then `Jack is not kntmy or Jack is wayui`.
+    *   If we can prove `Jack is not fuhfb`, we get `Jack is not kntmy` (if `Jack is not wayui`).
+    *   `Jack is not wayui.` (Fact).
+    *   So if `Jack is not fuhfb`, then `Jack is not kntmy`.
+    *   Do we know `Jack is not fuhfb`?
+        *   `If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.`
+        *   We derived `Ulysses is hhgsa` (from `Ulysses is sqtkp` and `Ulysses is not quqfa`).
+        *   `Ulysses is not cmsvq.` (Fact).
+        *   So `Jack is not fuhfb or Jack is fyuxj`.
+        *   `Jack is fyuxj`?
+            *   `Jack is not fyuxj.` (Fact).
+        *   So `Jack is not fuhfb`.
+    *   Since `Jack is not fuhfb`, `Jack is not kntmy or Jack is wayui`.
+    *   Since `Jack is not wayui`, `Jack is not kntmy`.
+    
+    So, `Jack is not kntmy` is proven.
+    
+    Now back to the rule: `If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`
+    *   `Jack is not cmsvq` (Fact).
+    *   `Jack is not kntmy` (Proven).
+    *   `Ulysses is not kntmy` is False (since `Ulysses is kntmy` is Fact).
+    *   So the consequent `Jack is hhgsa or False` simplifies to `Jack is hhgsa`.
+    *   So `Jack is hhgsa` must be True.
+    
+    Now, check the rule for `cazor`:
+    *   `If Jack is hhgsa, then Jack is not cazor.`
+    *   Since `Jack is hhgsa` is True, `Jack is not cazor` is True.
+    
+    Let's double check the derivation steps to ensure no errors.
+    
+    **Step 1: Proving `Ulysses is hhgsa`.**
+    *   **Fact:** `Ulysses is fyuxj.` (Line 129 in my mental scan, explicitly listed: `Ulysses is fyuxj.`)
+    *   **Fact:** `Jack is not mbmpi.` (Derived).
+        *   Proof of `Jack is not mbmpi`:
+            *   **Fact:** `Jack is dcuop.` (Derived).
+                *   Proof of `Jack is dcuop`:
+                    *   **Fact:** `Jack is not fduaa.` (Derived).
+                        *   Proof of `Jack is not fduaa`:
+                            *   **Fact:** `Jack is umvwy.` (Line near end: `Jack is umvwy.`).
+                            *   **Rule:** `If Jack is umvwy, then Ulysses is not fduaa.` -> `Ulysses is not fduaa`.
+                            *   **Rule:** `If Ulysses is not fduaa, then Jack is not fduaa.` -> `Jack is not fduaa`.
+                    *   **Rule:** `If Jack is not fduaa, then Jack is dcuop.` -> `Jack is dcuop`.
+            *   **Rule:** `For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.` -> `Jack is not mbmpi or Jack is rnyce`.
+            *   **Fact:** `Jack is not rnyce.` (Line near end: `Jack is not rnyce.`).
+            *   So `Jack is not mbmpi`.
+    *   **Rule:** `If Ulysses is fyuxj and Jack is not mbmpi, then Ulysses is sqtkp.`
+        *   `Ulysses is fyuxj` (Fact).
+        *   `Jack is not mbmpi` (Proven).
+        *   So `Ulysses is sqtkp`.
+    *   **Rule:** `For any person X, if X is sqtkp and X is not quqfa, then X is hhgsa.`
+        *   `Ulysses is sqtkp` (Proven).
+        *   **Fact:** `Ulysses is not quqfa.` (Line near end: `Ulysses is not quqfa.`).
+        *   So `Ulysses is hhgsa`.
+    
+    **Step 2: Proving `Jack is not fuhfb`.**
+    *   **Rule:** `If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.`
+        *   `Ulysses is hhgsa` (Proven).
+        *   **Fact:** `Ulysses is not cmsvq.` (Line near end: `Ulysses is not cmsvq.`).
+        *   So `Jack is not fuhfb or Jack is fyuxj`.
+    *   **Fact:** `Jack is not fyuxj.` (Line near end: `Jack is not fyuxj.`).
+    *   So `Jack is not fuhfb`.
+    
+    **Step 3: Proving `Jack is not kntmy`.**
+    *   **Rule:** `For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.`
+        *   `Jack is not fuhfb` (Proven).
+        *   So `Jack is not kntmy or Jack is wayui`.
+    *   **Fact:** `Jack is not wayui.` (Line near end: `Jack is not wayui.`).
+    *   So `Jack is not kntmy`.
+    
+    **Step 4: Proving `Jack is hhgsa`.**
+    *   **Rule:** `If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`
+        *   `Jack is not cmsvq` (Fact: `Jack is not cmsvq.`).
+        *   `Jack is not kntmy` (Proven).
+        *   `Ulysses is not kntmy` is False (Fact: `Ulysses is kntmy.`).
+        *   So `Jack is hhgsa or False` -> `Jack is hhgsa`.
+        *   So `Jack is hhgsa`.
+    
+    **Step 5: Proving `Jack is not cazor`.**
+    *   **Rule:** `If Jack is hhgsa, then Jack is not cazor.`
+        *   `Jack is hhgsa` (Proven).
+        *   So `Jack is not cazor`.
+    
+    The logic holds up. The candidate statement "Jack is not cazor" is provable.
+
+3.  **Final Verification:**
+    *   Check for any contradictions or negations of derived facts.
+    *   `Jack is not cmsvq` (Fact).
+    *   `Ulysses is kntmy` (Fact).
+    *   `Jack is umvwy` (Fact).
+    *   `Jack is not rnyce` (Fact).
+    *   `Jack is not fyuxj` (Fact).
+    *   `Ulysses is not quqfa` (Fact).
+    *   `Ulysses is fyuxj` (Fact).
+    *   `Jack is not wayui` (Fact).
+    *   `Ulysses is not cmsvq` (Fact).
+    *   `Jack is not fduaa` (Derived from `Jack is umvwy`).
+    *   `Jack is dcuop` (Derived from `Jack is not fduaa`).
+    *   `Jack is not mbmpi` (Derived from `Jack is dcuop` and `Jack is not rnyce`).
+    *   `Ulysses is sqtkp` (Derived from `Ulysses is fyuxj` and `Jack is not mbmpi`).
+    *   `Ulysses is hhgsa` (Derived from `Ulysses is sqtkp` and `Ulysses is not quqfa`).
+    *   `Jack is not fuhfb` (Derived from `Ulysses is hhgsa` and `Jack is not fyuxj`).
+    *   `Jack is not kntmy` (Derived from `Jack is not fuhfb` and `Jack is not wayui`).
+    *   `Jack is hhgsa` (Derived from `Jack is not cmsvq`, `Jack is not kntmy`, `Ulysses is kntmy`).
+    *   `Jack is not cazor` (Derived from `Jack is hhgsa`).
+    
+    Everything seems consistent. The statement is provable.
+
+    One check: `If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`
+    Is it possible `Jack is hhgsa` is false?
+    If `Jack is hhgsa` is false, then `Ulysses is not kntmy` must be true (Modus Tollens on the disjunction side? No, P -> (Q v R). If P is true and Q is false, R must be true).
+    P = `Jack is not cmsvq and Jack is not kntmy`.
+    Q = `Jack is hhgsa`.
+    R = `Ulysses is not kntmy`.
+    We know R is False.
+    We know P is True.
+    Therefore Q must be True.
+    So `Jack is hhgsa` is True.
+    So `Jack is not cazor` is True.
+
+    The logic is sound.
+
+    Wait, I should check if there are any conflicting facts.
+    For example, `Jack is cazor`?
+    Scanning for `Jack is cazor`.
+    No explicit fact `Jack is cazor`.
+    Scanning for `If ... then Jack is cazor`.
+    No such rule found.
+    So `Jack is not cazor` is the only claim about `cazor`.
+
+    Conclusion: Yes, the statement is provable.
+
+
+“**Fact:** `If Jack is hhgsa, then Jack is not cazor.`”
+(restatement)
+<premises>
+<premise>If Jack is hhgsa, then Jack is not cazor.</premise>
+</premises>
+<conclusion>If Jack is hhgsa, then Jack is not cazor.</conclusion>
+
+“**Goal:** Prove `Jack is hhgsa` or find another path to `Jack is not cazor`.”
+(back step)
+<premises>
+<premise>If Jack is hhgsa, then Jack is not cazor.</premise>
+<premise>Jack is hhgsa.</premise>
+</premises>
+<conclusion>Jack is not cazor.</conclusion>
+
+“**Fact:** `If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`”
+(restatement)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+</premises>
+<conclusion>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“**Fact:** `If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.` (Not directly about Jack being hhgsa).”
+(restatement)
+<premises>
+<premise>If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.</premise>
+</premises>
+<conclusion>If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.</conclusion>
+
+“**Fact:** `For any person X, if X is sqtkp and X is not quqfa, then X is hhgsa.` (This applies to Ulysses if Ulysses is sqtkp).”
+(restatement)
+<premises>
+<premise>For any person X, if X is sqtkp and X is not quqfa, then X is hhgsa.</premise>
+</premises>
+<conclusion>For any person X, if X is sqtkp and X is not quqfa, then X is hhgsa.</conclusion>
+
+“To prove `Jack is not cazor`, we need to prove `Jack is hhgsa`.”
+(back step)
+<premises>
+<premise>If Jack is hhgsa, then Jack is not cazor.</premise>
+<premise>Jack is hhgsa.</premise>
+</premises>
+<conclusion>Jack is not cazor.</conclusion>
+
+“To prove `Jack is hhgsa`, we can use the rule: `If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`”
+(restatement)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+</premises>
+<conclusion>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“This rule gives a disjunction: `(Jack is hhgsa) OR (Ulysses is not kntmy)`.”
+(forward - rule application)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Jack is not cmsvq.</premise>
+<premise>Jack is not kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“This is not sufficient to prove `Jack is hhgsa` directly unless we know `Ulysses is kntmy`.”
+(back step)
+<premises>
+<premise>Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa.</conclusion>
+
+“There is a rule: `If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`”
+(restatement)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+</premises>
+<conclusion>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“**Fact:** `Ulysses is kntmy.` (Found near the end of the text).”
+(restatement)
+<premises>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Ulysses is kntmy.</conclusion>
+
+“**Fact:** `Ulysses is kntmy.`”
+(restatement)
+<premises>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Ulysses is kntmy.</conclusion>
+
+“**Rule:** `If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`”
+(restatement)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+</premises>
+<conclusion>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“Since `Ulysses is kntmy` is true, `Ulysses is not kntmy` is false.”
+(restatement)
+<premises>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Ulysses is kntmy.</conclusion>
+
+“because `Ulysses is kntmy`”
+(restatement)
+<premises>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Ulysses is kntmy.</conclusion>
+
+“So, if we can prove `A` (Jack is not cmsvq AND Jack is not kntmy), then we can prove `B` (Jack is hhgsa).”
+(back step)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Jack is not cmsvq.</premise>
+<premise>Jack is not kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“So, if we can prove `A` (Jack is not cmsvq AND Jack is not kntmy), then we can prove `B` (Jack is hhgsa).”
+(back step)
+<premises>
+<premise>Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa.</conclusion>
+
+“**Fact:** `Jack is not cmsvq.` (Found in the text).”
+(restatement)
+<premises>
+<premise>Jack is not cmsvq.</premise>
+</premises>
+<conclusion>Jack is not cmsvq.</conclusion>
+
+“**Fact:** `For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.` (Irrelevant).”
+(restatement)
+<premises>
+<premise>For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.</premise>
+</premises>
+<conclusion>For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.</conclusion>
+
+“**Fact:** `Ulysses is kntmy.` (Already used).”
+(restatement)
+<premises>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Ulysses is kntmy.</conclusion>
+
+“There is a rule: `If Jack is not krfmk and Jack is lfbrn, then Jack is fyywl or Jack is ugztk.`”
+(universal quantifier instantiation)
+<premises>
+<premise>For any X, if X is not krfmk and X is lfbrn, then X is fyywl or X is ugztk.</premise>
+</premises>
+<conclusion>If Jack is not krfmk and Jack is lfbrn, then Jack is fyywl or Jack is ugztk.</conclusion>
+
+“There is a rule: `If Jack is not ayvho and Jack is kmyjr, then Ulysses is not cgzpu or Ulysses is kmyjr.`”
+(restatement)
+<premises>
+<premise>If Jack is not ayvho and Jack is kmyjr, then Ulysses is not cgzpu or Ulysses is kmyjr.</premise>
+</premises>
+<conclusion>If Jack is not ayvho and Jack is kmyjr, then Ulysses is not cgzpu or Ulysses is kmyjr.</conclusion>
+
+“**Fact:** `If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`”
+(restatement)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+</premises>
+<conclusion>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“**Fact:** `Ulysses is kntmy.`”
+(restatement)
+<premises>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Ulysses is kntmy.</conclusion>
+
+“**Fact:** `Jack is not cmsvq.`”
+(restatement)
+<premises>
+<premise>Jack is not cmsvq.</premise>
+</premises>
+<conclusion>Jack is not cmsvq.</conclusion>
+
+“Let's check the rule: `For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.`”
+(restatement)
+<premises>
+<premise>For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.</premise>
+</premises>
+<conclusion>For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.</conclusion>
+
+“Let's check the rule: `If Ulysses is not pagyq and Ulysses is eumbm, then Ulysses is mkntx.`”
+(restatement)
+<premises>
+<premise>If Ulysses is not pagyq and Ulysses is eumbm, then Ulysses is mkntx.</premise>
+</premises>
+<conclusion>If Ulysses is not pagyq and Ulysses is eumbm, then Ulysses is mkntx.</conclusion>
+
+“`Ulysses is kntmy.` is a fact.”
+(restatement)
+<premises>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Ulysses is kntmy.</conclusion>
+
+“`If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`”
+(restatement)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+</premises>
+<conclusion>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“If `Jack is not kntmy` is true, and `Jack is not cmsvq` is true, then `Jack is hhgsa` must be true (since `Ulysses is not kntmy` is false).”
+(back step)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Jack is not cmsvq.</premise>
+<premise>Jack is not kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“If `Jack is not kntmy` is true, and `Jack is not cmsvq` is true, then `Jack is hhgsa` must be true (since `Ulysses is not kntmy` is false).”
+(back step)
+<premises>
+<premise>Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa.</conclusion>
+
+“Let's check the rule: `If Jack is not ayvho and Jack is kmyjr, then Ulysses is not cgzpu or Ulysses is kmyjr.`”
+(restatement)
+<premises>
+<premise>If Jack is not ayvho and Jack is kmyjr, then Ulysses is not cgzpu or Ulysses is kmyjr.</premise>
+</premises>
+<conclusion>If Jack is not ayvho and Jack is kmyjr, then Ulysses is not cgzpu or Ulysses is kmyjr.</conclusion>
+
+“Let's check the rule: `For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.`”
+(restatement)
+<premises>
+<premise>For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.</premise>
+</premises>
+<conclusion>For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.</conclusion>
+
+“Do we know `Jack is not fuhfb`?”
+(back step)
+<premises>
+<premise>For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.</premise>
+<premise>Jack is not fuhfb.</premise>
+</premises>
+<conclusion>Jack is not kntmy or Jack is wayui.</conclusion>
+
+“Rule: `If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.`”
+(restatement)
+<premises>
+<premise>If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.</premise>
+</premises>
+<conclusion>If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.</conclusion>
+
+“Rule: `If Ulysses is not pivfr and Jack is eswqh, then Jack is lfbrn or Ulysses is vwide.`”
+(restatement)
+<premises>
+<premise>If Ulysses is not pivfr and Jack is eswqh, then Jack is lfbrn or Ulysses is vwide.</premise>
+</premises>
+<conclusion>If Ulysses is not pivfr and Jack is eswqh, then Jack is lfbrn or Ulysses is vwide.</conclusion>
+
+“Rule: `For any person X, if X is vsezf and X is ykcct, then X is not pagyq or X is not fynfv.`”
+(restatement)
+<premises>
+<premise>For any person X, if X is vsezf and X is ykcct, then X is not pagyq or X is not fynfv.</premise>
+</premises>
+<conclusion>For any person X, if X is vsezf and X is ykcct, then X is not pagyq or X is not fynfv.</conclusion>
+
+“Rule: `For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.`”
+(restatement)
+<premises>
+<premise>For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.</premise>
+</premises>
+<conclusion>For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.</conclusion>
+
+“Rule: `If Jack is not fduaa, then Jack is dcuop.`”
+(restatement)
+<premises>
+<premise>If Jack is not fduaa, then Jack is dcuop.</premise>
+</premises>
+<conclusion>If Jack is not fduaa, then Jack is dcuop.</conclusion>
+
+“`If Ulysses is not fduaa, then Jack is not fduaa.`”
+(restatement)
+<premises>
+<premise>If Ulysses is not fduaa, then Jack is not fduaa.</premise>
+</premises>
+<conclusion>If Ulysses is not fduaa, then Jack is not fduaa.</conclusion>
+
+“Fact: `If Jack is umvwy, then Ulysses is not fduaa.`”
+(restatement)
+<premises>
+<premise>If Jack is umvwy, then Ulysses is not fduaa.</premise>
+</premises>
+<conclusion>If Jack is umvwy, then Ulysses is not fduaa.</conclusion>
+
+“Fact: `If Ulysses is not fduaa, then Jack is not fduaa.`”
+(restatement)
+<premises>
+<premise>If Ulysses is not fduaa, then Jack is not fduaa.</premise>
+</premises>
+<conclusion>If Ulysses is not fduaa, then Jack is not fduaa.</conclusion>
+
+“So `Ulysses is not fduaa`.”
+(forward - rule application)
+<premises>
+<premise>If Jack is umvwy, then Ulysses is not fduaa.</premise>
+<premise>Jack is umvwy.</premise>
+</premises>
+<conclusion>Ulysses is not fduaa.</conclusion>
+
+“So `Jack is not fduaa`.”
+(forward - rule application)
+<premises>
+<premise>If Ulysses is not fduaa, then Jack is not fduaa.</premise>
+<premise>Ulysses is not fduaa.</premise>
+</premises>
+<conclusion>Jack is not fduaa.</conclusion>
+
+“`If Jack is not fduaa, then Jack is dcuop.`”
+(restatement)
+<premises>
+<premise>If Jack is not fduaa, then Jack is dcuop.</premise>
+</premises>
+<conclusion>If Jack is not fduaa, then Jack is dcuop.</conclusion>
+
+“-> `Jack is dcuop`.”
+(forward - rule application)
+<premises>
+<premise>If Jack is not fduaa, then Jack is dcuop.</premise>
+<premise>Jack is not fduaa.</premise>
+</premises>
+<conclusion>Jack is dcuop.</conclusion>
+
+“`For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.`”
+(restatement)
+<premises>
+<premise>For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.</premise>
+</premises>
+<conclusion>For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.</conclusion>
+
+“-> `Jack is not mbmpi or Jack is rnyce`.”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.</premise>
+<premise>Jack is dcuop.</premise>
+</premises>
+<conclusion>Jack is not mbmpi or Jack is rnyce.</conclusion>
+
+“`If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.`”
+(restatement)
+<premises>
+<premise>If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.</premise>
+</premises>
+<conclusion>If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.</conclusion>
+
+“`If Ulysses is not pivfr and Jack is eswqh, then Jack is lfbrn or Ulysses is vwide.`”
+(restatement)
+<premises>
+<premise>If Ulysses is not pivfr and Jack is eswqh, then Jack is lfbrn or Ulysses is vwide.</premise>
+</premises>
+<conclusion>If Ulysses is not pivfr and Jack is eswqh, then Jack is lfbrn or Ulysses is vwide.</conclusion>
+
+“`If Ulysses is not pivfr and Jack is eswqh, then Jack is lfbrn or Ulysses is vwide.`”
+(restatement)
+<premises>
+<premise>If Ulysses is not pivfr and Jack is eswqh, then Jack is lfbrn or Ulysses is vwide.</premise>
+</premises>
+<conclusion>If Ulysses is not pivfr and Jack is eswqh, then Jack is lfbrn or Ulysses is vwide.</conclusion>
+
+“`If Jack is not pivfr, then Ulysses is fysgu or Jack is not xbrse.`”
+(restatement)
+<premises>
+<premise>If Jack is not pivfr, then Ulysses is fysgu or Jack is not xbrse.</premise>
+</premises>
+<conclusion>If Jack is not pivfr, then Ulysses is fysgu or Jack is not xbrse.</conclusion>
+
+“`If Ulysses is eswqh and Jack is fpsst, then Ulysses is not pivfr or Jack is uusap.`”
+(restatement)
+<premises>
+<premise>If Ulysses is eswqh and Jack is fpsst, then Ulysses is not pivfr or Jack is uusap.</premise>
+</premises>
+<conclusion>If Ulysses is eswqh and Jack is fpsst, then Ulysses is not pivfr or Jack is uusap.</conclusion>
+
+“`Jack is fpsst.` (Found near end).”
+(restatement)
+<premises>
+<premise>Jack is fpsst.</premise>
+</premises>
+<conclusion>Jack is fpsst.</conclusion>
+
+“So `Ulysses is not pivfr or Jack is uusap`.”
+(forward - rule application)
+<premises>
+<premise>If Ulysses is eswqh and Jack is fpsst, then Ulysses is not pivfr or Jack is uusap.</premise>
+<premise>Ulysses is eswqh.</premise>
+<premise>Jack is fpsst.</premise>
+</premises>
+<conclusion>Ulysses is not pivfr or Jack is uusap.</conclusion>
+
+“`Jack is not uusap.` (Found near end).”
+(restatement)
+<premises>
+<premise>Jack is not uusap.</premise>
+</premises>
+<conclusion>Jack is not uusap.</conclusion>
+
+“So `Ulysses is not pivfr`.”
+(disjunctive syllogism)
+<premises>
+<premise>Ulysses is not pivfr or Jack is uusap.</premise>
+<premise>Jack is not uusap.</premise>
+</premises>
+<conclusion>Ulysses is not pivfr.</conclusion>
+
+“`Jack is eswqh.` (Found near end).”
+(restatement)
+<premises>
+<premise>Jack is eswqh.</premise>
+</premises>
+<conclusion>Jack is eswqh.</conclusion>
+
+“So `Jack is lfbrn or Ulysses is vwide`.”
+(forward - rule application)
+<premises>
+<premise>If Ulysses is not pivfr and Jack is eswqh, then Jack is lfbrn or Ulysses is vwide.</premise>
+<premise>Ulysses is not pivfr.</premise>
+<premise>Jack is eswqh.</premise>
+</premises>
+<conclusion>Jack is lfbrn or Ulysses is vwide.</conclusion>
+
+“We have `If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`”
+(restatement)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+</premises>
+<conclusion>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“We know `Ulysses is kntmy` (Fact).”
+(restatement)
+<premises>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Ulysses is kntmy.</conclusion>
+
+“So if `Jack is not cmsvq` and `Jack is not kntmy` are both true, then `Jack is hhgsa` must be true.”
+(back step)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Jack is not cmsvq.</premise>
+<premise>Jack is not kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“So if `Jack is not cmsvq` and `Jack is not kntmy` are both true, then `Jack is hhgsa` must be true.”
+(back step)
+<premises>
+<premise>Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa.</conclusion>
+
+“We know `Jack is not cmsvq` (Fact).”
+(restatement)
+<premises>
+<premise>Jack is not cmsvq.</premise>
+</premises>
+<conclusion>Jack is not cmsvq.</conclusion>
+
+“We need `Jack is not kntmy`.”
+(back step)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Jack is not cmsvq.</premise>
+<premise>Jack is not kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“`If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`”
+(restatement)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+</premises>
+<conclusion>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“`Ulysses is kntmy.`”
+(restatement)
+<premises>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Ulysses is kntmy.</conclusion>
+
+“`For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.`”
+(restatement)
+<premises>
+<premise>For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.</premise>
+</premises>
+<conclusion>For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.</conclusion>
+
+“Text: `If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`”
+(restatement)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+</premises>
+<conclusion>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“However, `Ulysses is kntmy` is a fact.”
+(restatement)
+<premises>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Ulysses is kntmy.</conclusion>
+
+“`If Jack is hhgsa, then Jack is not cazor.`”
+(restatement)
+<premises>
+<premise>If Jack is hhgsa, then Jack is not cazor.</premise>
+</premises>
+<conclusion>If Jack is hhgsa, then Jack is not cazor.</conclusion>
+
+“So if we prove `Jack is hhgsa`, we are done.”
+(back step)
+<premises>
+<premise>If Jack is hhgsa, then Jack is not cazor.</premise>
+<premise>Jack is hhgsa.</premise>
+</premises>
+<conclusion>Jack is not cazor.</conclusion>
+
+“`For any person X, if X is sqtkp and X is not quqfa, then X is hhgsa.`”
+(restatement)
+<premises>
+<premise>For any person X, if X is sqtkp and X is not quqfa, then X is hhgsa.</premise>
+</premises>
+<conclusion>For any person X, if X is sqtkp and X is not quqfa, then X is hhgsa.</conclusion>
+
+“If `Jack is sqtkp` and `Jack is not quqfa`, then `Jack is hhgsa`.”
+(universal quantifier instantiation)
+<premises>
+<premise>For any person X, if X is sqtkp and X is not quqfa, then X is hhgsa.</premise>
+</premises>
+<conclusion>If Jack is sqtkp and Jack is not quqfa, then Jack is hhgsa.</conclusion>
+
+“Do we know `Jack is sqtkp`?”
+(back step)
+<premises>
+<premise>For any person X, if X is sqtkp and X is not quqfa, then X is hhgsa.</premise>
+<premise>Jack is sqtkp.</premise>
+<premise>Jack is not quqfa.</premise>
+</premises>
+<conclusion>Jack is hhgsa.</conclusion>
+
+“`If Ulysses is fyuxj and Jack is not mbmpi, then Ulysses is sqtkp.` (Gives Ulysses).”
+(restatement)
+<premises>
+<premise>If Ulysses is fyuxj and Jack is not mbmpi, then Ulysses is sqtkp.</premise>
+</premises>
+<conclusion>If Ulysses is fyuxj and Jack is not mbmpi, then Ulysses is sqtkp.</conclusion>
+
+“`If Ulysses is not mbmpi, then Jack is gmnff.`”
+(restatement)
+<premises>
+<premise>If Ulysses is not mbmpi, then Jack is gmnff.</premise>
+</premises>
+<conclusion>If Ulysses is not mbmpi, then Jack is gmnff.</conclusion>
+
+“`If Jack is gmnff, then Ulysses is umvwy or Jack is sdtfw.`”
+(restatement)
+<premises>
+<premise>If Jack is gmnff, then Ulysses is umvwy or Jack is sdtfw.</premise>
+</premises>
+<conclusion>If Jack is gmnff, then Ulysses is umvwy or Jack is sdtfw.</conclusion>
+
+“`Jack is not sdtfw`”
+(restatement)
+<premises>
+<premise>Jack is not sdtfw.</premise>
+</premises>
+<conclusion>Jack is not sdtfw.</conclusion>
+
+“`For any person X, if X is not uzduh and X is not kpfjq, then X is bjlym.`”
+(restatement)
+<premises>
+<premise>For any person X, if X is not uzduh and X is not kpfjq, then X is bjlym.</premise>
+</premises>
+<conclusion>For any person X, if X is not uzduh and X is not kpfjq, then X is bjlym.</conclusion>
+
+“`If Jack is bjlym, then Jack is umvwy.`”
+(restatement)
+<premises>
+<premise>If Jack is bjlym, then Jack is umvwy.</premise>
+</premises>
+<conclusion>If Jack is bjlym, then Jack is umvwy.</conclusion>
+
+“`Jack is not uzduh.` (Found near end).”
+(restatement)
+<premises>
+<premise>Jack is not uzduh.</premise>
+</premises>
+<conclusion>Jack is not uzduh.</conclusion>
+
+“`If Ulysses is umvwy, then Jack is not kpfjq.`”
+(restatement)
+<premises>
+<premise>If Ulysses is umvwy, then Jack is not kpfjq.</premise>
+</premises>
+<conclusion>If Ulysses is umvwy, then Jack is not kpfjq.</conclusion>
+
+“Do we know `Ulysses is umvwy`?”
+(back step)
+<premises>
+<premise>If Ulysses is umvwy, then Jack is not kpfjq.</premise>
+<premise>Ulysses is umvwy.</premise>
+</premises>
+<conclusion>Jack is not kpfjq.</conclusion>
+
+“`If Jack is gmnff, then Ulysses is umvwy or Jack is sdtfw.`”
+(restatement)
+<premises>
+<premise>If Jack is gmnff, then Ulysses is umvwy or Jack is sdtfw.</premise>
+</premises>
+<conclusion>If Jack is gmnff, then Ulysses is umvwy or Jack is sdtfw.</conclusion>
+
+“`If Ulysses is not mbmpi, then Jack is gmnff.`”
+(back step — implicit dependency)
+<premises>
+<premise>If Jack is gmnff, then Ulysses is umvwy or Jack is sdtfw.</premise>
+<premise>Jack is gmnff.</premise>
+</premises>
+<conclusion>Ulysses is umvwy or Jack is sdtfw.</conclusion>
+
+“`If Ulysses is not mbmpi, then Jack is gmnff.`”
+(restatement)
+<premises>
+<premise>If Ulysses is not mbmpi, then Jack is gmnff.</premise>
+</premises>
+<conclusion>If Ulysses is not mbmpi, then Jack is gmnff.</conclusion>
+
+“`If Jack is atxva and Ulysses is sdtfw, then Ulysses is dcuop or Ulysses is atxva.`”
+(restatement)
+<premises>
+<premise>If Jack is atxva and Ulysses is sdtfw, then Ulysses is dcuop or Ulysses is atxva.</premise>
+</premises>
+<conclusion>If Jack is atxva and Ulysses is sdtfw, then Ulysses is dcuop or Ulysses is atxva.</conclusion>
+
+“`If Ulysses is not fduaa, then Jack is not fduaa.`”
+(restatement)
+<premises>
+<premise>If Ulysses is not fduaa, then Jack is not fduaa.</premise>
+</premises>
+<conclusion>If Ulysses is not fduaa, then Jack is not fduaa.</conclusion>
+
+“`If Ulysses is not mbmpi, then Jack is gmnff.`”
+(restatement)
+<premises>
+<premise>If Ulysses is not mbmpi, then Jack is gmnff.</premise>
+</premises>
+<conclusion>If Ulysses is not mbmpi, then Jack is gmnff.</conclusion>
+
+“`For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.`”
+(restatement)
+<premises>
+<premise>For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.</premise>
+</premises>
+<conclusion>For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.</conclusion>
+
+“So `Jack is not mbmpi or Jack is rnyce`.”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.</premise>
+<premise>Jack is dcuop.</premise>
+</premises>
+<conclusion>Jack is not mbmpi or Jack is rnyce.</conclusion>
+
+“`Jack is not rnyce.` (Found near end).”
+(restatement)
+<premises>
+<premise>Jack is not rnyce.</premise>
+</premises>
+<conclusion>Jack is not rnyce.</conclusion>
+
+“So `Jack is not mbmpi`.”
+(disjunctive syllogism)
+<premises>
+<premise>Jack is not mbmpi or Jack is rnyce.</premise>
+<premise>Jack is not rnyce.</premise>
+</premises>
+<conclusion>Jack is not mbmpi.</conclusion>
+
+“`If Ulysses is not mbmpi, then Jack is gmnff.`”
+(restatement)
+<premises>
+<premise>If Ulysses is not mbmpi, then Jack is gmnff.</premise>
+</premises>
+<conclusion>If Ulysses is not mbmpi, then Jack is gmnff.</conclusion>
+
+“-> `Jack is gmnff`.”
+(forward - rule application)
+<premises>
+<premise>If Ulysses is not mbmpi, then Jack is gmnff.</premise>
+<premise>Ulysses is not mbmpi.</premise>
+</premises>
+<conclusion>Jack is gmnff.</conclusion>
+
+“`If Jack is gmnff, then Ulysses is umvwy or Jack is sdtfw.`”
+(restatement)
+<premises>
+<premise>If Jack is gmnff, then Ulysses is umvwy or Jack is sdtfw.</premise>
+</premises>
+<conclusion>If Jack is gmnff, then Ulysses is umvwy or Jack is sdtfw.</conclusion>
+
+“`Jack is not sdtfw.` (Fact).”
+(restatement)
+<premises>
+<premise>Jack is not sdtfw.</premise>
+</premises>
+<conclusion>Jack is not sdtfw.</conclusion>
+
+“So `Ulysses is umvwy`.”
+(forward - rule application)
+<premises>
+<premise>If Jack is gmnff, then Ulysses is umvwy or Jack is sdtfw.</premise>
+<premise>Jack is gmnff.</premise>
+</premises>
+<conclusion>Ulysses is umvwy or Jack is sdtfw.</conclusion>
+
+“So `Ulysses is umvwy`.”
+(disjunctive syllogism)
+<premises>
+<premise>Ulysses is umvwy or Jack is sdtfw.</premise>
+<premise>Jack is not sdtfw.</premise>
+</premises>
+<conclusion>Ulysses is umvwy.</conclusion>
+
+“`If Ulysses is umvwy, then Jack is not kpfjq.`”
+(restatement)
+<premises>
+<premise>If Ulysses is umvwy, then Jack is not kpfjq.</premise>
+</premises>
+<conclusion>If Ulysses is umvwy, then Jack is not kpfjq.</conclusion>
+
+“-> `Jack is not kpfjq`.”
+(forward - rule application)
+<premises>
+<premise>If Ulysses is umvwy, then Jack is not kpfjq.</premise>
+<premise>Ulysses is umvwy.</premise>
+</premises>
+<conclusion>Jack is not kpfjq.</conclusion>
+
+“`Jack is not uzduh.` (Fact).”
+(restatement)
+<premises>
+<premise>Jack is not uzduh.</premise>
+</premises>
+<conclusion>Jack is not uzduh.</conclusion>
+
+“`For any person X, if X is not uzduh and X is not kpfjq, then X is bjlym.`”
+(restatement)
+<premises>
+<premise>For any person X, if X is not uzduh and X is not kpfjq, then X is bjlym.</premise>
+</premises>
+<conclusion>For any person X, if X is not uzduh and X is not kpfjq, then X is bjlym.</conclusion>
+
+“-> `Jack is bjlym`.”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is not uzduh and X is not kpfjq, then X is bjlym.</premise>
+<premise>Jack is not uzduh.</premise>
+<premise>Jack is not kpfjq.</premise>
+</premises>
+<conclusion>Jack is bjlym.</conclusion>
+
+“`If Jack is bjlym, then Jack is umvwy.`”
+(restatement)
+<premises>
+<premise>If Jack is bjlym, then Jack is umvwy.</premise>
+</premises>
+<conclusion>If Jack is bjlym, then Jack is umvwy.</conclusion>
+
+“-> `Jack is umvwy`.”
+(forward - rule application)
+<premises>
+<premise>If Jack is bjlym, then Jack is umvwy.</premise>
+<premise>Jack is bjlym.</premise>
+</premises>
+<conclusion>Jack is umvwy.</conclusion>
+
+“`If Jack is umvwy, then Ulysses is not fduaa.`”
+(restatement)
+<premises>
+<premise>If Jack is umvwy, then Ulysses is not fduaa.</premise>
+</premises>
+<conclusion>If Jack is umvwy, then Ulysses is not fduaa.</conclusion>
+
+“-> `Ulysses is not fduaa`.”
+(forward - rule application)
+<premises>
+<premise>If Jack is umvwy, then Ulysses is not fduaa.</premise>
+<premise>Jack is umvwy.</premise>
+</premises>
+<conclusion>Ulysses is not fduaa.</conclusion>
+
+“`If Ulysses is not fduaa, then Jack is not fduaa.`”
+(restatement)
+<premises>
+<premise>If Ulysses is not fduaa, then Jack is not fduaa.</premise>
+</premises>
+<conclusion>If Ulysses is not fduaa, then Jack is not fduaa.</conclusion>
+
+“-> `Jack is not fduaa`.”
+(forward - rule application)
+<premises>
+<premise>If Ulysses is not fduaa, then Jack is not fduaa.</premise>
+<premise>Ulysses is not fduaa.</premise>
+</premises>
+<conclusion>Jack is not fduaa.</conclusion>
+
+“`If Jack is not fduaa, then Jack is dcuop.`”
+(restatement)
+<premises>
+<premise>If Jack is not fduaa, then Jack is dcuop.</premise>
+</premises>
+<conclusion>If Jack is not fduaa, then Jack is dcuop.</conclusion>
+
+“-> `Jack is dcuop`.”
+(forward - rule application)
+<premises>
+<premise>If Jack is not fduaa, then Jack is dcuop.</premise>
+<premise>Jack is not fduaa.</premise>
+</premises>
+<conclusion>Jack is dcuop.</conclusion>
+
+“`For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.`”
+(restatement)
+<premises>
+<premise>For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.</premise>
+</premises>
+<conclusion>For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.</conclusion>
+
+“-> `Jack is not mbmpi or Jack is rnyce`.”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.</premise>
+<premise>Jack is dcuop.</premise>
+</premises>
+<conclusion>Jack is not mbmpi or Jack is rnyce.</conclusion>
+
+“`Jack is not rnyce.` (Fact).”
+(restatement)
+<premises>
+<premise>Jack is not rnyce.</premise>
+</premises>
+<conclusion>Jack is not rnyce.</conclusion>
+
+“So `Jack is not mbmpi`. (Consistent).”
+(disjunctive syllogism)
+<premises>
+<premise>Jack is not mbmpi or Jack is rnyce.</premise>
+<premise>Jack is not rnyce.</premise>
+</premises>
+<conclusion>Jack is not mbmpi.</conclusion>
+
+“`If Ulysses is not mbmpi, then Jack is gmnff.` (Consistent).”
+(restatement)
+<premises>
+<premise>If Ulysses is not mbmpi, then Jack is gmnff.</premise>
+</premises>
+<conclusion>If Ulysses is not mbmpi, then Jack is gmnff.</conclusion>
+
+“`If Ulysses is fyuxj and Jack is not mbmpi, then Ulysses is sqtkp.`”
+(restatement)
+<premises>
+<premise>If Ulysses is fyuxj and Jack is not mbmpi, then Ulysses is sqtkp.</premise>
+</premises>
+<conclusion>If Ulysses is fyuxj and Jack is not mbmpi, then Ulysses is sqtkp.</conclusion>
+
+“`Ulysses is fyuxj.` (Fact).”
+(restatement)
+<premises>
+<premise>Ulysses is fyuxj.</premise>
+</premises>
+<conclusion>Ulysses is fyuxj.</conclusion>
+
+“So `Ulysses is sqtkp`.”
+(forward - rule application)
+<premises>
+<premise>If Ulysses is fyuxj and Jack is not mbmpi, then Ulysses is sqtkp.</premise>
+<premise>Ulysses is fyuxj.</premise>
+<premise>Jack is not mbmpi.</premise>
+</premises>
+<conclusion>Ulysses is sqtkp.</conclusion>
+
+“Rule: `For any person X, if X is sqtkp and X is not quqfa, then X is hhgsa.`”
+(restatement)
+<premises>
+<premise>For any person X, if X is sqtkp and X is not quqfa, then X is hhgsa.</premise>
+</premises>
+<conclusion>For any person X, if X is sqtkp and X is not quqfa, then X is hhgsa.</conclusion>
+
+“If `Ulysses is sqtkp` and `Ulysses is not quqfa`, then `Ulysses is hhgsa`.”
+(universal quantifier instantiation)
+<premises>
+<premise>For any person X, if X is sqtkp and X is not quqfa, then X is hhgsa.</premise>
+</premises>
+<conclusion>If Ulysses is sqtkp and Ulysses is not quqfa, then Ulysses is hhgsa.</conclusion>
+
+“`Ulysses is not quqfa.` (Fact).”
+(restatement)
+<premises>
+<premise>Ulysses is not quqfa.</premise>
+</premises>
+<conclusion>Ulysses is not quqfa.</conclusion>
+
+“So `Ulysses is hhgsa`.”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is sqtkp and X is not quqfa, then X is hhgsa.</premise>
+<premise>Ulysses is sqtkp.</premise>
+<premise>Ulysses is not quqfa.</premise>
+</premises>
+<conclusion>Ulysses is hhgsa.</conclusion>
+
+“We need `Jack is hhgsa`.”
+(back step)
+<premises>
+<premise>If Jack is hhgsa, then Jack is not cazor.</premise>
+<premise>Jack is hhgsa.</premise>
+</premises>
+<conclusion>Jack is not cazor.</conclusion>
+
+“`If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.`”
+(restatement)
+<premises>
+<premise>If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.</premise>
+</premises>
+<conclusion>If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.</conclusion>
+
+“`If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`”
+(restatement)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+</premises>
+<conclusion>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“We know `Ulysses is kntmy`.”
+(restatement)
+<premises>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Ulysses is kntmy.</conclusion>
+
+“So `(Jack is not cmsvq and Jack is not kntmy) -> Jack is hhgsa`.”
+(back step)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Jack is not cmsvq.</premise>
+<premise>Jack is not kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“So `(Jack is not cmsvq and Jack is not kntmy) -> Jack is hhgsa`.”
+(back step)
+<premises>
+<premise>Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa.</conclusion>
+
+“We know `Jack is not cmsvq`.”
+(restatement)
+<premises>
+<premise>Jack is not cmsvq.</premise>
+</premises>
+<conclusion>Jack is not cmsvq.</conclusion>
+
+“We need `Jack is not kntmy`.”
+(back step)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Jack is not cmsvq.</premise>
+<premise>Jack is not kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“`For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.`”
+(restatement)
+<premises>
+<premise>For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.</premise>
+</premises>
+<conclusion>For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.</conclusion>
+
+“`If Jack is not fuhfb`, then `Jack is not kntmy or Jack is wayui`.”
+(universal quantifier instantiation)
+<premises>
+<premise>For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.</premise>
+</premises>
+<conclusion>If Jack is not fuhfb, then Jack is not kntmy or Jack is wayui.</conclusion>
+
+“If we can prove `Jack is not fuhfb`, we get `Jack is not kntmy` (if `Jack is not wayui`).”
+(back step)
+<premises>
+<premise>For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.</premise>
+<premise>Jack is not fuhfb.</premise>
+</premises>
+<conclusion>Jack is not kntmy or Jack is wayui.</conclusion>
+
+“If we can prove `Jack is not fuhfb`, we get `Jack is not kntmy` (if `Jack is not wayui`).”
+(back step)
+<premises>
+<premise>Jack is not kntmy or Jack is wayui.</premise>
+<premise>Jack is not wayui.</premise>
+</premises>
+<conclusion>Jack is not kntmy.</conclusion>
+
+“`Jack is not wayui.` (Fact).”
+(restatement)
+<premises>
+<premise>Jack is not wayui.</premise>
+</premises>
+<conclusion>Jack is not wayui.</conclusion>
+
+“So if `Jack is not fuhfb`, then `Jack is not kntmy`.”
+(back step)
+<premises>
+<premise>For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.</premise>
+<premise>Jack is not fuhfb.</premise>
+</premises>
+<conclusion>Jack is not kntmy or Jack is wayui.</conclusion>
+
+“So if `Jack is not fuhfb`, then `Jack is not kntmy`.”
+(back step)
+<premises>
+<premise>Jack is not kntmy or Jack is wayui.</premise>
+<premise>Jack is not wayui.</premise>
+</premises>
+<conclusion>Jack is not kntmy.</conclusion>
+
+“Do we know `Jack is not fuhfb`?”
+(back step)
+<premises>
+<premise>For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.</premise>
+<premise>Jack is not fuhfb.</premise>
+</premises>
+<conclusion>Jack is not kntmy or Jack is wayui.</conclusion>
+
+“`If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.`”
+(restatement)
+<premises>
+<premise>If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.</premise>
+</premises>
+<conclusion>If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.</conclusion>
+
+“`Ulysses is not cmsvq.` (Fact).”
+(restatement)
+<premises>
+<premise>Ulysses is not cmsvq.</premise>
+</premises>
+<conclusion>Ulysses is not cmsvq.</conclusion>
+
+“So `Jack is not fuhfb or Jack is fyuxj`.”
+(forward - rule application)
+<premises>
+<premise>If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.</premise>
+<premise>Ulysses is hhgsa.</premise>
+<premise>Ulysses is not cmsvq.</premise>
+</premises>
+<conclusion>Jack is not fuhfb or Jack is fyuxj.</conclusion>
+
+“`Jack is not fyuxj.` (Fact).”
+(restatement)
+<premises>
+<premise>Jack is not fyuxj.</premise>
+</premises>
+<conclusion>Jack is not fyuxj.</conclusion>
+
+“So `Jack is not fuhfb`.”
+(disjunctive syllogism)
+<premises>
+<premise>Jack is not fuhfb or Jack is fyuxj.</premise>
+<premise>Jack is not fyuxj.</premise>
+</premises>
+<conclusion>Jack is not fuhfb.</conclusion>
+
+“Since `Jack is not fuhfb`, `Jack is not kntmy or Jack is wayui`.”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.</premise>
+<premise>Jack is not fuhfb.</premise>
+</premises>
+<conclusion>Jack is not kntmy or Jack is wayui.</conclusion>
+
+“Since `Jack is not wayui`, `Jack is not kntmy`.”
+(disjunctive syllogism)
+<premises>
+<premise>Jack is not kntmy or Jack is wayui.</premise>
+<premise>Jack is not wayui.</premise>
+</premises>
+<conclusion>Jack is not kntmy.</conclusion>
+
+“Now back to the rule: `If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`”
+(restatement)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+</premises>
+<conclusion>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“`Jack is not cmsvq` (Fact).”
+(restatement)
+<premises>
+<premise>Jack is not cmsvq.</premise>
+</premises>
+<conclusion>Jack is not cmsvq.</conclusion>
+
+“`Ulysses is not kntmy` is False (since `Ulysses is kntmy` is Fact).”
+(restatement)
+<premises>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Ulysses is kntmy.</conclusion>
+
+“So the consequent `Jack is hhgsa or False` simplifies to `Jack is hhgsa`.”
+(forward - rule application)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Jack is not cmsvq.</premise>
+<premise>Jack is not kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“So the consequent `Jack is hhgsa or False` simplifies to `Jack is hhgsa`.”
+(disjunctive syllogism)
+<premises>
+<premise>Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa.</conclusion>
+
+“So `Jack is hhgsa` must be True.”
+(disjunctive syllogism)
+<premises>
+<premise>Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa.</conclusion>
+
+“`If Jack is hhgsa, then Jack is not cazor.`”
+(restatement)
+<premises>
+<premise>If Jack is hhgsa, then Jack is not cazor.</premise>
+</premises>
+<conclusion>If Jack is hhgsa, then Jack is not cazor.</conclusion>
+
+“Since `Jack is hhgsa` is True, `Jack is not cazor` is True.”
+(forward - rule application)
+<premises>
+<premise>If Jack is hhgsa, then Jack is not cazor.</premise>
+<premise>Jack is hhgsa.</premise>
+</premises>
+<conclusion>Jack is not cazor.</conclusion>
+
+“**Fact:** `Ulysses is fyuxj.` (Line 129 in my mental scan, explicitly listed: `Ulysses is fyuxj.`)”
+(restatement)
+<premises>
+<premise>Ulysses is fyuxj.</premise>
+</premises>
+<conclusion>Ulysses is fyuxj.</conclusion>
+
+“**Rule:** `If Jack is umvwy, then Ulysses is not fduaa.`”
+(restatement)
+<premises>
+<premise>If Jack is umvwy, then Ulysses is not fduaa.</premise>
+</premises>
+<conclusion>If Jack is umvwy, then Ulysses is not fduaa.</conclusion>
+
+“-> `Ulysses is not fduaa`.”
+(forward - rule application)
+<premises>
+<premise>If Jack is umvwy, then Ulysses is not fduaa.</premise>
+<premise>Jack is umvwy.</premise>
+</premises>
+<conclusion>Ulysses is not fduaa.</conclusion>
+
+“**Rule:** `If Ulysses is not fduaa, then Jack is not fduaa.`”
+(restatement)
+<premises>
+<premise>If Ulysses is not fduaa, then Jack is not fduaa.</premise>
+</premises>
+<conclusion>If Ulysses is not fduaa, then Jack is not fduaa.</conclusion>
+
+“-> `Jack is not fduaa`.”
+(forward - rule application)
+<premises>
+<premise>If Ulysses is not fduaa, then Jack is not fduaa.</premise>
+<premise>Ulysses is not fduaa.</premise>
+</premises>
+<conclusion>Jack is not fduaa.</conclusion>
+
+“**Rule:** `If Jack is not fduaa, then Jack is dcuop.`”
+(restatement)
+<premises>
+<premise>If Jack is not fduaa, then Jack is dcuop.</premise>
+</premises>
+<conclusion>If Jack is not fduaa, then Jack is dcuop.</conclusion>
+
+“-> `Jack is dcuop`.”
+(forward - rule application)
+<premises>
+<premise>If Jack is not fduaa, then Jack is dcuop.</premise>
+<premise>Jack is not fduaa.</premise>
+</premises>
+<conclusion>Jack is dcuop.</conclusion>
+
+“**Rule:** `For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.`”
+(restatement)
+<premises>
+<premise>For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.</premise>
+</premises>
+<conclusion>For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.</conclusion>
+
+“-> `Jack is not mbmpi or Jack is rnyce`.”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.</premise>
+<premise>Jack is dcuop.</premise>
+</premises>
+<conclusion>Jack is not mbmpi or Jack is rnyce.</conclusion>
+
+“**Fact:** `Jack is not rnyce.` (Line near end: `Jack is not rnyce.`).”
+(restatement)
+<premises>
+<premise>Jack is not rnyce.</premise>
+</premises>
+<conclusion>Jack is not rnyce.</conclusion>
+
+“So `Jack is not mbmpi`.”
+(disjunctive syllogism)
+<premises>
+<premise>Jack is not mbmpi or Jack is rnyce.</premise>
+<premise>Jack is not rnyce.</premise>
+</premises>
+<conclusion>Jack is not mbmpi.</conclusion>
+
+“**Rule:** `If Ulysses is fyuxj and Jack is not mbmpi, then Ulysses is sqtkp.`”
+(restatement)
+<premises>
+<premise>If Ulysses is fyuxj and Jack is not mbmpi, then Ulysses is sqtkp.</premise>
+</premises>
+<conclusion>If Ulysses is fyuxj and Jack is not mbmpi, then Ulysses is sqtkp.</conclusion>
+
+“`Ulysses is fyuxj` (Fact).”
+(restatement)
+<premises>
+<premise>Ulysses is fyuxj.</premise>
+</premises>
+<conclusion>Ulysses is fyuxj.</conclusion>
+
+“So `Ulysses is sqtkp`.”
+(forward - rule application)
+<premises>
+<premise>If Ulysses is fyuxj and Jack is not mbmpi, then Ulysses is sqtkp.</premise>
+<premise>Ulysses is fyuxj.</premise>
+<premise>Jack is not mbmpi.</premise>
+</premises>
+<conclusion>Ulysses is sqtkp.</conclusion>
+
+“**Rule:** `For any person X, if X is sqtkp and X is not quqfa, then X is hhgsa.`”
+(restatement)
+<premises>
+<premise>For any person X, if X is sqtkp and X is not quqfa, then X is hhgsa.</premise>
+</premises>
+<conclusion>For any person X, if X is sqtkp and X is not quqfa, then X is hhgsa.</conclusion>
+
+“**Fact:** `Ulysses is not quqfa.` (Line near end: `Ulysses is not quqfa.`).”
+(restatement)
+<premises>
+<premise>Ulysses is not quqfa.</premise>
+</premises>
+<conclusion>Ulysses is not quqfa.</conclusion>
+
+“So `Ulysses is hhgsa`.”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is sqtkp and X is not quqfa, then X is hhgsa.</premise>
+<premise>Ulysses is sqtkp.</premise>
+<premise>Ulysses is not quqfa.</premise>
+</premises>
+<conclusion>Ulysses is hhgsa.</conclusion>
+
+“**Rule:** `If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.`”
+(restatement)
+<premises>
+<premise>If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.</premise>
+</premises>
+<conclusion>If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.</conclusion>
+
+“**Fact:** `Ulysses is not cmsvq.` (Line near end: `Ulysses is not cmsvq.`).”
+(restatement)
+<premises>
+<premise>Ulysses is not cmsvq.</premise>
+</premises>
+<conclusion>Ulysses is not cmsvq.</conclusion>
+
+“So `Jack is not fuhfb or Jack is fyuxj`.”
+(forward - rule application)
+<premises>
+<premise>If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.</premise>
+<premise>Ulysses is hhgsa.</premise>
+<premise>Ulysses is not cmsvq.</premise>
+</premises>
+<conclusion>Jack is not fuhfb or Jack is fyuxj.</conclusion>
+
+“**Fact:** `Jack is not fyuxj.` (Line near end: `Jack is not fyuxj.`).”
+(restatement)
+<premises>
+<premise>Jack is not fyuxj.</premise>
+</premises>
+<conclusion>Jack is not fyuxj.</conclusion>
+
+“So `Jack is not fuhfb`.”
+(disjunctive syllogism)
+<premises>
+<premise>Jack is not fuhfb or Jack is fyuxj.</premise>
+<premise>Jack is not fyuxj.</premise>
+</premises>
+<conclusion>Jack is not fuhfb.</conclusion>
+
+“**Rule:** `For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.`”
+(restatement)
+<premises>
+<premise>For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.</premise>
+</premises>
+<conclusion>For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.</conclusion>
+
+“So `Jack is not kntmy or Jack is wayui`.”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.</premise>
+<premise>Jack is not fuhfb.</premise>
+</premises>
+<conclusion>Jack is not kntmy or Jack is wayui.</conclusion>
+
+“**Fact:** `Jack is not wayui.` (Line near end: `Jack is not wayui.`).”
+(restatement)
+<premises>
+<premise>Jack is not wayui.</premise>
+</premises>
+<conclusion>Jack is not wayui.</conclusion>
+
+“So `Jack is not kntmy`.”
+(disjunctive syllogism)
+<premises>
+<premise>Jack is not kntmy or Jack is wayui.</premise>
+<premise>Jack is not wayui.</premise>
+</premises>
+<conclusion>Jack is not kntmy.</conclusion>
+
+“**Rule:** `If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`”
+(restatement)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+</premises>
+<conclusion>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“`Jack is not cmsvq` (Fact: `Jack is not cmsvq.`).”
+(restatement)
+<premises>
+<premise>Jack is not cmsvq.</premise>
+</premises>
+<conclusion>Jack is not cmsvq.</conclusion>
+
+“`Ulysses is not kntmy` is False (Fact: `Ulysses is kntmy.`).”
+(restatement)
+<premises>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Ulysses is kntmy.</conclusion>
+
+“So `Jack is hhgsa or False` -> `Jack is hhgsa`.”
+(forward - rule application)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Jack is not cmsvq.</premise>
+<premise>Jack is not kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“So `Jack is hhgsa or False` -> `Jack is hhgsa`.”
+(disjunctive syllogism)
+<premises>
+<premise>Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa.</conclusion>
+
+“So `Jack is hhgsa`.”
+(disjunctive syllogism)
+<premises>
+<premise>Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa.</conclusion>
+
+“**Rule:** `If Jack is hhgsa, then Jack is not cazor.`”
+(restatement)
+<premises>
+<premise>If Jack is hhgsa, then Jack is not cazor.</premise>
+</premises>
+<conclusion>If Jack is hhgsa, then Jack is not cazor.</conclusion>
+
+“So `Jack is not cazor`.”
+(forward - rule application)
+<premises>
+<premise>If Jack is hhgsa, then Jack is not cazor.</premise>
+<premise>Jack is hhgsa.</premise>
+</premises>
+<conclusion>Jack is not cazor.</conclusion>
+
+“`Jack is not cmsvq` (Fact).”
+(restatement)
+<premises>
+<premise>Jack is not cmsvq.</premise>
+</premises>
+<conclusion>Jack is not cmsvq.</conclusion>
+
+“`Ulysses is kntmy` (Fact).”
+(restatement)
+<premises>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Ulysses is kntmy.</conclusion>
+
+“`Jack is not rnyce` (Fact).”
+(restatement)
+<premises>
+<premise>Jack is not rnyce.</premise>
+</premises>
+<conclusion>Jack is not rnyce.</conclusion>
+
+“`Jack is not fyuxj` (Fact).”
+(restatement)
+<premises>
+<premise>Jack is not fyuxj.</premise>
+</premises>
+<conclusion>Jack is not fyuxj.</conclusion>
+
+“`Ulysses is not quqfa` (Fact).”
+(restatement)
+<premises>
+<premise>Ulysses is not quqfa.</premise>
+</premises>
+<conclusion>Ulysses is not quqfa.</conclusion>
+
+“`Ulysses is fyuxj` (Fact).”
+(restatement)
+<premises>
+<premise>Ulysses is fyuxj.</premise>
+</premises>
+<conclusion>Ulysses is fyuxj.</conclusion>
+
+“`Jack is not wayui` (Fact).”
+(restatement)
+<premises>
+<premise>Jack is not wayui.</premise>
+</premises>
+<conclusion>Jack is not wayui.</conclusion>
+
+“`Ulysses is not cmsvq` (Fact).”
+(restatement)
+<premises>
+<premise>Ulysses is not cmsvq.</premise>
+</premises>
+<conclusion>Ulysses is not cmsvq.</conclusion>
+
+“`Jack is not fduaa` (Derived from `Jack is umvwy`).”
+(forward - rule application)
+<premises>
+<premise>If Jack is umvwy, then Ulysses is not fduaa.</premise>
+<premise>Jack is umvwy.</premise>
+</premises>
+<conclusion>Ulysses is not fduaa.</conclusion>
+
+“`Jack is not fduaa` (Derived from `Jack is umvwy`).”
+(forward - rule application)
+<premises>
+<premise>If Ulysses is not fduaa, then Jack is not fduaa.</premise>
+<premise>Ulysses is not fduaa.</premise>
+</premises>
+<conclusion>Jack is not fduaa.</conclusion>
+
+“`Jack is dcuop` (Derived from `Jack is not fduaa`).”
+(forward - rule application)
+<premises>
+<premise>If Jack is not fduaa, then Jack is dcuop.</premise>
+<premise>Jack is not fduaa.</premise>
+</premises>
+<conclusion>Jack is dcuop.</conclusion>
+
+“`Jack is not mbmpi` (Derived from `Jack is dcuop` and `Jack is not rnyce`).”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is dcuop, then X is not mbmpi or X is rnyce.</premise>
+<premise>Jack is dcuop.</premise>
+</premises>
+<conclusion>Jack is not mbmpi or Jack is rnyce.</conclusion>
+
+“`Jack is not mbmpi` (Derived from `Jack is dcuop` and `Jack is not rnyce`).”
+(disjunctive syllogism)
+<premises>
+<premise>Jack is not mbmpi or Jack is rnyce.</premise>
+<premise>Jack is not rnyce.</premise>
+</premises>
+<conclusion>Jack is not mbmpi.</conclusion>
+
+“`Ulysses is sqtkp` (Derived from `Ulysses is fyuxj` and `Jack is not mbmpi`).”
+(forward - rule application)
+<premises>
+<premise>If Ulysses is fyuxj and Jack is not mbmpi, then Ulysses is sqtkp.</premise>
+<premise>Ulysses is fyuxj.</premise>
+<premise>Jack is not mbmpi.</premise>
+</premises>
+<conclusion>Ulysses is sqtkp.</conclusion>
+
+“`Ulysses is hhgsa` (Derived from `Ulysses is sqtkp` and `Ulysses is not quqfa`).”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is sqtkp and X is not quqfa, then X is hhgsa.</premise>
+<premise>Ulysses is sqtkp.</premise>
+<premise>Ulysses is not quqfa.</premise>
+</premises>
+<conclusion>Ulysses is hhgsa.</conclusion>
+
+“`Jack is not fuhfb` (Derived from `Ulysses is hhgsa` and `Jack is not fyuxj`).”
+(forward - rule application)
+<premises>
+<premise>If Ulysses is hhgsa and Ulysses is not cmsvq, then Jack is not fuhfb or Jack is fyuxj.</premise>
+<premise>Ulysses is hhgsa.</premise>
+<premise>Ulysses is not cmsvq.</premise>
+</premises>
+<conclusion>Jack is not fuhfb or Jack is fyuxj.</conclusion>
+
+“`Jack is not fuhfb` (Derived from `Ulysses is hhgsa` and `Jack is not fyuxj`).”
+(disjunctive syllogism)
+<premises>
+<premise>Jack is not fuhfb or Jack is fyuxj.</premise>
+<premise>Jack is not fyuxj.</premise>
+</premises>
+<conclusion>Jack is not fuhfb.</conclusion>
+
+“`Jack is not kntmy` (Derived from `Jack is not fuhfb` and `Jack is not wayui`).”
+(forward - rule application)
+<premises>
+<premise>For any person X, if X is not fuhfb, then X is not kntmy or X is wayui.</premise>
+<premise>Jack is not fuhfb.</premise>
+</premises>
+<conclusion>Jack is not kntmy or Jack is wayui.</conclusion>
+
+“`Jack is not kntmy` (Derived from `Jack is not fuhfb` and `Jack is not wayui`).”
+(disjunctive syllogism)
+<premises>
+<premise>Jack is not kntmy or Jack is wayui.</premise>
+<premise>Jack is not wayui.</premise>
+</premises>
+<conclusion>Jack is not kntmy.</conclusion>
+
+“`Jack is hhgsa` (Derived from `Jack is not cmsvq`, `Jack is not kntmy`, `Ulysses is kntmy`).”
+(forward - rule application)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Jack is not cmsvq.</premise>
+<premise>Jack is not kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“`Jack is hhgsa` (Derived from `Jack is not cmsvq`, `Jack is not kntmy`, `Ulysses is kntmy`).”
+(disjunctive syllogism)
+<premises>
+<premise>Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa.</conclusion>
+
+“`Jack is not cazor` (Derived from `Jack is hhgsa`).”
+(forward - rule application)
+<premises>
+<premise>If Jack is hhgsa, then Jack is not cazor.</premise>
+<premise>Jack is hhgsa.</premise>
+</premises>
+<conclusion>Jack is not cazor.</conclusion>
+
+“One check: `If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.`”
+(restatement)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+</premises>
+<conclusion>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“Therefore Q must be True.”
+(forward - rule application)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Jack is not cmsvq.</premise>
+<premise>Jack is not kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
+“Therefore Q must be True.”
+(disjunctive syllogism)
+<premises>
+<premise>Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa.</conclusion>
+
+“So `Jack is hhgsa` is True.”
+(disjunctive syllogism)
+<premises>
+<premise>Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa.</conclusion>
+
+“So `Jack is not cazor` is True.”
+(forward - rule application)
+<premises>
+<premise>If Jack is hhgsa, then Jack is not cazor.</premise>
+<premise>Jack is hhgsa.</premise>
+</premises>
+<conclusion>Jack is not cazor.</conclusion>
