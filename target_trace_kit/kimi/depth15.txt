@@ -1,0 +1,273 @@
+I need determine if Wendy is nppmz provable. Should parse facts. Should be careful logic. I have candidate Wendy nppmz.
+(goal restatement, no conversion necessary)
+
+Relevant rule: If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.
+(restatement)
+
+Given Wendy not ftbji.
+(restatement)
+
+Should have Wendy qterf.
+(back step)
+
+Rule: If Wendy is zmjut, then Wendy is qterf.
+(restatement)
+
+Should have Wendy zmjut.
+(back step)
+
+Rule: For any person X, if X is pdazq, then X is zmjut.
+(restatement)
+
+Should have Wendy pdazq.
+(back step: universal quantifier)
+
+Rule: If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.
+(restatement)
+
+Tina not ftbji given.
+(restatement)
+
+Should have Wendy xiofh.
+(back step)
+
+Rule: If Tina is zmjut, then Wendy is xiofh.
+(restatement)
+
+Should have Tina zmjut.
+(back step)
+
+Tina pdazq via if Tina xiofh and Tina qterf then Tina pdazq.
+(back step: universal quantifier)
+(restatement)
+
+Tina qterf given.
+(restatement)
+
+Should have Tina xiofh.
+(back step)
+
+Rule: If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.
+(restatement)
+
+Wendy not sfidp given, Wendy not sgxhi given.
+(restatement)
+
+Should have Tina not sfidp?
+(back step: disjunctive syllogism)
+(back step: universal quantifier)
+
+Can derive perhaps via Tina wwapu? I'll map.
+(not parseable)
+
+Alternative Tina xiofh could derive from disjunction with Tina not sfidp.
+(back step: disjunctive syllogism)
+(back step: universal quantifier)
+
+Should establish Tina not sfidp likely via wwapu and universal if wwapu then not sfidp.
+(restatement)
+(back step: universal quantifier)
+
+Tina sgxhi leads Tina wwapu or Wendy not xwlta.
+(restatement)
+
+Wendy xwlta given, so if Tina sgxhi then Tina wwapu.
+(restatement)
+(forward step: disjunctive syllogism)
+
+Tina sgxhi from pyfha rule: For any person X, if X is not pyfha, then X is sgxhi or X is not kacev.
+(restatement)
+(back step: universal quantifier)
+
+Tina kacev given, so if Tina not pyfha then Tina sgxhi.
+(restatement)
+(back step: disjunctive syllogism)
+
+Tina not pyfha from If Tina not xwlta and Wendy not nsbpv, then Tina not pyfha.
+(restatement)
+
+Tina not xwlta given.
+(restatement)
+
+Should have Wendy not nsbpv.
+(back step)
+
+Can derive via Wendy jrycg and Tina jrycg rule, or Tina qillo etc.
+(not parseable)
+
+Wendy jrycg perhaps via Tina fnrkq & hdyjo then Wendy fnrkq, then Wendy hdyjo, not jrycg. Hmm.
+(restatement)
+(forward ste[])
+
+Wendy not nsbpv could derive from If Tina qillo and Tina jrycg then Wendy not nsbpv or Wendy qillo.
+(restatement)
+
+Wendy not qillo given, Tina jrycg given.
+(restatement)
+(restatement)
+
+Should have Tina qillo.
+(back step: disjunctive syllogism)
+(back step)
+
+From If Tina not nsbpv and Wendy gnhva then Wendy jrycg or Tina qillo.
+(restatement)
+
+Wendy gnhva given.
+(restatement)
+
+Tina gnhva -> Tina not nsbpv.
+(restatement)
+
+Tina not nsbpv, Wendy gnhva.
+(restatement)
+
+Rule gives Wendy jrycg or Tina qillo. Not immediately qillo.
+(not parseable)
+
+Could use Wendy jrycg branch with Tina jrycg to get Wendy not nsbpv or Wendy qillo; Wendy not qillo, so Wendy not nsbpv.
+(forward step)
+(forward step: disjunctive syllogism)
+
+If Tina qillo branch, same rule Tina qillo & Tina jrycg gives Wendy not nsbpv or Wendy qillo -> Wendy not nsbpv.
+(forward step)
+(forward step: disjunctive syllogism)
+
+So either branch yields Wendy not nsbpv. Nice.
+(case combination)
+
+Then Tina not pyfha.
+(forward step)
+
+Then Tina sgxhi or not kacev; kacev so sgxhi.
+(forward step)
+(forward step: disjunctive syllogism)
+
+Then Tina wwapu or Wendy not xwlta; Wendy xwlta so Tina wwapu.
+(forward step)
+(forward step: disjunctive syllogism)
+
+Then Tina not sfidp.
+(forward step)
+
+Then with Wendy not sfidp, get Tina xiofh or Wendy sgxhi; Wendy not sgxhi so Tina xiofh.
+(forward step)
+(forward step: disjunctive syllogism)
+
+Tina qterf -> Tina pdazq -> Tina zmjut -> Wendy xiofh.
+(forward step)
+(forward step)
+(forward step)
+
+Tina not ftbji & Wendy xiofh -> Wendy pdazq -> Wendy zmjut -> Wendy qterf.
+(forward step)
+(forward step)
+(forward step)
+
+Wendy not ftbji & qterf -> Wendy nppmz.
+(forward step)
+
+So yes likely. Should verify no trick: classical logic? These tasks often require forward chaining with disjunction and negation. Make sure chain valid. I'll inspect all facts and derive carefully. Candidate likely designed yes with long chain.
+(not parseable)
+
+Should confirm no alternative issue: "For any X, if X is not ctwvo, then X is lypmt."
+(restatement)
+
+Tina mdsfx -> not ctwvo -> Tina lypmt.
+(restatement)
+(restatement)
+
+Tina qzdnn & Wendy lypmt -> Tina not bnqjx.
+(restatement)
+
+Wendy lypmt?
+(back step)
+
+Should have Wendy not ctwvo perhaps via Wendy not dwzge and Wendy mdsfx.
+(restatement)
+
+Tina lypmt -> Wendy not dwzge.
+(restatement)
+
+Wendy mdsfx given.
+(restatement)
+
+So Wendy not ctwvo -> Wendy lypmt.
+(restatement)
+
+Then Tina qzdnn & Wendy lypmt -> Tina not bnqjx.
+(restatement)
+
+Then if Tina not bnqjx -> Wendy not ckzyq or Tina not fmjpc.
+(restatement)
+
+Tina fmjpc given, so Wendy not ckzyq.
+(restatement)
+(forward step: disjunctive syllogism)
+
+Then universal if not ckzyq -> yxcbs or not tezzi.
+(restatement)
+
+Wendy tezzi given, so Wendy yxcbs.
+(restatement)
+(restatement)
+
+Then Wendy yxcbs -> Wendy not bnqjx.
+(restatement)
+
+Wendy not fmjpc given.
+(restatement)
+
+If Wendy not bnqjx and Wendy not fmjpc -> Tina not fvdzx.
+(restatement)
+
+Universal if X not fvdzx -> X not byvbm or X vofjb.
+(restatement)
+
+Tina not fvdzx and Tina byvbm given -> Tina vofjb.
+(forward step: universal quantifier)
+(forward step: disjunctive syllogism)
+
+Tina vofjb -> Tina kceny (irrelevant).
+(restatement)
+
+For Wendy? Wendy not fvdzx? Not needed perhaps. This chain might derive other things. Could be needed for Wendy qterf? Perhaps another route. I'll map entire relevant chain to ensure my chain uses no unsupported assumptions.
+(not parseable)
+
+Start:
+Tina gnhva given. Rule If Tina gnhva then Tina not nsbpv. So T ¬nsbpv.
+Wendy gnhva given.
+Rule If Tina not nsbpv and Wendy gnhva then Wendy jrycg or Tina qillo. So W jrycg ∨ T qillo.
+Tina jrycg given, Wendy not qillo given.
+Case W jrycg: Rule If Wendy jrycg and Tina jrycg then Wendy not nsbpv or Wendy qillo. Since W ¬qillo, W ¬nsbpv.
+Case T qillo: Rule If Tina qillo and Tina jrycg then Wendy not nsbpv or Wendy qillo. Same W ¬nsbpv.
+W ¬nsbpv valid by disjunction elimination. In forward-chaining system perhaps can derive via resolution? These tasks often generated with rules and facts, statement provable in first-order logic. Yes.
+
+Tina not xwlta given. With W ¬nsbpv -> T ¬pyfha.
+Tina kacev given. Universal person rule: if T ¬pyfha then T sgxhi ∨ T ¬kacev. Since T kacev, get T sgxhi.
+If T sgxhi then T wwapu ∨ W ¬xwlta. W xwlta given, so T wwapu.
+Universal if X wwapu then X ¬sfidp. So T ¬sfidp.
+W ¬sfidp given. Rule if W ¬sfidp and T ¬sfidp then T xiofh ∨ W sgxhi. W ¬sgxhi given, so T xiofh.
+T qterf given. Rule if T xiofh & T qterf then T pdazq.
+Universal pdazq -> zmjut, so T zmjut.
+If T zmjut then W xiofh.
+T ¬ftbji given. If T ¬ftbji & W xiofh then W pdazq.
+W pdazq -> W zmjut.
+If W zmjut then W qterf.
+W ¬ftbji given. If W ¬ftbji & W qterf then W nppmz.
+Yes. Candidate provable.
+
+I'll output exactly <answer>yes</answer>. Before finalize, consider whether any semantics treat "or" inclusive and negation as failure? Usually these tasks from logical reasoning generated, need answer yes/no. My proof solid classical. Could there be an easier chain via Wendy qterf? Only rule W zmjut -> qterf. I got it. Check all predicates exact spelling:
+- Wendy is not ftbji. yes.
+- If Wendy is not ftbji and Wendy is qterf, then Wendy is nppmz.
+- If Wendy is zmjut, then Wendy is qterf.
+- For any person X, if X is pdazq, then X is zmjut.
+- If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.
+- If Tina is zmjut, then Wendy is xiofh.
+- If Tina is xiofh and Tina is qterf, then Tina is pdazq.
+- Tina qterf yes.
+- Tina xiofh from disjunction.
+All good.
+
+Should have no explanation per requested format. Respond yes.
+(not parseable)
