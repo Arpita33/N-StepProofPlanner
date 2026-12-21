@@ -408,6 +408,14 @@ The user wants to determine if the statement "Jack is not cazor" is true based o
 </premises>
 <conclusion>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</conclusion>
 
+“Maybe `Ulysses is kntmy` is true?”
+(back step)
+<premises>
+<premise>Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Ulysses is kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa.</conclusion>
+
 “**Fact:** `Ulysses is kntmy.` (Found near the end of the text).”
 (restatement)
 <premises>
@@ -480,6 +488,15 @@ The user wants to determine if the statement "Jack is not cazor" is true based o
 <premise>Ulysses is kntmy.</premise>
 </premises>
 <conclusion>Ulysses is kntmy.</conclusion>
+
+“`Jack is not kntmy.`? I need to check if this is explicitly stated or derivable.”
+(back step)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Jack is not cmsvq.</premise>
+<premise>Jack is not kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa or Ulysses is not kntmy.</conclusion>
 
 “There is a rule: `If Jack is not krfmk and Jack is lfbrn, then Jack is fyywl or Jack is ugztk.`”
 (universal quantifier instantiation)
@@ -561,6 +578,15 @@ The user wants to determine if the statement "Jack is not cazor" is true based o
 </premises>
 <conclusion>Jack is hhgsa.</conclusion>
 
+“Wait, I need to check if `Jack is not kntmy` is derivable.”
+(back step)
+<premises>
+<premise>If Jack is not cmsvq and Jack is not kntmy, then Jack is hhgsa or Ulysses is not kntmy.</premise>
+<premise>Jack is not cmsvq.</premise>
+<premise>Jack is not kntmy.</premise>
+</premises>
+<conclusion>Jack is hhgsa or Ulysses is not kntmy.</conclusion>
+
 “Let's check the rule: `If Jack is not ayvho and Jack is kmyjr, then Ulysses is not cgzpu or Ulysses is kmyjr.`”
 (restatement)
 <premises>
@@ -624,6 +650,14 @@ The user wants to determine if the statement "Jack is not cazor" is true based o
 <premise>If Ulysses is not fduaa, then Jack is not fduaa.</premise>
 </premises>
 <conclusion>If Ulysses is not fduaa, then Jack is not fduaa.</conclusion>
+
+“`Ulysses is not fduaa`?”
+(back step)
+<premises>
+<premise>If Ulysses is not fduaa, then Jack is not fduaa.</premise>
+<premise>Ulysses is not fduaa.</premise>
+</premises>
+<conclusion>Jack is not fduaa.</conclusion>
 
 “Fact: `If Jack is umvwy, then Ulysses is not fduaa.`”
 (restatement)
@@ -712,6 +746,14 @@ The user wants to determine if the statement "Jack is not cazor" is true based o
 <premise>If Jack is not pivfr, then Ulysses is fysgu or Jack is not xbrse.</premise>
 </premises>
 <conclusion>If Jack is not pivfr, then Ulysses is fysgu or Jack is not xbrse.</conclusion>
+
+“`Jack is not pivfr`?”
+(back step)
+<premises>
+<premise>If Jack is not pivfr, then Ulysses is fysgu or Jack is not xbrse.</premise>
+<premise>Jack is not pivfr.</premise>
+</premises>
+<conclusion>Ulysses is fysgu or Jack is not xbrse.</conclusion>
 
 “`If Ulysses is eswqh and Jack is fpsst, then Ulysses is not pivfr or Jack is uusap.`”
 (restatement)
@@ -936,6 +978,15 @@ The user wants to determine if the statement "Jack is not cazor" is true based o
 </premises>
 <conclusion>Jack is not uzduh.</conclusion>
 
+“`Jack is not kpfjq`?”
+(back step)
+<premises>
+<premise>For any person X, if X is not uzduh and X is not kpfjq, then X is bjlym.</premise>
+<premise>Jack is not uzduh.</premise>
+<premise>Jack is not kpfjq.</premise>
+</premises>
+<conclusion>Jack is bjlym.</conclusion>
+
 “`If Ulysses is umvwy, then Jack is not kpfjq.`”
 (restatement)
 <premises>
@@ -972,6 +1023,14 @@ The user wants to determine if the statement "Jack is not cazor" is true based o
 <premise>If Ulysses is not mbmpi, then Jack is gmnff.</premise>
 </premises>
 <conclusion>If Ulysses is not mbmpi, then Jack is gmnff.</conclusion>
+
+“`Ulysses is not mbmpi`?”
+(back step)
+<premises>
+<premise>If Ulysses is not mbmpi, then Jack is gmnff.</premise>
+<premise>Ulysses is not mbmpi.</premise>
+</premises>
+<conclusion>Jack is gmnff.</conclusion>
 
 “`If Jack is atxva and Ulysses is sdtfw, then Ulysses is dcuop or Ulysses is atxva.`”
 (restatement)
@@ -1204,6 +1263,15 @@ The user wants to determine if the statement "Jack is not cazor" is true based o
 </premises>
 <conclusion>If Ulysses is not mbmpi, then Jack is gmnff.</conclusion>
 
+“Is `Jack is sqtkp` true?”
+(back step)
+<premises>
+<premise>For any person X, if X is sqtkp and X is not quqfa, then X is hhgsa.</premise>
+<premise>Jack is sqtkp.</premise>
+<premise>Jack is not quqfa.</premise>
+</premises>
+<conclusion>Jack is hhgsa.</conclusion>
+
 “`If Ulysses is fyuxj and Jack is not mbmpi, then Ulysses is sqtkp.`”
 (restatement)
 <premises>
@@ -1402,6 +1470,14 @@ The user wants to determine if the statement "Jack is not cazor" is true based o
 <premise>Ulysses is not cmsvq.</premise>
 </premises>
 <conclusion>Jack is not fuhfb or Jack is fyuxj.</conclusion>
+
+“`Jack is fyuxj`?”
+(back step)
+<premises>
+<premise>Jack is not fuhfb or Jack is fyuxj.</premise>
+<premise>Jack is not fyuxj.</premise>
+</premises>
+<conclusion>Jack is not fuhfb.</conclusion>
 
 “`Jack is not fyuxj.` (Fact).”
 (restatement)

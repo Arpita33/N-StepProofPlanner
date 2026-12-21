@@ -870,6 +870,21 @@ The logic holds up. The statement is provable.
 </premises>
 <conclusion>For any person X, if X is pdazq, then X is zmjut.</conclusion>
 
+“Rule 17 concludes "Tina is pdazq".”
+(back step — implicit dependency)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+<premise>Tina is pdazq.</premise>
+</premises>
+<conclusion>Tina is zmjut.</conclusion>
+
+“Rule 17 concludes "Tina is pdazq".”
+(restatement)
+<premises>
+<premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+</premises>
+<conclusion>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</conclusion>
+
 “Let's check Rule 17 again: "If Tina is xiofh and Tina is qterf, then Tina is pdazq."”
 (restatement)
 <premises>
@@ -1019,12 +1034,19 @@ The logic holds up. The statement is provable.
 </premises>
 <conclusion>If Tina is zmjut, then Wendy is xiofh.</conclusion>
 
-“Let's re-read Rule 38: "If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi." This gives a disjunction.”
+“Let's re-read Rule 38: "If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi."”
 (restatement)
 <premises>
 <premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
 </premises>
 <conclusion>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+“Only Rule 17 concludes "Tina is pdazq".”
+(restatement)
+<premises>
+<premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+</premises>
+<conclusion>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</conclusion>
 
 “Rule 52 concludes "X is zmjut" if "X is pdazq".”
 (restatement)
@@ -1033,12 +1055,47 @@ The logic holds up. The statement is provable.
 </premises>
 <conclusion>For any person X, if X is pdazq, then X is zmjut.</conclusion>
 
+“Rule 17 concludes "Tina is pdazq".”
+(restatement)
+<premises>
+<premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+</premises>
+<conclusion>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</conclusion>
+
 “Rule 95: If Tina is zmjut -> Wendy is xiofh.”
 (restatement)
 <premises>
 <premise>If Tina is zmjut, then Wendy is xiofh.</premise>
 </premises>
 <conclusion>If Tina is zmjut, then Wendy is xiofh.</conclusion>
+
+“Rule 38: If Wendy is not sfidp and Tina is not sfidp -> ... or Wendy is sgxhi.”
+(restatement)
+<premises>
+<premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+</premises>
+<conclusion>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+“Rule 17: ... then Tina is pdazq.”
+(restatement)
+<premises>
+<premise>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</premise>
+</premises>
+<conclusion>If Tina is xiofh and Tina is qterf, then Tina is pdazq.</conclusion>
+
+“Rule 24: ... then Wendy is pdazq.”
+(restatement)
+<premises>
+<premise>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</premise>
+</premises>
+<conclusion>If Tina is not ftbji and Wendy is xiofh, then Wendy is pdazq.</conclusion>
+
+“Rule 52: ... then X is zmjut.”
+(restatement)
+<premises>
+<premise>For any person X, if X is pdazq, then X is zmjut.</premise>
+</premises>
+<conclusion>For any person X, if X is pdazq, then X is zmjut.</conclusion>
 
 “Rule 61: If Wendy is zmjut, then Wendy is qterf.”
 (restatement)
@@ -1053,6 +1110,13 @@ The logic holds up. The statement is provable.
 <premise>If Tina is zmjut, then Wendy is xiofh.</premise>
 </premises>
 <conclusion>If Tina is zmjut, then Wendy is xiofh.</conclusion>
+
+“Rule 38: ... then Tina is xiofh or Wendy is sgxhi.”
+(restatement)
+<premises>
+<premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+</premises>
+<conclusion>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</conclusion>
 
 “"Wendy is not ftbji" (Fact 43 - OK)”
 (restatement)
@@ -1177,6 +1241,27 @@ The logic holds up. The statement is provable.
 </premises>
 <conclusion>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</conclusion>
 
+“the rule is "Tina is xiofh OR Wendy is sgxhi"”
+(restatement)
+<premises>
+<premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+</premises>
+<conclusion>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+“Rule 38 is the only one with "Tina is xiofh" in the consequent.”
+(restatement)
+<premises>
+<premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+</premises>
+<conclusion>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</conclusion>
+
+“Antecedent of Rule 38: "Wendy is not sfidp" AND "Tina is not sfidp".”
+(restatement)
+<premises>
+<premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+</premises>
+<conclusion>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</conclusion>
+
 “Fact 50: **Wendy is not sfidp.** (OK).”
 (restatement)
 <premises>
@@ -1191,6 +1276,15 @@ The logic holds up. The statement is provable.
 </premises>
 <conclusion>Tina is fmjpc.</conclusion>
 
+“I need to check if "Tina is not sfidp" is true.”
+(back step)
+<premises>
+<premise>If Wendy is not sfidp and Tina is not sfidp, then Tina is xiofh or Wendy is sgxhi.</premise>
+<premise>Wendy is not sfidp.</premise>
+<premise>Tina is not sfidp.</premise>
+</premises>
+<conclusion>Tina is xiofh or Wendy is sgxhi.</conclusion>
+
 “I see "Wendy is not sfidp" (Fact 50).”
 (restatement)
 <premises>
@@ -1204,6 +1298,13 @@ The logic holds up. The statement is provable.
 <premise>Tina is fmjpc.</premise>
 </premises>
 <conclusion>Tina is fmjpc.</conclusion>
+
+“I see "Tina is not spljd" (Rule 33 antecedent).”
+(restatement)
+<premises>
+<premise>If Tina is not spljd and Tina is msvpn, then Tina is not slbdq or Wendy is dctfu.</premise>
+</premises>
+<conclusion>If Tina is not spljd and Tina is msvpn, then Tina is not slbdq or Wendy is dctfu.</conclusion>
 
 “Let's check Fact 53: Wendy is xwlta.”
 (restatement)
@@ -1253,6 +1354,13 @@ The logic holds up. The statement is provable.
 <premise>Tina is frgbe.</premise>
 </premises>
 <conclusion>Tina is frgbe.</conclusion>
+
+“the rule is "If Tina is not yqrah and X is frgbe".”
+(restatement)
+<premises>
+<premise>For any X, if Tina is not yqrah and X is frgbe, then X is okqgb.</premise>
+</premises>
+<conclusion>For any X, if Tina is not yqrah and X is frgbe, then X is okqgb.</conclusion>
 
 “Wendy is not yqrah (Fact 70).”
 (restatement)
@@ -1335,6 +1443,20 @@ The logic holds up. The statement is provable.
 </premises>
 <conclusion>Tina is sbiid.</conclusion>
 
+“Fact 100: If Wendy is not sbiid...”
+(restatement)
+<premises>
+<premise>If Wendy is not sbiid, then Wendy is not rzpms or Tina is not yqrah.</premise>
+</premises>
+<conclusion>If Wendy is not sbiid, then Wendy is not rzpms or Tina is not yqrah.</conclusion>
+
+“Rule 100: If Wendy is not sbiid -> ...”
+(restatement)
+<premises>
+<premise>If Wendy is not sbiid, then Wendy is not rzpms or Tina is not yqrah.</premise>
+</premises>
+<conclusion>If Wendy is not sbiid, then Wendy is not rzpms or Tina is not yqrah.</conclusion>
+
 “Wait, Fact 6 says "Tina is sbiid".”
 (restatement)
 <premises>
@@ -1349,7 +1471,7 @@ The logic holds up. The statement is provable.
 </premises>
 <conclusion>If Wendy is hdyjo, then Wendy is not sbiid or Tina is not sbiid.</conclusion>
 
-“Since Tina IS sbiid (Fact 6), "Tina is not sbiid" is False.”
+“Tina IS sbiid (Fact 6)”
 (restatement)
 <premises>
 <premise>Tina is sbiid.</premise>
@@ -1423,6 +1545,13 @@ The logic holds up. The statement is provable.
 </premises>
 <conclusion>Wendy is not sgxhi.</conclusion>
 
+“Rule 100: If Wendy is not sbiid -> ... or Tina is not yqrah.”
+(restatement)
+<premises>
+<premise>If Wendy is not sbiid, then Wendy is not rzpms or Tina is not yqrah.</premise>
+</premises>
+<conclusion>If Wendy is not sbiid, then Wendy is not rzpms or Tina is not yqrah.</conclusion>
+
 “Rule 70: Wendy is not yqrah.”
 (restatement)
 <premises>
@@ -1454,6 +1583,13 @@ The logic holds up. The statement is provable.
 <conclusion>Tina is okqgb.</conclusion>
 
 “Let's check Fact 100 again. "If Wendy is not sbiid, then Wendy is not rzpms or Tina is not yqrah."”
+(restatement)
+<premises>
+<premise>If Wendy is not sbiid, then Wendy is not rzpms or Tina is not yqrah.</premise>
+</premises>
+<conclusion>If Wendy is not sbiid, then Wendy is not rzpms or Tina is not yqrah.</conclusion>
+
+“Rule 100 is the only one mentioning "Tina is not yqrah" in the consequent.”
 (restatement)
 <premises>
 <premise>If Wendy is not sbiid, then Wendy is not rzpms or Tina is not yqrah.</premise>
@@ -1901,6 +2037,14 @@ The logic holds up. The statement is provable.
 <premise>Tina is nnxlv.</premise>
 </premises>
 <conclusion>Tina is not gqpjf.</conclusion>
+
+“Is "Tina is not aebzz" true?”
+(back step)
+<premises>
+<premise>If Tina is not aebzz, then Tina is nnxlv.</premise>
+<premise>Tina is not aebzz.</premise>
+</premises>
+<conclusion>Tina is nnxlv.</conclusion>
 
 “Fact 93: "Tina is not bqnqf."”
 (restatement)
@@ -2424,6 +2568,14 @@ The logic holds up. The statement is provable.
 </premises>
 <conclusion>For any X, if Wendy is qzdnn, then X is not byvbm or X is vofjb.</conclusion>
 
+“Do we know Wendy is qzdnn?”
+(back step)
+<premises>
+<premise>For any X, if Wendy is qzdnn, then X is not byvbm or X is vofjb.</premise>
+<premise>Wendy is qzdnn.</premise>
+</premises>
+<conclusion>Tina is not byvbm or Tina is vofjb.</conclusion>
+
 “Fact 4: "Tina is qzdnn."”
 (restatement)
 <premises>
@@ -2877,6 +3029,14 @@ The logic holds up. The statement is provable.
 </premises>
 <conclusion>If Tina is not nsbpv and Wendy is gnhva, then Wendy is jrycg or Tina is qillo.</conclusion>
 
+“We know "Tina is not nsbpv" (Rule 67 + Fact 55).”
+(forward - rule application)
+<premises>
+<premise>If Tina is gnhva, then Tina is not nsbpv.</premise>
+<premise>Tina is gnhva.</premise>
+</premises>
+<conclusion>Tina is not nsbpv.</conclusion>
+
 “We know "Wendy is gnhva" (Fact 40).”
 (restatement)
 <premises>
@@ -3032,6 +3192,14 @@ The logic holds up. The statement is provable.
 <premise>Tina is qterf.</premise>
 </premises>
 <conclusion>Tina is pdazq.</conclusion>
+
+“Is "Wendy is sgxhi" False?”
+(back step)
+<premises>
+<premise>Tina is xiofh or Wendy is sgxhi.</premise>
+<premise>Wendy is not sgxhi.</premise>
+</premises>
+<conclusion>Tina is xiofh.</conclusion>
 
 “Fact 101: "Wendy is not sgxhi."”
 (restatement)

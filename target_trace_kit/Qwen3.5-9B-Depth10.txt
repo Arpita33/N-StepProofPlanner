@@ -620,7 +620,7 @@ Therefore, the answer is yes.
 </premises>
 <conclusion>If Yvonne is loptb, then Zach is loptb or Zach is uazpx.</conclusion>
 
-“Fact 86: "If Yvonne is loptb, then Zach is loptb or Zach is uazpx." (Wait, Fact 83 and 86 are duplicates or I misread.)”
+“Fact 86: "If Yvonne is loptb, then Zach is loptb or Zach is uazpx."”
 (restatement)
 <premises>
 <premise>If Yvonne is loptb, then Zach is loptb or Zach is uazpx.</premise>
@@ -1201,7 +1201,14 @@ Therefore, the answer is yes.
 </premises>
 <conclusion>Zach is kwngo.</conclusion>
 
-“$\neg L$ (not lqrfg) - *Wait, Fact 71 says "Zach is not lqrfg".”
+“$\neg L$ (not lqrfg)”
+(restatement)
+<premises>
+<premise>Zach is not lqrfg.</premise>
+</premises>
+<conclusion>Zach is not lqrfg.</conclusion>
+
+“Fact 71 says "Zach is not lqrfg".”
 (restatement)
 <premises>
 <premise>Zach is not lqrfg.</premise>
@@ -1314,6 +1321,20 @@ Therefore, the answer is yes.
 </premises>
 <conclusion>If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo.</conclusion>
 
+“This says "If Zach is rhijc".”
+(restatement)
+<premises>
+<premise>If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo.</premise>
+</premises>
+<conclusion>If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo.</conclusion>
+
+“the rule says "If Zach is rhijc".”
+(restatement)
+<premises>
+<premise>If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo.</premise>
+</premises>
+<conclusion>If Zach is rhijc, then Yvonne is gtwsb or Zach is not kwngo.</conclusion>
+
 “Fact 94: If Yvonne is rhijc, then Yvonne is not kwngo. ($Rh \to \neg K$).”
 (restatement)
 <premises>
@@ -1363,6 +1384,15 @@ Therefore, the answer is yes.
 <premise>Yvonne is wavlq.</premise>
 </premises>
 <conclusion>Yvonne is wavlq.</conclusion>
+
+“Is Yvonne lqrfg?”
+(back step)
+<premises>
+<premise>If Yvonne is wavlq and Yvonne is not lqrfg, then Yvonne is not oxtvn or Zach is biefh.</premise>
+<premise>Yvonne is wavlq.</premise>
+<premise>Yvonne is not lqrfg.</premise>
+</premises>
+<conclusion>Yvonne is not oxtvn or Zach is biefh.</conclusion>
 
 “Fact 70: Zach is not ojdta.”
 (restatement)
@@ -1420,6 +1450,22 @@ Therefore, the answer is yes.
 </premises>
 <conclusion>Yvonne is wavlq.</conclusion>
 
+“Is Yvonne lqrfg?”
+(back step)
+<premises>
+<premise>If Yvonne is wavlq and Yvonne is not lqrfg, then Yvonne is not oxtvn or Zach is biefh.</premise>
+<premise>Yvonne is wavlq.</premise>
+<premise>Yvonne is not lqrfg.</premise>
+</premises>
+<conclusion>Yvonne is not oxtvn or Zach is biefh.</conclusion>
+
+“Let's check Fact 74 again: "If Yvonne is wavlq and Yvonne is not lqrfg...".”
+(restatement)
+<premises>
+<premise>If Yvonne is wavlq and Yvonne is not lqrfg, then Yvonne is not oxtvn or Zach is biefh.</premise>
+</premises>
+<conclusion>If Yvonne is wavlq and Yvonne is not lqrfg, then Yvonne is not oxtvn or Zach is biefh.</conclusion>
+
 “We know Yvonne is wavlq.”
 (restatement)
 <premises>
@@ -1461,6 +1507,14 @@ Therefore, the answer is yes.
 <premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
 </premises>
 <conclusion>If Yvonne is not gllem, then Yvonne is axfux or Yvonne is not cvmnr.</conclusion>
+
+“Since $\neg C$ is false, $A$ must be true.”
+(disjunctive syllogism)
+<premises>
+<premise>Yvonne is axfux or Yvonne is not cvmnr.</premise>
+<premise>Yvonne is cvmnr.</premise>
+</premises>
+<conclusion>Yvonne is axfux.</conclusion>
 
 “So the sub-goal is: **Prove $\neg Gl$ (Yvonne is not gllem).**”
 (back step)
@@ -1531,6 +1585,14 @@ Therefore, the answer is yes.
 </premises>
 <conclusion>If Yvonne is nhbma, then Yvonne is not nikdf.</conclusion>
 
+“We know Yvonne is nhbma?”
+(back step)
+<premises>
+<premise>If Yvonne is nhbma, then Yvonne is not nikdf.</premise>
+<premise>Yvonne is nhbma.</premise>
+</premises>
+<conclusion>Yvonne is not nikdf.</conclusion>
+
 “Let's check Fact 50: "Zach is nhbma". ($NH$).”
 (restatement)
 <premises>
@@ -1552,6 +1614,13 @@ Therefore, the answer is yes.
 </premises>
 <conclusion>Yvonne is gwufh.</conclusion>
 
+“Fact 78 says "Zach is gwufh and Yvonne is gwufh".”
+(restatement)
+<premises>
+<premise>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</premise>
+</premises>
+<conclusion>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</conclusion>
+
 “Text: "If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma."”
 (restatement)
 <premises>
@@ -1572,6 +1641,15 @@ Therefore, the answer is yes.
 <premise>Zach is not lvwlm.</premise>
 </premises>
 <conclusion>Zach is not lvwlm.</conclusion>
+
+“Is Zach gwufh?”
+(back step)
+<premises>
+<premise>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</premise>
+<premise>Zach is gwufh.</premise>
+<premise>Yvonne is gwufh.</premise>
+</premises>
+<conclusion>Yvonne is nhbma.</conclusion>
 
 “Fact 76: "If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh."”
 (restatement)
@@ -1683,6 +1761,22 @@ Therefore, the answer is yes.
 </premises>
 <conclusion>If Zach is nsqhc and Yvonne is nsqhc, then Zach is wvlzh.</conclusion>
 
+“Wait, I need to check if Zach is gwufh.”
+(back step)
+<premises>
+<premise>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</premise>
+<premise>Zach is gwufh.</premise>
+<premise>Yvonne is gwufh.</premise>
+</premises>
+<conclusion>Yvonne is nhbma.</conclusion>
+
+“Fact 78 says "If Zach is gwufh...".”
+(restatement)
+<premises>
+<premise>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</premise>
+</premises>
+<conclusion>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</conclusion>
+
 “Fact 7: "Zach is not lvwlm."”
 (restatement)
 <premises>
@@ -1710,6 +1804,31 @@ Therefore, the answer is yes.
 <premise>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</premise>
 </premises>
 <conclusion>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</conclusion>
+
+“Is Zach gwufh?”
+(back step)
+<premises>
+<premise>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</premise>
+<premise>Zach is gwufh.</premise>
+<premise>Yvonne is gwufh.</premise>
+</premises>
+<conclusion>Yvonne is nhbma.</conclusion>
+
+“Fact 7: "If Zach is gwufh and Yvonne is gwufh..."”
+(restatement)
+<premises>
+<premise>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</premise>
+</premises>
+<conclusion>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</conclusion>
+
+“Wait, I need to find if Zach is gwufh.”
+(back step)
+<premises>
+<premise>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</premise>
+<premise>Zach is gwufh.</premise>
+<premise>Yvonne is gwufh.</premise>
+</premises>
+<conclusion>Yvonne is nhbma.</conclusion>
 
 “Fact 7: "Yvonne is gwufh."”
 (restatement)
@@ -1921,7 +2040,37 @@ Therefore, the answer is yes.
 </premises>
 <conclusion>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</conclusion>
 
+“Does Zach satisfy "Zach is not gllem"?”
+(back step)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+<premise>Zach is not gllem.</premise>
+</premises>
+<conclusion>Zach is axfux or Zach is not cvmnr.</conclusion>
+
 “Fact 85: "If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem."”
+(restatement)
+<premises>
+<premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
+</premises>
+<conclusion>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</conclusion>
+
+“I need to check if Zach is not gllem.”
+(back step)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+<premise>Zach is not gllem.</premise>
+</premises>
+<conclusion>Zach is axfux or Zach is not cvmnr.</conclusion>
+
+“Fact 66: For any person X, if X is not gllem...”
+(restatement)
+<premises>
+<premise>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</premise>
+</premises>
+<conclusion>For any person X, if X is not gllem, then X is axfux or X is not cvmnr.</conclusion>
+
+“Fact 85: ...then Yvonne is not gllem.”
 (restatement)
 <premises>
 <premise>If Yvonne is not gzrdl and Zach is nhbma, then Yvonne is not gllem.</premise>
@@ -2436,6 +2585,20 @@ Therefore, the answer is yes.
 </premises>
 <conclusion>Zach is nhbma.</conclusion>
 
+“Fact 47: "...then Yvonne is nhbma."”
+(restatement)
+<premises>
+<premise>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</premise>
+</premises>
+<conclusion>If Zach is gwufh and Yvonne is gwufh, then Yvonne is nhbma.</conclusion>
+
+“Fact 101: "If Yvonne is nhbma..."”
+(restatement)
+<premises>
+<premise>If Yvonne is nhbma, then Yvonne is not nikdf.</premise>
+</premises>
+<conclusion>If Yvonne is nhbma, then Yvonne is not nikdf.</conclusion>
+
 “Fact 96: "Zach is gzrdl."”
 (restatement)
 <premises>
@@ -2449,6 +2612,13 @@ Therefore, the answer is yes.
 <premise>Zach is gzrdl.</premise>
 </premises>
 <conclusion>Zach is gzrdl.</conclusion>
+
+“Fact 56: "...or Zach is not gzrdl."”
+(restatement)
+<premises>
+<premise>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</premise>
+</premises>
+<conclusion>If Yvonne is axfux, then Zach is axfux or Zach is not gzrdl.</conclusion>
 
 “Fact 88 says "If Zach is axfux, then Zach is rkgyp."”
 (restatement)
