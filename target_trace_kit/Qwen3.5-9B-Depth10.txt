@@ -2506,6 +2506,7 @@ Therefore, the answer is yes.
 </premises>
 <conclusion>Yvonne is axfux or Yvonne is not cvmnr.</conclusion>
 
+“So **Yvonne is axfux** ($A_Y$).”
 (disjunctive syllogism)
 <premises>
 <premise>Yvonne is axfux or Yvonne is not cvmnr.</premise>
@@ -2542,6 +2543,7 @@ Therefore, the answer is yes.
 </premises>
 <conclusion>Zach is axfux or Zach is not gzrdl.</conclusion>
 
+“So **Zach is axfux** ($A_Z$).”
 (disjunctive syllogism)
 <premises>
 <premise>Zach is axfux or Zach is not gzrdl.</premise>
