@@ -471,11 +471,18 @@ This model writes long markdown outlines: bold section titles, '*' bullets, numb
    - Anna is blorp (Fact 9).   /   We know Anna is blorp.   /   Fact 9: "Anna is blorp." -> **True**.
    - Let's check Fact 12 again: "..."   /   Wait, let me re-read F7 carefully. "..."
    - a bullet of a later symbolic list, such as "$\neg Fr$ (not frim)" -> restatement of the given fact it stands for ("Anna is not frim.").
+   - a rule quoted only in part ("Fact 47: "...then Anna is zent."", "F9 concludes "Anna is zent".") -> restatement of the full rule, in the wording of the Facts and Rules.
    - a rule cited in shorthand ("F7: Anna is blorp -> Bob is mulp.", "F9: If (not frim) and (blorp) -> (zent).", "F9: Anna is blorp AND Anna is not frim -> Anna is zent.") -> restatement of the full rule, in the wording of the Facts and Rules.
    If one line cites two given statements, output two restatements, in order.
    A statement that the model derived (it is not among the Facts and Rules) is not restated when merely mentioned. "We have (not frim)." restates the given fact Anna is not frim.
 
-3. BACKWARD STEPS. "So, we need to prove: X." / "We need to prove: X." / "We need X." / "To prove $Ze$, we need to prove $Bl$ (Anna is blorp)." / "So the sub-goal is: **Prove X.**" / "I need **X**." -> (back step) on the rule the model is pursuing (usually the one it just found or named). Output it again every time the model writes it, including the repeated "So, we need to prove: X." right after a restatement.
+3. BACKWARD STEPS. Each form below is a (back step) on the rule the model is pursuing (usually the one it just found or named): the rule, ALL its antecedents, and the rule's consequent as conclusion. Output it again every time the model writes it, including the repeated "So, we need to prove: X." right after a restatement.
+   - NEED. "So, we need to prove: X." / "We need to prove: X." / "We need X." / "To prove $Ze$, we need to prove $Bl$ (Anna is blorp)." / "So the sub-goal is: **Prove X.**" / "**Sub-Goal:** Prove X." / "I need **X**."
+   - SO IF A, THEN B. "So if Anna is blorp, then Anna is zent." / "So if I can prove A and B, I get C.", where A is not yet established, is the same as "Need A": (back step) on that rule. This also holds for a "For any X" rule; the premise is the original rule.
+     Not a back step: "If I have A, Rule N gives B." -> forward rule application. "So if A, then B." for one side of an "or" during reasoning by cases -> forward rule application for that case.
+   - QUESTIONS. A question asking whether a statement A holds, where A is an antecedent of the rule the model just quoted or is pursuing, is the same as "Need A": (back step) on that rule. Forms: "Do we know A?", "Is A?", "Is "A" true?", a bare "A?", "Does Anna satisfy "A"?", "I need to check if A."
+     NO RECORD for questions about the fact list or the rule list ("Is there a fact "A"?", "Is it a fact?", "Is there a rule that proves A?", "Is there another way to get A?"), questions about the reasoning itself ("Did I confuse A with B?", "Does this help?"), and questions about a statement that is not a condition of a rule the model is working on.
+   - THROUGH AN "OR". If the needed statement would eliminate one side of an "or" the model just derived ("Now we need "Anna is tolv". We have "Anna is tolv OR Bob is wint". Is "Bob is wint" False?"), output a (back step) whose premises are the "or" statement and the eliminating statement (Bob is not wint.), and whose conclusion is the remaining side (Anna is tolv.).
 
 4. FORWARD STEPS.
    - "F7: If Anna is blorp, then Anna is zent. -> Anna is zent." -> the restatement of the rule, then the forward rule application concluding Anna is zent.
